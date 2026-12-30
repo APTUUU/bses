@@ -1,0 +1,852 @@
+{
+ "api": "https://www.openml.org/api/v1/json",
+ "data": {
+  "1050": {
+   "dataset_id": "1050",
+   "md5": "a93c30f6c357d3ee74bccb247b10ef68",
+   "name": "pc3",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1050",
+   "version": "1"
+  },
+  "1056": {
+   "dataset_id": "1056",
+   "md5": "139eb4f92bb7811f1c9e9fb19b3ba7f8",
+   "name": "mc1",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1056",
+   "version": "1"
+  },
+  "1067": {
+   "dataset_id": "1067",
+   "md5": "bcc004464934075ecaf54d84e45c427a",
+   "name": "kc1",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1067",
+   "version": "1"
+  },
+  "1111": {
+   "dataset_id": "1111",
+   "md5": "50ca6df0132c6262fa5763edd7b3884c",
+   "name": "KDDCup09_appetency",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1111",
+   "version": "1"
+  },
+  "115": {
+   "dataset_id": "115",
+   "md5": "7263065bc9b766983615803e29a4a4f2",
+   "name": "BNG(mfeat-karhunen,nominal,1000000)",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/115",
+   "version": "1"
+  },
+  "12": {
+   "dataset_id": "12",
+   "md5": "2c55b6bb1ad6eaad86d6e6bc0a1d4e1b",
+   "name": "mfeat-factors",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/12",
+   "version": "1"
+  },
+  "1220": {
+   "dataset_id": "1220",
+   "md5": "2d0de4e34d32f9baf601ca3c917a9187",
+   "name": "Click_prediction_small",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1220",
+   "version": "5"
+  },
+  "126025": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/126025"
+  },
+  "126026": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/126026"
+  },
+  "126029": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/126029"
+  },
+  "127": {
+   "dataset_id": "127",
+   "md5": "7e122a45af909a4027c4798e5605753c",
+   "name": "BNG(pendigits,nominal,1000000)",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/127",
+   "version": "1"
+  },
+  "1461": {
+   "dataset_id": "1461",
+   "md5": "b29d2eb78e508569fd41172c97bda00e",
+   "name": "bank-marketing",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1461",
+   "version": "1"
+  },
+  "1462": {
+   "dataset_id": "1462",
+   "md5": "baa2dc5b745775a943ebeb9c276401f8",
+   "name": "banknote-authentication",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1462",
+   "version": "1"
+  },
+  "146212": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/146212"
+  },
+  "1468": {
+   "dataset_id": "1468",
+   "md5": "76e93d20cebbeb462d01358a94a464e2",
+   "name": "cnae-9",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1468",
+   "version": "1"
+  },
+  "1476": {
+   "dataset_id": "1476",
+   "md5": "e205264c230a3e15c7546c18ddceedaf",
+   "name": "gas-drift",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1476",
+   "version": "1"
+  },
+  "1479": {
+   "dataset_id": "1479",
+   "md5": "347b591c7006712869fcae81a88dc0db",
+   "name": "hill-valley",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1479",
+   "version": "1"
+  },
+  "1486": {
+   "dataset_id": "1486",
+   "md5": "8fc1ac73fbe5236892e166f9f24d7221",
+   "name": "nomao",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1486",
+   "version": "1"
+  },
+  "1489": {
+   "dataset_id": "1489",
+   "md5": "902ff27649dbfb512f3fb01fc05c6b24",
+   "name": "phoneme",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1489",
+   "version": "1"
+  },
+  "1493": {
+   "dataset_id": "1493",
+   "md5": "cfe6cb4bd3cc847e38e61f7fd941307b",
+   "name": "one-hundred-plants-texture",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1493",
+   "version": "1"
+  },
+  "1515": {
+   "dataset_id": "1515",
+   "md5": "3eb0ad5e560b082f3f4bc2955ecdbec5",
+   "name": "micro-mass",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1515",
+   "version": "2"
+  },
+  "1590": {
+   "dataset_id": "1590",
+   "md5": "bb6510925e5d4b23d136715febb2cdf5",
+   "name": "adult",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1590",
+   "version": "2"
+  },
+  "1596": {
+   "dataset_id": "1596",
+   "md5": "521cdee1fd153f0b4e912435633e7ff5",
+   "name": "covertype",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/1596",
+   "version": "4"
+  },
+  "16": {
+   "dataset_id": "16",
+   "md5": "76cd333768169bd895e87f3f90a07d2c",
+   "name": "mfeat-karhunen",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/16",
+   "version": "1"
+  },
+  "167152": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/167152"
+  },
+  "167168": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/167168"
+  },
+  "167190": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/167190"
+  },
+  "167201": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/167201"
+  },
+  "168329": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/168329"
+  },
+  "168908": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/168908"
+  },
+  "168910": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/168910"
+  },
+  "18": {
+   "dataset_id": "18",
+   "md5": "5600bd857927b893e2e4430240b2e74a",
+   "name": "mfeat-morphological",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/18",
+   "version": "1"
+  },
+  "189865": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/189865"
+  },
+  "189866": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/189866"
+  },
+  "189873": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/189873"
+  },
+  "189905": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/189905"
+  },
+  "189908": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/189908"
+  },
+  "23381": {
+   "dataset_id": "23381",
+   "md5": "996f7aacb2eab289cc1a968e263f5281",
+   "name": "dresses-sales",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/23381",
+   "version": "2"
+  },
+  "24": {
+   "dataset_id": "24",
+   "md5": "c8e898e453167e76d617eff67d198579",
+   "name": "mushroom",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/24",
+   "version": "1"
+  },
+  "29": {
+   "dataset_id": "29",
+   "md5": "a948be968270a823fce432227c1aa36e",
+   "name": "credit-approval",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/29",
+   "version": "1"
+  },
+  "300": {
+   "dataset_id": "300",
+   "md5": "7c00e71486690813d4a60181bcbca7f6",
+   "name": "isolet",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/300",
+   "version": "1"
+  },
+  "312": {
+   "dataset_id": "312",
+   "md5": "8ceccf81e895a6520a78bf6f756dde17",
+   "name": "scene",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/312",
+   "version": "1"
+  },
+  "32": {
+   "dataset_id": "32",
+   "md5": "6e472ab352f3f62cc4087dc78eda8d3d",
+   "name": "pendigits",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/32",
+   "version": "1"
+  },
+  "34539": {
+   "dataset_id": "34539",
+   "md5": "d6175861ed2dcd4caeb9164506cfac4f",
+   "name": "QSAR-DATASET-FOR-DRUG-TARGET-CHEMBL2205",
+   "status": "deactivated",
+   "url": "https://www.openml.org/api/v1/json/data/34539",
+   "version": "12"
+  },
+  "375": {
+   "dataset_id": "375",
+   "md5": "8b59d000ae5310afb26ec66e97fc7724",
+   "name": "JapaneseVowels",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/375",
+   "version": "1"
+  },
+  "3945": {
+   "dataset_id": "3945",
+   "md5": "eb48a844089d89105e688baefc637bb4",
+   "name": "QSAR-TID-10495",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/3945",
+   "version": "1"
+  },
+  "40496": {
+   "dataset_id": "40496",
+   "md5": "4509a210be57d02a8e468ad8c95ea277",
+   "name": "LED-display-domain-7digit",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40496",
+   "version": "1"
+  },
+  "40498": {
+   "dataset_id": "40498",
+   "md5": "1b1bf0cd6eb7a4faee8e12a6de29a357",
+   "name": "wine-quality-white",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40498",
+   "version": "1"
+  },
+  "40668": {
+   "dataset_id": "40668",
+   "md5": "1e84a44f5994bc14039544917cca265e",
+   "name": "connect-4",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40668",
+   "version": "2"
+  },
+  "40685": {
+   "dataset_id": "40685",
+   "md5": "898301c06eebd6e4bbb893bf65d0ae92",
+   "name": "shuttle",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40685",
+   "version": "1"
+  },
+  "40900": {
+   "dataset_id": "40900",
+   "md5": "7a4e6eb8113b885d48b74fb2eb754570",
+   "name": "Satellite",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40900",
+   "version": "1"
+  },
+  "40923": {
+   "dataset_id": "40923",
+   "md5": "38908e5675e2c8dc7ae72cd39dbe037d",
+   "name": "Devnagari-Script",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40923",
+   "version": "1"
+  },
+  "40975": {
+   "dataset_id": "40975",
+   "md5": "baf70f94f550c2ba489422bb742c54ae",
+   "name": "car",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40975",
+   "version": "3"
+  },
+  "40978": {
+   "dataset_id": "40978",
+   "md5": "4f8829d20c886c86de4bc06c4eeb5cc6",
+   "name": "Internet-Advertisements",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40978",
+   "version": "2"
+  },
+  "40981": {
+   "dataset_id": "40981",
+   "md5": "920e2419a28215109651fcc5cbd1662e",
+   "name": "Australian",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40981",
+   "version": "4"
+  },
+  "40982": {
+   "dataset_id": "40982",
+   "md5": "7ccdabeb01749cce9fa3b1d4a702fb8c",
+   "name": "steel-plates-fault",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40982",
+   "version": "3"
+  },
+  "40996": {
+   "dataset_id": "40996",
+   "md5": "cdfc9c58cb9fe86ffaa76af247ae2ef2",
+   "name": "Fashion-MNIST",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/40996",
+   "version": "1"
+  },
+  "41142": {
+   "dataset_id": "41142",
+   "md5": "f5b5b6d6a9f71b5148315fc71deee632",
+   "name": "christine",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41142",
+   "version": "1"
+  },
+  "41146": {
+   "dataset_id": "41146",
+   "md5": "0788a60caa253cea1aa2e2fc2c1ecc69",
+   "name": "sylvine",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41146",
+   "version": "1"
+  },
+  "41147": {
+   "dataset_id": "41147",
+   "md5": "4a65b416c083b01ef6924dce795042c7",
+   "name": "albert",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41147",
+   "version": "1"
+  },
+  "41159": {
+   "dataset_id": "41159",
+   "md5": "e2beed58a7e38733e05b1bcfd2e04250",
+   "name": "guillermo",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41159",
+   "version": "1"
+  },
+  "41161": {
+   "dataset_id": "41161",
+   "md5": "911209f71d15356fe94afb8fed620975",
+   "name": "riccardo",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41161",
+   "version": "1"
+  },
+  "41162": {
+   "dataset_id": "41162",
+   "md5": "41360a49eb0efcb1ba67ea12f939ae4e",
+   "name": "kick",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41162",
+   "version": "1"
+  },
+  "41163": {
+   "dataset_id": "41163",
+   "md5": "c09d7bf76d2b46cdd3afd2693f9bcdb3",
+   "name": "dilbert",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41163",
+   "version": "1"
+  },
+  "41164": {
+   "dataset_id": "41164",
+   "md5": "9e1ad29a06a210c38e3682bccf561c5f",
+   "name": "fabert",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41164",
+   "version": "1"
+  },
+  "41167": {
+   "dataset_id": "41167",
+   "md5": "e136ca6ba52759fe78f351ff0cb7df37",
+   "name": "dionis",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41167",
+   "version": "1"
+  },
+  "41169": {
+   "dataset_id": "41169",
+   "md5": "59aa07f11a37efd3c183b505c3ced558",
+   "name": "helena",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/41169",
+   "version": "1"
+  },
+  "4134": {
+   "dataset_id": "4134",
+   "md5": "f34816f743ec2f535dd92b8e5e01bb59",
+   "name": "Bioresponse",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/4134",
+   "version": "1"
+  },
+  "4135": {
+   "dataset_id": "4135",
+   "md5": "5502ee73e563ddf5b699ffe0c633905b",
+   "name": "Amazon_employee_access",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/4135",
+   "version": "1"
+  },
+  "4154": {
+   "dataset_id": "4154",
+   "md5": "6064ff15b787bd88dcc9255b07f2108c",
+   "name": "CreditCardSubset",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/4154",
+   "version": "1"
+  },
+  "4541": {
+   "dataset_id": "4541",
+   "md5": "6608dee4fb68f6bdb8abdf4135d56330",
+   "name": "Diabetes130US",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/4541",
+   "version": "1"
+  },
+  "458": {
+   "dataset_id": "458",
+   "md5": "bc8ba9aaf1615e1f0659bd4399a0f151",
+   "name": "analcatdata_authorship",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/458",
+   "version": "1"
+  },
+  "54": {
+   "dataset_id": "54",
+   "md5": "fbba18157b188f309d772f9ca4e578f5",
+   "name": "vehicle",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/54",
+   "version": "1"
+  },
+  "55": {
+   "dataset_id": "55",
+   "md5": "7d82e0f546eaaf1c5cc128825fe5a0fb",
+   "name": "hepatitis",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/55",
+   "version": "1"
+  },
+  "7593": {
+   "error": "111: Unknown dataset",
+   "url": "https://www.openml.org/api/v1/json/data/7593"
+  },
+  "973": {
+   "dataset_id": "973",
+   "md5": "a3ad54e46c80dfc4d104cdb6d665519a",
+   "name": "wine",
+   "status": "active",
+   "url": "https://www.openml.org/api/v1/json/data/973",
+   "version": "2"
+  }
+ },
+ "requested_at": 0,
+ "task": {
+  "1050": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1050"
+  },
+  "1056": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1056"
+  },
+  "1067": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1067"
+  },
+  "1111": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1111"
+  },
+  "1220": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1220"
+  },
+  "126025": {
+   "dataset_id": "1590",
+   "task_name": "Task 126025: adult (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/126025"
+  },
+  "126026": {
+   "dataset_id": "1486",
+   "task_name": "Task 126026: nomao (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/126026"
+  },
+  "126029": {
+   "dataset_id": "1461",
+   "task_name": "Task 126029: bank-marketing (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/126029"
+  },
+  "1462": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1462"
+  },
+  "146212": {
+   "dataset_id": "40685",
+   "task_name": "Task 146212: shuttle (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/146212"
+  },
+  "1468": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1468"
+  },
+  "1476": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1476"
+  },
+  "1479": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1479"
+  },
+  "1489": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1489"
+  },
+  "1493": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1493"
+  },
+  "1515": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1515"
+  },
+  "1590": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/1590"
+  },
+  "16": {
+   "dataset_id": "16",
+   "task_name": "Task 16: mfeat-karhunen (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/16"
+  },
+  "167152": {
+   "dataset_id": "12",
+   "task_name": "Task 167152: mfeat-factors (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/167152"
+  },
+  "167168": {
+   "dataset_id": "54",
+   "task_name": "Task 167168: vehicle (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/167168"
+  },
+  "167190": {
+   "dataset_id": "1489",
+   "task_name": "Task 167190: phoneme (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/167190"
+  },
+  "167201": {
+   "dataset_id": "40668",
+   "task_name": "Task 167201: connect-4 (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/167201"
+  },
+  "168329": {
+   "dataset_id": "41169",
+   "task_name": "Task 168329: helena (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/168329"
+  },
+  "168908": {
+   "dataset_id": "41142",
+   "task_name": "Task 168908: christine (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/168908"
+  },
+  "168910": {
+   "dataset_id": "41164",
+   "task_name": "Task 168910: fabert (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/168910"
+  },
+  "18": {
+   "dataset_id": "18",
+   "task_name": "Task 18: mfeat-morphological (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/18"
+  },
+  "189865": {
+   "dataset_id": "41146",
+   "task_name": "Task 189865: sylvine (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/189865"
+  },
+  "189866": {
+   "dataset_id": "41147",
+   "task_name": "Task 189866: albert (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/189866"
+  },
+  "189873": {
+   "dataset_id": "41167",
+   "task_name": "Task 189873: dionis (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/189873"
+  },
+  "189905": {
+   "dataset_id": "40975",
+   "task_name": "Task 189905: car (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/189905"
+  },
+  "189908": {
+   "dataset_id": "40996",
+   "task_name": "Task 189908: Fashion-MNIST (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/189908"
+  },
+  "23381": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/23381"
+  },
+  "24": {
+   "dataset_id": "24",
+   "task_name": "Task 24: mushroom (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/24"
+  },
+  "29": {
+   "dataset_id": "29",
+   "task_name": "Task 29: credit-approval (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/29"
+  },
+  "300": {
+   "dataset_id": "115",
+   "task_name": "Task 300: BNG(mfeat-karhunen,nominal,1000000) (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/300"
+  },
+  "312": {
+   "dataset_id": "127",
+   "task_name": "Task 312: BNG(pendigits,nominal,1000000) (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/312"
+  },
+  "32": {
+   "dataset_id": "32",
+   "task_name": "Task 32: pendigits (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/32"
+  },
+  "34539": {
+   "dataset_id": "4135",
+   "task_name": "Task 34539: Amazon_employee_access (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/34539"
+  },
+  "375": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/375"
+  },
+  "3945": {
+   "dataset_id": "1111",
+   "task_name": "Task 3945: KDDCup09_appetency (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/3945"
+  },
+  "40496": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40496"
+  },
+  "40498": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40498"
+  },
+  "40685": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40685"
+  },
+  "40900": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40900"
+  },
+  "40923": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40923"
+  },
+  "40978": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40978"
+  },
+  "40981": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40981"
+  },
+  "40982": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40982"
+  },
+  "40996": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/40996"
+  },
+  "41146": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41146"
+  },
+  "41159": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41159"
+  },
+  "41161": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41161"
+  },
+  "41162": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41162"
+  },
+  "41163": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41163"
+  },
+  "41164": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/41164"
+  },
+  "4134": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/4134"
+  },
+  "4135": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/4135"
+  },
+  "4154": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/4154"
+  },
+  "4541": {
+   "dataset_id": "973",
+   "task_name": "Task 4541: wine (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/4541"
+  },
+  "458": {
+   "error": "151: Unknown task",
+   "url": "https://www.openml.org/api/v1/json/task/458"
+  },
+  "54": {
+   "dataset_id": "55",
+   "task_name": "Task 54: hepatitis (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/54"
+  },
+  "7593": {
+   "dataset_id": "1596",
+   "task_name": "Task 7593: covertype (Supervised Classification)",
+   "task_type": "Supervised Classification",
+   "url": "https://www.openml.org/api/v1/json/task/7593"
+  }
+ }
+}

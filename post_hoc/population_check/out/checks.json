@@ -1,0 +1,116 @@
+{
+ "1_status": {
+  "counts": {
+   "de_pop10: ok": 940,
+   "pso_pop10: ok": 940
+  },
+  "total": 1880,
+  "expected": 1880,
+  "failed_runs": [],
+  "problems": [],
+  "pass": true
+ },
+ "2_full_fidelity_and_random_start": {
+  "runs_inspected": 1880,
+  "evaluations": 94000,
+  "problems": [],
+  "pass": true
+ },
+ "3_population_of_10": {
+  "runs_inspected": 1880,
+  "problems": [],
+  "pass": true
+ },
+ "environment_as_in_the_test_runs": {
+  "problems": [],
+  "pass": true,
+  "cpu_types": {
+   "AuthenticAMD family 25 model 1": 1384,
+   "GenuineIntel family 6 model 106": 61,
+   "AuthenticAMD family 25 model 17": 403,
+   "AuthenticAMD family 23 model 49": 10,
+   "GenuineIntel family 6 model 85": 18,
+   "GenuineIntel family 6 model 173": 4
+  }
+ },
+ "4_stored_medians_again": {
+  "largest_difference": {
+   "bses, budget 10": 0.0,
+   "pso, budget 10": 0.0,
+   "de, budget 10": 0.0,
+   "bses, budget 50": 0.0,
+   "pso, budget 50": 0.0,
+   "de, budget 50": 0.0
+  },
+  "pass": true
+ },
+ "bolt_noiseless_values": {
+  "bolt/qwen3_8b_lora/tokens": {
+   "incumbent_configurations": 142,
+   "without_a_stored_value": 56,
+   "asked_again": 200,
+   "largest_difference": 0.0,
+   "largest_difference_in_regret": 0.0,
+   "host": {
+    "vendor": "AuthenticAMD",
+    "family": "25",
+    "model_number": "17",
+    "stepping": "unknown"
+   }
+  },
+  "bolt/qwen3_8b_lora/model_size": {
+   "incumbent_configurations": 165,
+   "without_a_stored_value": 75,
+   "asked_again": 200,
+   "largest_difference": 0.0,
+   "largest_difference_in_regret": 0.0,
+   "host": {
+    "vendor": "AuthenticAMD",
+    "family": "25",
+    "model_number": "1",
+    "stepping": "unknown"
+   }
+  }
+ },
+ "5_independent_recalculation": {
+  "independent_results": {
+   "tests": {
+    "pso_pop10": {
+     "median_regret_bses": 0.022230455139,
+     "median_regret_other": 0.051506951605,
+     "median_difference": 0.011389135229,
+     "tasks_better": 35,
+     "tasks_worse": 9,
+     "tasks_equal": 3,
+     "effect_size": 0.6223404255319149,
+     "p_raw": 0.00020365281636828582,
+     "p_holm": 0.00039899046754710373
+    },
+    "de_pop10": {
+     "median_regret_bses": 0.022230455139,
+     "median_regret_other": 0.047590652247,
+     "median_difference": 0.003578568389,
+     "tasks_better": 37,
+     "tasks_worse": 8,
+     "tasks_equal": 2,
+     "effect_size": 0.62322695035461,
+     "p_raw": 0.00019949523377355187,
+     "p_holm": 0.00039899046754710373
+    }
+   },
+   "runs": {
+    "bses": 940,
+    "pso_pop10": 940,
+    "de_pop10": 940
+   },
+   "failed": {
+    "bses": 0,
+    "pso_pop10": 0,
+    "de_pop10": 0
+   }
+  },
+  "largest_relative_difference": 2.6618884821235e-15,
+  "problems": [],
+  "pass": true
+ }
+}

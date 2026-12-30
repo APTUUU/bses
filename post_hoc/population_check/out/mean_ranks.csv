@@ -1,0 +1,73 @@
+versions,tasks,n_tasks,budget,method,mean_rank
+new,all,47,10,bses,3.1595744680851063
+new,all,47,10,hyperband,3.3617021276595747
+new,all,47,10,smac_mf,3.75531914893617
+new,all,47,10,dehb,4.212765957446808
+new,all,47,10,random_search,5.648936170212766
+new,all,47,10,de_pop10,5.712765957446808
+new,all,47,10,pso_pop10,5.946808510638298
+new,all,47,10,tpe,6.053191489361702
+new,all,47,10,cmaes,7.148936170212766
+new,all,47,50,smac_mf,2.9574468085106385
+new,all,47,50,tpe,2.978723404255319
+new,all,47,50,bses,3.276595744680851
+new,all,47,50,hyperband,5.170212765957447
+new,all,47,50,de_pop10,5.308510638297872
+new,all,47,50,dehb,5.73404255319149
+new,all,47,50,cmaes,6.148936170212766
+new,all,47,50,pso_pop10,6.457446808510638
+new,all,47,50,random_search,6.968085106382978
+new,deep learning,23,10,hyperband,3.5652173913043477
+new,deep learning,23,10,smac_mf,3.6739130434782608
+new,deep learning,23,10,bses,3.760869565217391
+new,deep learning,23,10,dehb,4.086956521739131
+new,deep learning,23,10,random_search,5.239130434782608
+new,deep learning,23,10,tpe,5.8478260869565215
+new,deep learning,23,10,de_pop10,6.108695652173913
+new,deep learning,23,10,pso_pop10,6.195652173913044
+new,deep learning,23,10,cmaes,6.521739130434782
+new,deep learning,23,50,tpe,2.9565217391304346
+new,deep learning,23,50,bses,3.3043478260869565
+new,deep learning,23,50,smac_mf,3.391304347826087
+new,deep learning,23,50,de_pop10,5.326086956521739
+new,deep learning,23,50,cmaes,5.391304347826087
+new,deep learning,23,50,hyperband,5.413043478260869
+new,deep learning,23,50,dehb,5.586956521739131
+new,deep learning,23,50,pso_pop10,6.565217391304348
+new,deep learning,23,50,random_search,7.065217391304348
+default,all,47,10,bses,3.1595744680851063
+default,all,47,10,hyperband,3.3617021276595747
+default,all,47,10,smac_mf,3.75531914893617
+default,all,47,10,dehb,4.212765957446808
+default,all,47,10,random_search,5.648936170212766
+default,all,47,10,de,5.712765957446808
+default,all,47,10,pso,5.946808510638298
+default,all,47,10,tpe,6.053191489361702
+default,all,47,10,cmaes,7.148936170212766
+default,all,47,50,tpe,2.9680851063829787
+default,all,47,50,smac_mf,2.9893617021276597
+default,all,47,50,bses,3.24468085106383
+default,all,47,50,hyperband,4.98936170212766
+default,all,47,50,dehb,5.542553191489362
+default,all,47,50,cmaes,5.904255319148936
+default,all,47,50,de,5.9787234042553195
+default,all,47,50,pso,6.4361702127659575
+default,all,47,50,random_search,6.946808510638298
+default,deep learning,23,10,hyperband,3.5652173913043477
+default,deep learning,23,10,smac_mf,3.6739130434782608
+default,deep learning,23,10,bses,3.760869565217391
+default,deep learning,23,10,dehb,4.086956521739131
+default,deep learning,23,10,random_search,5.239130434782608
+default,deep learning,23,10,tpe,5.8478260869565215
+default,deep learning,23,10,de,6.108695652173913
+default,deep learning,23,10,pso,6.195652173913044
+default,deep learning,23,10,cmaes,6.521739130434782
+default,deep learning,23,50,tpe,2.891304347826087
+default,deep learning,23,50,bses,3.3043478260869565
+default,deep learning,23,50,smac_mf,3.391304347826087
+default,deep learning,23,50,cmaes,5.1521739130434785
+default,deep learning,23,50,hyperband,5.326086956521739
+default,deep learning,23,50,dehb,5.369565217391305
+default,deep learning,23,50,pso,6.282608695652174
+default,deep learning,23,50,de,6.3478260869565215
+default,deep learning,23,50,random_search,6.934782608695652

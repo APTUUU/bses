@@ -1,0 +1,65 @@
+# BSES settings grid for the development phase: 17 settings (docs/bses_spec.md section 7).
+# Never change without asking (study rule 1).
+#
+# Each setting runs BSES through bses_carps/adapter.py on every
+# development task with 10 seeds (experiments/manifest.py adds these ids to the dev phase; the runner
+# reads them through experiments.runner.method_spec). `settings` are overrides of bses/defaults.py;
+# every setting not listed keeps its default (spec section 6), and bses/defaults.py rejects any value
+# the spec does not allow. The method id of a setting is bses_<spec id>.
+#
+# S10-S17: the spec fixes the grid b1_raise in {0.20, 0.30, 0.40} x h2_at in {0.60, 0.75, 0.90} without
+# (0.30, 0.75) = S01, but not the numbering; here b1_raise is the outer and h2_at the inner loop.
+# The selection rule (decision D2-a) is in docs/protocols/development_phase.md, written before any run of the development phase.
+
+settings:
+  bses_S01:
+    label: "BSES S01: default"
+    settings: {}
+  bses_S02:
+    label: "BSES S02: cat_handling=continuous"
+    settings: {cat_handling: continuous}
+  bses_S03:
+    label: "BSES S03: b1=old"
+    settings: {b1: old}
+  bses_S04:
+    label: "BSES S04: b1=off"
+    settings: {b1: "off"}
+  bses_S05:
+    label: "BSES S05: b3=off"
+    settings: {b3: "off"}
+  bses_S06:
+    label: "BSES S06: b3=always"
+    settings: {b3: always}
+  bses_S07:
+    label: "BSES S07: split=fixed"
+    settings: {split: fixed}
+  bses_S08:
+    label: "BSES S08: h2=off"
+    settings: {h2: "off"}
+  bses_S09:
+    label: "BSES S09: round-1 design"
+    settings: {cat_handling: continuous, b1: old, b3: always, split: fixed, h2: "off"}
+  bses_S10:
+    label: "BSES S10: b1_raise=0.20, h2_at=0.60"
+    settings: {b1_raise: 0.20, h2_at: 0.60}
+  bses_S11:
+    label: "BSES S11: b1_raise=0.20, h2_at=0.75"
+    settings: {b1_raise: 0.20, h2_at: 0.75}
+  bses_S12:
+    label: "BSES S12: b1_raise=0.20, h2_at=0.90"
+    settings: {b1_raise: 0.20, h2_at: 0.90}
+  bses_S13:
+    label: "BSES S13: b1_raise=0.30, h2_at=0.60"
+    settings: {b1_raise: 0.30, h2_at: 0.60}
+  bses_S14:
+    label: "BSES S14: b1_raise=0.30, h2_at=0.90"
+    settings: {b1_raise: 0.30, h2_at: 0.90}
+  bses_S15:
+    label: "BSES S15: b1_raise=0.40, h2_at=0.60"
+    settings: {b1_raise: 0.40, h2_at: 0.60}
+  bses_S16:
+    label: "BSES S16: b1_raise=0.40, h2_at=0.75"
+    settings: {b1_raise: 0.40, h2_at: 0.75}
+  bses_S17:
+    label: "BSES S17: b1_raise=0.40, h2_at=0.90"
+    settings: {b1_raise: 0.40, h2_at: 0.90}

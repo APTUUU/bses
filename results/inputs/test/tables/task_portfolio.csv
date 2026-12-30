@@ -1,0 +1,48 @@
+task,domain,benchmark,fidelity,fidelity range,search metric,source
+yahpo/rbv2_aknn/24/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_aknn/24/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_aknn/1590/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_aknn/4541/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_aknn/40996/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_glmnet/54/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_glmnet/1476/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_ranger/1056/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_ranger/4154/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_ranger/4154/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_ranger/40923/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_ranger/41159/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_rpart/18/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_super/32/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_super/458/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_super/1479/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_super/40496/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_svm/1462/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_svm/40981/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_svm/41164/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_xgboost/375/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_xgboost/40498/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_xgboost/40685/trainsize,Classical tabular ML,yahpo,trainsize,0.03 to 1.0,acc,carps 1.1.0 multifidelity/test subset
+yahpo/rbv2_xgboost/41162/repl,Classical tabular ML,yahpo,repl,1 to 10,acc,carps 1.1.0 multifidelity/test subset
+yahpo/lcbench/168910/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/189873/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/168329/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/189865/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/167190/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/167201/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/167152/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+yahpo/lcbench/146212/epoch,Tabular deep learning,yahpo,epoch,1 to 52,val_accuracy,"LCBench draw, seed 2026 (docs/task_selection.md)"
+pd1/cifar100_wideresnet_2048,Vision,pd1,epoch,1 to 199,valid_error_rate,"MFPBench (mf-prior-bench 1.10.0), surrogates vPaper-Arxiv"
+pd1/imagenet_resnet_512,Vision,pd1,epoch,1 to 99,valid_error_rate,"MFPBench (mf-prior-bench 1.10.0), surrogates vPaper-Arxiv"
+jahs_bench_201/cifar10,Vision,jahs_bench_201,epoch,1 to 200,neg_valid_acc,"jahs-bench 1.1.0 through the jahs-group server"
+jahs_bench_201/fashion_mnist,Vision,jahs_bench_201,epoch,1 to 200,neg_valid_acc,"jahs-bench 1.1.0 through the jahs-group server"
+jahs_bench_201/colorectal_histology,Vision,jahs_bench_201,epoch,1 to 200,neg_valid_acc,"jahs-bench 1.1.0 through the jahs-group server"
+pd1/lm1b_transformer_2048,Language and LLM,pd1,epoch,1 to 74,valid_error_rate,"MFPBench (mf-prior-bench 1.10.0), surrogates vPaper-Arxiv"
+pd1/translatewmt_xformer_64,Language and LLM,pd1,epoch,1 to 19,valid_error_rate,"MFPBench (mf-prior-bench 1.10.0), surrogates vPaper-Arxiv"
+bolt/qwen3_8b_lora/tokens,Language and LLM,bolt,tokens,0 to 1,neg_score_noisy,"bolt-bench 0.2.0 through the llm-group server"
+bolt/qwen3_8b_lora/model_size,Language and LLM,bolt,model_size,0 to 1,neg_score_noisy,"bolt-bench 0.2.0 through the llm-group server"
+hpo_rl_bench/DQN/Breakout-v0,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"
+hpo_rl_bench/DQN/CartPole-v1,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"
+hpo_rl_bench/PPO/Seaquest-v0,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"
+hpo_rl_bench/PPO/Hopper-v2,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"
+hpo_rl_bench/SAC/Ant-v2,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"
+hpo_rl_bench/SAC/Pendulum-v0,Reinforcement learning,hpo_rl_bench,eval_index,1 to 100,neg_mean_return_search_seeds,"pick rule, draw seed 2026 (docs/task_selection.md)"

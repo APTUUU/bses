@@ -1,0 +1,185 @@
+{
+ "dataset": "roneneldan/TinyStories",
+ "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+ "config": "default (parquet files under data/)",
+ "counts": {
+  "train": 2119489,
+  "validation": 21990,
+  "half_A": 7713,
+  "half_B": 7676
+ },
+ "split_rule": "default_rng(2026).permutation(n_validation); half A = first n//2, half B = the rest",
+ "duplicates": {
+  "rule": "exact: byte-identical text (UTF-8), compared through SHA-1 digests",
+  "validation_stories_also_in_train": 6601,
+  "half_A_stories_also_in_train": 3282,
+  "half_B_stories_also_in_train": 3319,
+  "validation_stories_also_in_train_after_strip": 6601,
+  "distinct_train_texts": 1799249,
+  "train_stories": 2119719,
+  "distinct_validation_texts": 21990,
+  "validation_stories": 21990,
+  "texts_in_both_halves": 0
+ },
+ "eot_text_in_stories": {
+  "train": 0,
+  "validation": 0
+ },
+ "tokenizer": {
+  "kind": "byte-level BPE (Hugging Face tokenizers; ByteLevel pre-tokenizer and decoder, no normalizer, add_prefix_space=False)",
+  "vocab_size": 4096,
+  "special_tokens": [
+   "<|endoftext|>"
+  ],
+  "eot_id": 0,
+  "training_stories": 100000,
+  "sample_rule": "default_rng(2026).choice(n_train, 100000, replace=False)",
+  "seconds": 3.1
+ },
+ "token_files": {
+  "dtype": "uint16 little-endian",
+  "layout": "each story's tokens, then the end-of-text id",
+  "order": "train: dataset order without the empty stories; halves: the permuted order of version 1 without the removed stories",
+  "seconds": 114.2
+ },
+ "tokens_per_story": {
+  "A": {
+   "stories": 7713,
+   "tokens_without_eot": 1643380,
+   "tokens_in_file": 1651093,
+   "mean": 213.0662517827045,
+   "median": 192.0,
+   "p5": 130.0,
+   "p95": 400.0,
+   "min": 15,
+   "max": 1089
+  },
+  "B": {
+   "stories": 7676,
+   "tokens_without_eot": 1613324,
+   "tokens_in_file": 1621000,
+   "mean": 210.17769671704013,
+   "median": 189.0,
+   "p5": 129.0,
+   "p95": 388.25,
+   "min": 53,
+   "max": 1072
+  },
+  "train": {
+   "stories": 2119489,
+   "tokens_without_eot": 483788966,
+   "tokens_in_file": 485908455,
+   "mean": 228.2573610903383,
+   "median": 196.0,
+   "p5": 132.0,
+   "p95": 467.0,
+   "min": 6,
+   "max": 1871
+  }
+ },
+ "files": {
+  "raw/data/train-00000-of-00004-2d5a1467fff1081b.parquet": {
+   "sha256": "77cf780cebe52b6e83e3a2ac84bc56d8059363113e41d17a023f1d8b2ed0fc0b",
+   "bytes": 248731111
+  },
+  "raw/data/train-00001-of-00004-5852b56a2bd28fd9.parquet": {
+   "sha256": "e2f173a6dcc2b5895183e8ad376e115bd5c06764eb0cfc01ce1add156b2d017f",
+   "bytes": 248171980
+  },
+  "raw/data/train-00002-of-00004-a26307300439e943.parquet": {
+   "sha256": "cac73cd1a0973a7fccde022a5a5c78f8ba58ea6849541835c58e7c5fc747f2ef",
+   "bytes": 245894874
+  },
+  "raw/data/train-00003-of-00004-d243063613e5a057.parquet": {
+   "sha256": "862514ae75723ddd339337f1ef7617b88f82290dcddd57445e1d38d257ca7891",
+   "bytes": 247988350
+  },
+  "raw/data/validation-00000-of-00001-869c898b519ad725.parquet": {
+   "sha256": "33406a6206554cfc279c29c11f4df51528af487aa1a602b075566fc83c49dcab",
+   "bytes": 9989127
+  },
+  "tokenizer/tokenizer.json": {
+   "sha256": "3d9707cda6e5bdf170286dc5cd93eacae211dd15d73bfaab0f992a011f61ec4e",
+   "bytes": 265203
+  },
+  "tokenizer/train_sample_indices.npy": {
+   "sha256": "4df69fd196fa92e2546caa37e99de87eeaf90ead2d73155a3c27746713f37af3",
+   "bytes": 800128
+  },
+  "v2/splits/train_dropped_indices.npy": {
+   "sha256": "2c17685ee88fe68975549074f9ae978d33247f311a8029d85749746af20d9a81",
+   "bytes": 1968
+  },
+  "v2/splits/val_a_indices.npy": {
+   "sha256": "5a96d7da66e6e66bae84477206b8222648e4a0ccd806de0ff657fe870f5051e4",
+   "bytes": 61832
+  },
+  "v2/splits/val_a_removed_indices.npy": {
+   "sha256": "e7adfc7d0502c0c2096fb582fa764afc89c9046ff2db07854b0cca873586d7d0",
+   "bytes": 26384
+  },
+  "v2/splits/val_b_indices.npy": {
+   "sha256": "7bb72210f683ab71950c6b6d58227964157c7e5731fc785b510d3cfac21b4372",
+   "bytes": 61536
+  },
+  "v2/splits/val_b_removed_indices.npy": {
+   "sha256": "6567b6ab7448fc50850e5a0bc81d6f5fe622d363471991c70dd6ed33f8033249",
+   "bytes": 26680
+  },
+  "v2/tokens/train.bin": {
+   "sha256": "efb148e0e17ce71e77c9c8debc87b4337a5894870cdb8f9b520bba6a96cae450",
+   "bytes": 971816910
+  },
+  "v2/tokens/train_lengths.npy": {
+   "sha256": "85abcbcef4d6cf70ba3ed2a26afee30c4266103db06f87142e33a4f30d3b7c23",
+   "bytes": 8478084
+  },
+  "v2/tokens/val_a.bin": {
+   "sha256": "6e5b448404195551718448423e1b515fd3c464ac61ca7c7b41036335328300ef",
+   "bytes": 3302186
+  },
+  "v2/tokens/val_a_lengths.npy": {
+   "sha256": "6457d9491654286db43a773862436930740c4ac7ce91ee0485177834e41a043e",
+   "bytes": 30980
+  },
+  "v2/tokens/val_b.bin": {
+   "sha256": "a1c4bc0d5aeeaa90fb1aef27713e9eef696f8ba30d960993b117af01920cca60",
+   "bytes": 3242000
+  },
+  "v2/tokens/val_b_lengths.npy": {
+   "sha256": "0b6611d9b0337096e82d54b574226ed8f4f3dc104da7e0a0ae9470122b52de87",
+   "bytes": 30832
+  }
+ },
+ "packages": {
+  "tokenizers": "0.23.3",
+  "huggingface-hub": "2.8.0",
+  "pyarrow": "25.0.1",
+  "numpy": "1.26.4"
+ },
+ "finished": 0,
+ "version": 2,
+ "rules": {
+  "validation": "half A and half B of version 1 (same shuffle), each without the stories whose exact text is in train (byte-identical, any training story); the half keeps its order",
+  "train": "empty stories (text \"\", 0 tokens) dropped; the others in dataset order",
+  "tokenizer": "unchanged: the version-1 tokenizer, trained on 100,000 stories drawn from the original train split (empty stories in that sample add nothing to BPE training)"
+ },
+ "removed": {
+  "train_empty": 230,
+  "train_whitespace_only_kept": 0,
+  "half_A_in_train": 3282,
+  "half_B_in_train": 3319,
+  "empty_stories_in_tokenizer_sample": 10
+ },
+ "v1_crosscheck": {
+  "A": true,
+  "B": true,
+  "train": true
+ },
+ "post_checks": {
+  "half_A_stories_in_train": 0,
+  "half_B_stories_in_train": 0,
+  "halves_overlap": 0,
+  "train_min_tokens": 6
+ }
+}

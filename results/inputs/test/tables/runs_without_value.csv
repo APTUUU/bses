@@ -1,0 +1,15 @@
+method,budget 10,budget 50
+BSES,0,0
+Random search,0,0
+Hyperband,0,0
+DEHB,0,0
+SMAC with Hyperband,0,0
+TPE,0,0
+CMA-ES,0,0
+PSO,0,0
+DE,0,0
+BSES without the swarm (A1),0,0
+BSES without the ES (A2),0,0
+BSES without B1 (A3),0,0
+BSES without B3 (A4),0,0
+BSES without H2 (A5),0,0

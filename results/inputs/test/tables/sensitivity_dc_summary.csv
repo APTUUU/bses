@@ -1,0 +1,16 @@
+test,p main,p check,effect main,effect check,conclusion main,conclusion check,changes side
+"Wilcoxon, BSES against Random search, budget 50",0.0002834519951114771,0.000538366840877468,0.6817375886524822,0.6705314009661836,BSES better,BSES better,False
+"Wilcoxon, BSES against Hyperband, budget 50",0.0010011961179063381,0.0017301485544614574,0.601063829787234,0.5922705314009662,BSES better,BSES better,False
+"Wilcoxon, BSES against DEHB, budget 50",0.0002331357940675493,0.0003509081334406348,0.700354609929078,0.6995169082125604,BSES better,BSES better,False
+"Wilcoxon, BSES against SMAC with Hyperband, budget 50",0.3673020131419942,0.47996644367818364,-0.2225177304964539,-0.20096618357487922,no difference shown,no difference shown,False
+"Wilcoxon, BSES against TPE, budget 50",0.8822209421079166,0.7691562926869222,0.024822695035460994,0.050241545893719805,no difference shown,no difference shown,False
+"Wilcoxon, BSES against CMA-ES, budget 50",0.0006812781481303305,0.0017301485544614574,0.6391843971631206,0.6125603864734299,BSES better,BSES better,False
+"Wilcoxon, BSES against PSO, budget 50",0.00026316969111675156,0.00043025866151080554,0.6906028368794326,0.6859903381642513,BSES better,BSES better,False
+"Wilcoxon, BSES against DE, budget 50",0.0008675423666293201,0.0017301485544614574,0.6196808510638298,0.6106280193236715,BSES better,BSES better,False
+"Wilcoxon, BSES against BSES without the swarm (A1), budget 50",1.0,1.0,-0.06382978723404255,-0.0927536231884058,no difference shown,no difference shown,False
+"Wilcoxon, BSES against BSES without the ES (A2), budget 50",0.069001310425348,0.09545859894642454,0.4122340425531915,0.40096618357487923,no difference shown,no difference shown,False
+"Wilcoxon, BSES against BSES without B1 (A3), budget 50",1.0,1.0,0.10904255319148937,0.07149758454106281,no difference shown,no difference shown,False
+"Wilcoxon, BSES against BSES without B3 (A4), budget 50",1.0,1.0,0.015070921985815602,0.04734299516908213,no difference shown,no difference shown,False
+"Wilcoxon, BSES against BSES without H2 (A5), budget 50",1.0,1.0,0.1453900709219858,0.11497584541062802,no difference shown,no difference shown,False
+"Friedman, budget 10",4.458801638372642e-18,4.1897130006478014e-17,,,rejected,rejected,False
+"Friedman, budget 50",1.0156457443760275e-23,7.26521508319033e-22,,,rejected,rejected,False

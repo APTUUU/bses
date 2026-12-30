@@ -1,0 +1,696 @@
+{
+ "1_logged_values_again": {
+  "passed": true,
+  "tasks": 39,
+  "queries_full": 7800,
+  "queries_lowest": 7800,
+  "bit_equal": 15600,
+  "largest_difference": 0.0,
+  "limit": 1e-09,
+  "per_task": {
+   "yahpo/rbv2_aknn/24/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_aknn/24/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_aknn/1590/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_aknn/4541/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_aknn/40996/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_glmnet/54/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_glmnet/1476/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_ranger/1056/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_ranger/4154/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_ranger/4154/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_ranger/40923/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_ranger/41159/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_rpart/18/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_super/32/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_super/458/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_super/1479/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_super/40496/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_svm/1462/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_svm/40981/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_svm/41164/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_xgboost/375/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_xgboost/40498/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_xgboost/40685/trainsize": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/rbv2_xgboost/41162/repl": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/168910/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/189873/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/168329/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/189865/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/167190/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/167201/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/167152/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "yahpo/lcbench/146212/epoch": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "pd1/cifar100_wideresnet_2048": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "pd1/imagenet_resnet_512": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "jahs_bench_201/cifar10": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "jahs_bench_201/fashion_mnist": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "jahs_bench_201/colorectal_histology": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "pd1/lm1b_transformer_2048": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   },
+   "pd1/translatewmt_xformer_64": {
+    "again_full": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    },
+    "again_lowest": {
+     "n": 200,
+     "max_difference": 0.0,
+     "n_bit_equal": 200
+    }
+   }
+  }
+ },
+ "2_final_regret_medians": {
+  "passed": true,
+  "tasks": 47,
+  "methods": 4,
+  "largest_difference": 0.0
+ },
+ "3_selection_part": {
+  "passed": true,
+  "runs": 3760,
+  "lowest": 0.0,
+  "limit": -1e-12
+ },
+ "4_counts": {
+  "passed": true,
+  "candidates_per_method": {
+   "bses": 220065,
+   "hyperband": 148578,
+   "dehb": 183221,
+   "smac_mf": 147645
+  },
+  "different_pairs": 645391,
+  "independent_count_from_archives": {
+   "candidates_per_method": {
+    "bses": 220065,
+    "hyperband": 148578,
+    "dehb": 183221,
+    "smac_mf": 147645
+   },
+   "different_task_configuration_pairs": 645391,
+   "runs": {
+    "bses": {
+     "runs": 940,
+     "tasks": 47
+    },
+    "hyperband": {
+     "runs": 940,
+     "tasks": 47
+    },
+    "dehb": {
+     "runs": 940,
+     "tasks": 47
+    },
+    "smac_mf": {
+     "runs": 940,
+     "tasks": 47
+    }
+   },
+   "archive_sha256_ok": {
+    "bses": true,
+    "hyperband": true,
+    "dehb": true,
+    "smac_mf": true
+   }
+  },
+  "expected": {
+   "per_method": {
+    "bses": 220065,
+    "hyperband": 148578,
+    "dehb": 183221,
+    "smac_mf": 147645
+   },
+   "pairs": 645391
+  }
+ },
+ "5_pytest": {
+  "n_passed": 768,
+  "n_skipped": 17,
+  "n_failed": 0,
+  "seconds": 235.78,
+  "command": "pytest -q tests paper_support/short_trainings/tests",
+  "text": "768 passed, 17 skipped, no failure, in one process before the launch; the same again on the final code (five parts)",
+  "commit_before_launch": "ad7d21155048cf6ff10410927fe4a098a2f25af7",
+  "commit_final_code": "e39515d262d1b9ab2285e992762f91ef56f29b61",
+  "passed": true
+ },
+ "other_facts": {
+  "candidates_of_runs_with_regret_below_0": 29,
+  "candidates_of_runs_with_regret_above_1": 28,
+  "pairs_with_regret_below_0": {
+   "yahpo/rbv2_aknn/1590/repl": 1,
+   "yahpo/rbv2_ranger/4154/repl": 3,
+   "yahpo/rbv2_rpart/18/repl": 1,
+   "yahpo/rbv2_svm/40981/repl": 2,
+   "yahpo/rbv2_svm/41164/trainsize": 4,
+   "yahpo/lcbench/168329/epoch": 4,
+   "yahpo/lcbench/189865/epoch": 5,
+   "yahpo/lcbench/167201/epoch": 2,
+   "yahpo/lcbench/146212/epoch": 2,
+   "pd1/imagenet_resnet_512": 2,
+   "jahs_bench_201/cifar10": 3
+  },
+  "pairs_with_regret_above_1": {
+   "yahpo/rbv2_aknn/40996/trainsize": 2,
+   "yahpo/rbv2_glmnet/1476/repl": 1,
+   "yahpo/rbv2_rpart/18/repl": 2,
+   "yahpo/rbv2_super/32/trainsize": 2,
+   "yahpo/rbv2_svm/1462/trainsize": 2,
+   "yahpo/rbv2_xgboost/375/repl": 1,
+   "yahpo/rbv2_xgboost/41162/repl": 1,
+   "yahpo/lcbench/168910/epoch": 3,
+   "yahpo/lcbench/189873/epoch": 3,
+   "yahpo/lcbench/168329/epoch": 1,
+   "yahpo/lcbench/189865/epoch": 2,
+   "yahpo/lcbench/167201/epoch": 1,
+   "jahs_bench_201/fashion_mnist": 2,
+   "jahs_bench_201/colorectal_histology": 3,
+   "bolt/qwen3_8b_lora/tokens": 2
+  },
+  "lowest_regret_of_a_pair": {
+   "yahpo/rbv2_aknn/1590/repl": -0.00022755239056320952,
+   "yahpo/rbv2_ranger/4154/repl": -0.0003577977548190885,
+   "yahpo/rbv2_rpart/18/repl": -0.00019837414852023078,
+   "yahpo/rbv2_svm/40981/repl": -0.001854275840188833,
+   "yahpo/rbv2_svm/41164/trainsize": -3.887392144746693e-06,
+   "yahpo/lcbench/168329/epoch": -0.053567300069360155,
+   "yahpo/lcbench/189865/epoch": -0.0019524865396961719,
+   "yahpo/lcbench/167201/epoch": -0.0014575011122542995,
+   "yahpo/lcbench/146212/epoch": -7.243361610880131e-05,
+   "pd1/imagenet_resnet_512": -0.006869063567085798,
+   "jahs_bench_201/cifar10": -0.0008910361078426297
+  },
+  "random_configurations_with_regret_below_0": {},
+  "runs_with_a_negative_search_part": 21,
+  "runs_with_several_best_candidates": {
+   "bses": 156,
+   "hyperband": 52,
+   "dehb": 84,
+   "smac_mf": 169
+  },
+  "source_of_the_pairs": {
+   "new": 569707,
+   "logged": 69211,
+   "stored score": 6473
+  },
+  "bolt_stored_values_again": {
+   "passed": true,
+   "per_task": {
+    "bolt/qwen3_8b_lora/tokens": {
+     "n": 200,
+     "max_difference": 0.0,
+     "max_difference_in_regret": 0.0,
+     "limit_in_regret": 1e-06,
+     "passed": true
+    },
+    "bolt/qwen3_8b_lora/model_size": {
+     "n": 200,
+     "max_difference": 0.0,
+     "max_difference_in_regret": 0.0,
+     "limit_in_regret": 1e-06,
+     "passed": true
+    }
+   }
+  },
+  "returned_values": {
+   "passed": true,
+   "recount": {
+    "yahpo": 523750,
+    "pd1": 99561,
+    "jahs_bench_201": 96114,
+    "bolt": 17282,
+    "hpo_rl_bench": 2448
+   },
+   "per_benchmark": {
+    "yahpo": {
+     "asked": 523750,
+     "returned": 523750,
+     "missing": 0,
+     "failed": 0,
+     "not_finite": 0,
+     "errors": {}
+    },
+    "pd1": {
+     "asked": 99561,
+     "returned": 99561,
+     "missing": 0,
+     "failed": 0,
+     "not_finite": 0,
+     "errors": {}
+    },
+    "jahs_bench_201": {
+     "asked": 96114,
+     "returned": 96114,
+     "missing": 0,
+     "failed": 0,
+     "not_finite": 0,
+     "errors": {}
+    },
+    "bolt": {
+     "asked": 17282,
+     "returned": 17282,
+     "missing": 0,
+     "failed": 0,
+     "not_finite": 0,
+     "errors": {}
+    },
+    "hpo_rl_bench": {
+     "asked": 2448,
+     "returned": 2448,
+     "missing": 0,
+     "failed": 0,
+     "not_finite": 0,
+     "errors": {}
+    }
+   }
+  },
+  "hpo_rl_bench_grid_search_value_max_difference": {
+   "hpo_rl_bench/DQN/Breakout-v0": 0.0,
+   "hpo_rl_bench/DQN/CartPole-v1": 0.0,
+   "hpo_rl_bench/PPO/Seaquest-v0": 0.0,
+   "hpo_rl_bench/PPO/Hopper-v2": 0.0,
+   "hpo_rl_bench/SAC/Ant-v2": 0.0,
+   "hpo_rl_bench/SAC/Pendulum-v0": 0.0
+  },
+  "tasks_with_an_undefined_tau": []
+ }
+}

@@ -1,0 +1,53 @@
+name in the data,first round,description
+RS,1,baseline: random search
+HB,1,baseline: Hyperband
+DEHB,1,baseline: DEHB 0.1.2 with its default settings
+TPE,2,baseline: TPE with successive halving (Optuna 5.1.0); the main study uses TPE without successive halving
+A1,1,"first design: every generation is a race, and the swarm and the evolution strategy feed the same race"
+A1+B1,1,A1 with fidelity control
+A1+B3,1,A1 with shape learning from cheap results
+A1+B1+B3,1,A1 with fidelity control and shape learning; the best version of round 1
+A1 no swarm,1,A1 without the swarm
+A1 no ES,1,A1 without the evolution strategy
+A2,1,"second design: the swarm explores and the evolution strategy refines (dropped)"
+A2+B1,1,A2 with fidelity control
+A2+B3,1,A2 with shape learning
+A2+B1+B3,1,A2 with fidelity control and shape learning
+L1 mixed ES,2,step 1: A1 with probabilities for categorical hyperparameters
+L2 +roles,2,step 2: step 1 plus fixed roles for the swarm and the evolution strategy (dropped)
+L3 +new B1,2,step 3: step 2 plus the new fidelity control with probes
+L4 +gated B3,2,step 4: step 3 plus shape learning behind the gate
+core,2,step 4 plus restarts: the complete version of the first batch
+core -mixed ES,2,core without the probabilities for categorical hyperparameters
+core -roles,2,core without fixed roles
+core old B1,2,core with the fidelity control of round 1
+core ungated B3,2,core with shape learning in every generation
+core -swarm,2,core without the swarm
+core -ES,2,core without the evolution strategy
+core +B8,2,core plus a model that corrects the ranking of short trainings (dropped)
+core +B6,2,core plus a simple model that proposes one candidate (dropped)
+core +B8+B6,2,core plus both models (dropped)
+R2b core,2,"core without roles and restarts, but with the adaptive split; the base of the later rounds"
+R2b core (round-3 code),4,"R2b core, run with the program of round 3"
+R2b fixed share,2,R2b core with a fixed split
+R2b core -swarm,2,R2b core without the swarm
+R2b core -ES,2,R2b core without the evolution strategy
+R2b core +B6,2,R2b core plus the simple model
+R2b core +H1,3,R2b core plus extra generations of the evolution strategy on the start level
+R2b core +H1 strong,3,the same with twice the extra budget
+R2b core +H1+E2,3,the same as +H1 with weights that follow the rank agreement
+R2b core +H2,3,R2b core plus the finisher; the design that became BSES
+R2b core +H2 (round-4 code),5,"the same version, run with the program of round 5 (file bses_round4.py)"
+R2b core +E1,3,R2b core plus a full covariance matrix for the swarm and the evolution strategy
+R2b core +E1 ES only,3,the same for the evolution strategy only
+R2b core +E3,3,R2b core in which the path of the evolution strategy also pulls the swarm
+R2b core +E1+E3,3,both changes together
+E4 swarm of small ES,3,four small evolution strategies in place of the swarm and the evolution strategy
+R2b core +H2 at 60%,4,the finisher starts after 60% of the budget
+R2b core +H2 at 85%,4,the finisher starts after 85% of the budget
+R2b core +H2 cap 0.03,4,the finisher limits the step size to 0.03
+R2b core +H2 cap 0.1,4,the finisher limits the step size to 0.1
+H4a fast B1,5,+H2 with a fidelity control that reacts faster
+H4b fast B1 to full,5,H4a in which a race may also start with full trainings
+H4c fast B1 to full + full check,5,H4b that also compares the start level with full trainings
+H4d B1 to full,5,+H2 in which a race may also start with full trainings

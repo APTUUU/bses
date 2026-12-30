@@ -1,0 +1,144 @@
+{
+ "gpu_requested": "A10G",
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA A10",
+  "gpu_memory_mb": 22609,
+  "gpu_capability": "8.6",
+  "cudnn": 91002,
+  "driver_gpu_count": 1
+ },
+ "s_max": 1296,
+ "batch_size": 128,
+ "mid_config": {
+  "beta2": 0.9495,
+  "dropout": 0.15,
+  "learning_rate": 0.001,
+  "lr_floor": 0.1,
+  "warmup_fraction": 0.1,
+  "weight_decay": 0.005477
+ },
+ "same_seed": [
+  {
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.332299,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.332299,
+   "final_train_loss": 2.479599,
+   "wall_s": 59.99597,
+   "train_s": 59.528897,
+   "eval_s": 0.467063
+  },
+  {
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.332299,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.332299,
+   "final_train_loss": 2.479599,
+   "wall_s": 58.703442,
+   "train_s": 58.23351,
+   "eval_s": 0.469922
+  }
+ ],
+ "other_seed": {
+  "steps": 1296,
+  "seed": 2027,
+  "loss": 2.334931,
+  "diverged": false,
+  "diverged_step": null,
+  "raw_loss": 2.334931,
+  "final_train_loss": 2.431338,
+  "wall_s": 59.130167,
+  "train_s": 58.657585,
+  "eval_s": 0.472579
+ },
+ "same_seed_abs_diff": 0.0,
+ "other_seed_abs_diff": 0.002632,
+ "learning_rates": [
+  {
+   "learning_rate": 0.0001,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 3.492569,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 3.492569,
+   "final_train_loss": 3.601856,
+   "wall_s": 59.326258,
+   "train_s": 58.85459,
+   "eval_s": 0.471664
+  },
+  {
+   "learning_rate": 0.0003,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.846334,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.846334,
+   "final_train_loss": 2.982202,
+   "wall_s": 59.438672,
+   "train_s": 58.965204,
+   "eval_s": 0.473464
+  },
+  {
+   "learning_rate": 0.001,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.332299,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.332299,
+   "final_train_loss": 2.479599,
+   "wall_s": 59.528427,
+   "train_s": 59.054725,
+   "eval_s": 0.473696
+  },
+  {
+   "learning_rate": 0.003,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.154487,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.154487,
+   "final_train_loss": 2.290489,
+   "wall_s": 59.578636,
+   "train_s": 59.10472,
+   "eval_s": 0.473911
+  },
+  {
+   "learning_rate": 0.01,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 2.142484,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 2.142484,
+   "final_train_loss": 2.27901,
+   "wall_s": 59.590042,
+   "train_s": 59.115797,
+   "eval_s": 0.474239
+  }
+ ],
+ "full_training_wall_s": [
+  59.99597,
+  58.703442,
+  59.130167,
+  59.326258,
+  59.438672,
+  59.528427,
+  59.578636,
+  59.590042
+ ],
+ "peak_gpu_mb": 3818,
+ "full_training_wall_median_s": 59.483549,
+ "function_s": 482.161589,
+ "finished": 3029
+}

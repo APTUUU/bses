@@ -1,0 +1,37 @@
+family,comparison,a,b,pairs,a_better,a_worse,ties,win_rate,median_diff,p,tasks_a_better,tasks_a_worse,p_holm
+"Primary, pre-declared: 5 fresh tasks, seeds 10-29",H2 vs R2b core,R2b core +H2,R2b core,100,63,20,17,0.715,-0.0032839905692671895,1.1248317329609217e-05,5,0,1.1248317329609217e-05
+"Secondary 1: 7 new tasks, seeds 10-29",H2 vs R2b core,R2b core +H2,R2b core,140,58,44,38,0.55,0.0,0.21279102870306021,4,2,0.21279102870306021
+"Per task, fresh, seeds 10-29 (descriptive)",H2 vs R2b core: mfh3_bad,R2b core +H2,R2b core,20,10,5,5,0.625,-0.00375765102623149,0.12987015331443963,1,0,0.25974030662887926
+"Per task, fresh, seeds 10-29 (descriptive)",H2 vs R2b core: mfh6_moderate,R2b core +H2,R2b core,20,16,4,0,0.8,-0.04766369568789131,0.01531219482421875,1,0,0.07087864492080513
+"Per task, fresh, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_ranger_41146,R2b core +H2,R2b core,20,11,5,4,0.65,-0.0031094237962722357,0.2467325790406224,1,0,0.25974030662887926
+"Per task, fresh, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_xgboost_1067,R2b core +H2,R2b core,20,12,2,6,0.75,-0.0010622161145154574,0.014175728984161026,1,0,0.07087864492080513
+"Per task, fresh, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_super_41146,R2b core +H2,R2b core,20,14,4,2,0.75,-0.0014518596816192244,0.02166678008599439,1,0,0.07087864492080513
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_ranger_40981,R2b core +H2,R2b core,20,4,6,10,0.45,0.0,0.6908133505380759,0,1,1.0
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_ranger_1489,R2b core +H2,R2b core,20,13,6,1,0.675,-0.006640969684799568,0.041888066490352094,1,0,0.29321646543246466
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_ranger_1067,R2b core +H2,R2b core,20,12,7,1,0.625,-0.013433492369641031,0.46662150865694885,1,0,1.0
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_xgboost_1489,R2b core +H2,R2b core,20,11,8,1,0.575,-0.0030345316546393063,0.8373145543608991,1,0,1.0
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_xgboost_41146,R2b core +H2,R2b core,20,7,10,3,0.425,0.00014986058818957943,0.6273260411504213,0,1,1.0
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_super_40981,R2b core +H2,R2b core,20,5,1,14,0.6,0.0,0.19244889924455522,1,0,1.0
+"Per task, new tasks, seeds 10-29 (descriptive)",H2 vs R2b core: iaml_super_1067,R2b core +H2,R2b core,20,6,6,8,0.5,0.0,0.706850949421901,0,0,1.0
+"Round 3 again, final best known values: development, seeds 0-9",H2 vs R2b core,R2b core +H2,R2b core,70,34,13,23,0.65,0.0,0.004165091745429737,5,0,0.004165091745429737
+"Round 3 again, final best known values: fresh, seeds 0-9",H2 vs R2b core,R2b core +H2,R2b core,50,27,15,8,0.62,-0.0005150901163106427,0.06438450613610781,4,1,0.06438450613610781
+"Pooled, descriptive: every H2-vs-core pair (rounds 3 and confirmation)",H2 vs R2b core,R2b core +H2,R2b core,360,182,92,86,0.625,-0.0002772697971283773,3.1722182253217235e-07,14,2,3.1722182253217235e-07
+"By task family, descriptive (all seeds)",H2 vs R2b core: MFH synthetic tasks,R2b core +H2,R2b core,100,57,19,24,0.69,-0.007170120922986412,2.2372977290597825e-05,5,0,6.711893187179348e-05
+"By task family, descriptive (all seeds)",H2 vs R2b core: iaml tasks,R2b core +H2,R2b core,250,120,71,59,0.598,0.0,0.004746965473399529,8,2,0.009493930946799059
+"By task family, descriptive (all seeds)",H2 vs R2b core: nb301_cifar10,R2b core +H2,R2b core,10,5,2,3,0.65,-0.029236182349372197,0.125,1,0,0.125
+"Robustness, exploratory: development, seeds 0-9, against R2b core",H2 at 60% vs R2b core,R2b core +H2 at 60%,R2b core,70,44,19,7,0.6785714285714286,-0.0038520173805370976,0.0011254484532865947,5,0,0.004501793813146379
+"Robustness, exploratory: development, seeds 0-9, against R2b core",H2 at 85% vs R2b core,R2b core +H2 at 85%,R2b core,70,21,9,40,0.5857142857142857,0.0,0.042583386686463644,6,1,0.08516677337292729
+"Robustness, exploratory: development, seeds 0-9, against R2b core",H2 cap 0.03 vs R2b core,R2b core +H2 cap 0.03,R2b core,70,37,18,15,0.6357142857142857,-0.0009923319833471918,0.007880394810102326,5,0,0.02364118443030698
+"Robustness, exploratory: development, seeds 0-9, against R2b core",H2 cap 0.1 vs R2b core,R2b core +H2 cap 0.1,R2b core,70,28,16,26,0.5857142857142857,0.0,0.05196466844647418,5,1,0.08516677337292729
+"Robustness, exploratory: development, seeds 0-9, against default H2",H2 at 60% vs default H2,R2b core +H2 at 60%,R2b core +H2,70,33,32,5,0.5071428571428571,0.0,0.31131293519414593,3,4,0.7687465299763354
+"Robustness, exploratory: development, seeds 0-9, against default H2",H2 at 85% vs default H2,R2b core +H2 at 85%,R2b core +H2,70,20,28,22,0.44285714285714284,0.0,0.19218663249408385,1,4,0.7687465299763354
+"Robustness, exploratory: development, seeds 0-9, against default H2",H2 cap 0.03 vs default H2,R2b core +H2 cap 0.03,R2b core +H2,70,30,19,21,0.5785714285714286,0.0,0.21106427789101945,4,1,0.7687465299763354
+"Robustness, exploratory: development, seeds 0-9, against default H2",H2 cap 0.1 vs default H2,R2b core +H2 cap 0.1,R2b core +H2,70,19,20,31,0.4928571428571429,0.0,0.8060802552568908,1,4,0.8060802552568908
+"Context: H2 vs each baseline, fresh, seeds 10-29",H2 vs RS,R2b core +H2,RS,100,74,26,0,0.74,-0.04849437832044326,0.0002538168748363472,4,1,0.0007614506245090416
+"Context: H2 vs each baseline, fresh, seeds 10-29",H2 vs HB,R2b core +H2,HB,100,71,29,0,0.71,-0.021671717184874338,0.004862747585576055,4,1,0.004862747585576055
+"Context: H2 vs each baseline, fresh, seeds 10-29",H2 vs DEHB,R2b core +H2,DEHB,100,73,27,0,0.73,-0.026998670614456335,0.0008112475801067293,4,1,0.0016224951602134587
+"Context: H2 vs each baseline, fresh, seeds 10-29",H2 vs TPE,R2b core +H2,TPE,100,83,17,0,0.83,-0.08415874190152164,7.25290834204942e-12,5,0,2.901163336819768e-11
+"Context: H2 vs each baseline, new tasks, seeds 10-29",H2 vs RS,R2b core +H2,RS,140,89,51,0,0.6357142857142857,-0.06331391003275623,0.5136638428596525,5,2,1.0
+"Context: H2 vs each baseline, new tasks, seeds 10-29",H2 vs HB,R2b core +H2,HB,140,84,56,0,0.6,-0.038155116305357256,0.9403080560678773,3,2,1.0
+"Context: H2 vs each baseline, new tasks, seeds 10-29",H2 vs DEHB,R2b core +H2,DEHB,140,82,58,0,0.5857142857142857,-0.020521897099994257,0.3744375862332089,3,4,1.0
+"Context: H2 vs each baseline, new tasks, seeds 10-29",H2 vs TPE,R2b core +H2,TPE,140,95,45,0,0.6785714285714286,-0.05992308706378814,2.669615583856081e-06,6,1,1.0678462335424324e-05

@@ -1,0 +1,641 @@
+method,task,set,seed,first_difference_ffe,finisher_start_ffe,repeat_share_version,repeat_share_core,full_evals_after_split_version,full_evals_after_split_core
+R2b core +H2,mfh3_bad,fresh,10,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,10,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,10,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,10,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,11,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,11,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,11,37.814814814814845,37.7,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,11,39.03703703703718,39.0,0.008064516129032258,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,11,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,12,38.679999999999865,38.35,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,12,41.88999999999987,41.56,0.0,0.0,4,4
+R2b core +H2,iaml_ranger_41146,fresh,12,38.000000000000014,37.89,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,12,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,13,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,13,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,13,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,14,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,14,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,14,37.629629629629655,37.52,0.0,0.015384615384615385,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,14,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,14,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,15,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,15,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,15,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,15,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,15,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,16,38.29999999999992,37.97,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,16,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,16,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,16,39.03703703703718,39.0,0.0,0.008064516129032258,2,2
+R2b core +H2,iaml_super_41146,fresh,16,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,17,41.88999999999987,41.56,0.0,0.0,4,4
+R2b core +H2,mfh6_moderate,fresh,17,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,17,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,17,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,17,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,18,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,18,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,18,37.629629629629655,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,18,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,18,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,19,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,19,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,19,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,19,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,19,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,20,38.22999999999991,37.9,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,20,38.489999999999895,38.16,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,20,38.000000000000014,37.89,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,20,39.03703703703718,39.0,0.008064516129032258,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,20,38.74074074074082,38.63,0.0,0.015873015873015872,2,2
+R2b core +H2,mfh3_bad,fresh,21,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,21,38.679999999999865,38.35,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,21,38.000000000000014,37.89,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,21,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,21,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,22,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,22,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,22,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,22,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,22,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,23,41.669999999999874,41.56,0.0,0.0,2,3
+R2b core +H2,mfh6_moderate,fresh,23,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,23,38.000000000000014,37.89,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,23,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,23,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,24,38.29999999999992,37.97,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,24,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,24,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,24,39.03703703703718,39.0,0.008064516129032258,0.008064516129032258,2,2
+R2b core +H2,iaml_super_41146,fresh,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,25,38.489999999999895,38.16,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,25,38.489999999999895,38.16,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,25,37.814814814814845,37.7,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,25,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,25,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,26,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,26,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,26,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,26,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,27,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,27,37.79999999999989,37.69,0.0,0.0,2,4
+R2b core +H2,iaml_ranger_41146,fresh,27,38.74074074074073,38.07,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1067,fresh,27,38.92592592592605,38.81,0.0392156862745098,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,28,42.02999999999989,41.7,0.0,0.0,3,3
+R2b core +H2,mfh6_moderate,fresh,28,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,28,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,28,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,28,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,29,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,29,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,29,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,29,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,29,38.48148148148153,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,10,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1489,holdout,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,10,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,10,37.629629629629655,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_ranger_40981,holdout,11,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,11,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,11,38.2222222222222,37.89,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,11,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,11,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,11,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,11,38.03703703703707,37.7,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,12,39.111111111111256,39.0,0.0,0.016129032258064516,2,2
+R2b core +H2,iaml_ranger_1489,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1489,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,12,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,13,38.44444444444441,38.11,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,13,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,13,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,14,39.03703703703718,39.0,0.0,0.008064516129032258,2,2
+R2b core +H2,iaml_ranger_1489,holdout,14,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,14,38.4074074074074,38.07,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,14,39.03703703703718,39.0,0.008064516129032258,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,14,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,14,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,14,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,15,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,15,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,15,38.555555555555536,37.89,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,15,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,15,39.03703703703718,39.0,0.0,0.008064516129032258,2,2
+R2b core +H2,iaml_super_40981,holdout,15,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,15,38.4074074074074,38.07,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,16,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,16,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,16,38.74074074074082,38.63,0.0,0.0,2,3
+R2b core +H2,iaml_xgboost_1489,holdout,16,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,16,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,16,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,16,38.55555555555551,38.22,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,17,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,17,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,17,39.03703703703718,39.0,0.009708737864077669,0.0,2,2
+R2b core +H2,iaml_xgboost_1489,holdout,17,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,17,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,17,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,17,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,18,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,18,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,18,38.33333333333332,38.0,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,18,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,18,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,18,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,18,38.14814814814813,37.81,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,19,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,19,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,19,38.33333333333332,38.0,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,19,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,19,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,19,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,19,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,20,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,20,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,20,38.55555555555551,38.22,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,20,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,20,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,20,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,20,38.77777777777783,38.44,0.0,0.0,4,4
+R2b core +H2,iaml_ranger_40981,holdout,21,39.03703703703718,39.0,0.0,0.008064516129032258,2,2
+R2b core +H2,iaml_ranger_1489,holdout,21,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,21,38.2222222222222,37.89,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,21,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,21,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,21,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,21,38.000000000000014,37.89,0.0,0.0,4,4
+R2b core +H2,iaml_ranger_40981,holdout,22,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,22,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,22,38.66666666666666,38.33,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,22,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,22,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,22,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,22,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,23,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,23,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,23,38.96296296296305,38.63,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1489,holdout,23,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,23,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,23,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,23,38.259259259259245,37.93,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,24,38.74074074074082,38.63,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1489,holdout,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,24,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,24,38.66666666666666,38.33,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,25,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,25,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,25,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1489,holdout,25,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,25,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,25,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,25,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,26,38.44444444444441,38.11,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,26,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,27,38.44444444444441,38.11,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,27,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,27,38.481481481481524,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_40981,holdout,28,39.03703703703718,39.0,0.0,0.008064516129032258,2,2
+R2b core +H2,iaml_ranger_1489,holdout,28,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,28,38.2222222222222,37.89,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,28,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,28,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,28,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,28,38.59259259259262,38.26,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_40981,holdout,29,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1489,holdout,29,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_1067,holdout,29,38.55555555555551,38.22,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_1489,holdout,29,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_41146,holdout,29,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_40981,holdout,29,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_1067,holdout,29,38.55555555555561,38.44,0.0,0.0,3,3
+R2b core +H2 at 60%,mfh3_good,development,0,30.579999999999853,30.47,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,0,42.9699999999998,42.86,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,0,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,0,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,0,30.839999999999836,30.73,0.0,0.0,5,4
+R2b core +H2 at 85%,mfh3_terrible,development,0,43.229999999999784,43.12,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,0,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_terrible,development,0,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_good,development,0,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,0,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,0,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,0,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,0,33.66999999999991,33.56,0.0,0.0,5,3
+R2b core +H2 at 85%,mfh6_terrible,development,0,46.05999999999985,45.95,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh6_terrible,development,0,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_terrible,development,0,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_xgboost_40981,development,0,30.444444444444457,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_xgboost_40981,development,0,42.88888888888902,42.78,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,0,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,0,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,0,30.370370370370384,30.33,0.0,0.004761904761904762,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,0,43.51851851851874,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,0,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,0,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,0,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,0,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,0,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,0,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,1,34.18999999999987,34.08,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh3_good,development,1,46.579999999999814,46.47,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh3_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,1,33.66999999999991,33.56,0.0,0.0,3,5
+R2b core +H2 at 85%,mfh3_terrible,development,1,46.34999999999986,46.02,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,1,37.79999999999989,37.69,0.0,0.0,2,4
+R2b core +H2 cap 0.1,mfh3_terrible,development,1,37.79999999999989,37.69,0.0,0.0,4,4
+R2b core +H2 at 60%,mfh6_good,development,1,34.18999999999987,34.08,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh6_good,development,1,46.579999999999814,46.47,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh6_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,1,34.35999999999992,33.7,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,1,46.62999999999989,46.3,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,1,38.55999999999991,37.9,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,1,38.55999999999991,37.9,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,1,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,1,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,1,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,1,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,1,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,1,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,1,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,1,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,1,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,1,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,1,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,1,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,2,33.66999999999991,33.56,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh3_good,development,2,46.05999999999985,45.95,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh3_good,development,2,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,2,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,2,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_terrible,development,2,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_terrible,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_good,development,2,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,2,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,2,34.42999999999993,33.77,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,2,46.699999999999896,46.37,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,2,38.62999999999992,37.97,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,2,38.62999999999992,37.97,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,2,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,2,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,2,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,2,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,2,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,2,43.37037037037059,43.33,0.012345679012345678,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,2,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,2,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,2,31.255102040816386,31.21,0.005154639175257732,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,2,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,2,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,2,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,3,30.839999999999836,30.73,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,3,43.229999999999784,43.12,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,3,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,3,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,3,33.40999999999991,33.3,0.0,0.0,4,6
+R2b core +H2 at 85%,mfh3_terrible,development,3,46.15999999999987,45.83,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,3,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 cap 0.1,mfh3_terrible,development,3,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 at 60%,mfh6_good,development,3,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,3,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,3,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,3,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,3,33.769999999999925,33.44,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,3,46.36999999999989,46.04,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,3,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,3,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,3,34.22222222222219,34.11,0.0,0.0,6,6
+R2b core +H2 at 85%,iaml_xgboost_40981,development,3,47.0370370370371,46.7,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,3,38.59259259259262,38.26,0.0,0.0,5,5
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,3,38.59259259259262,38.26,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_super_1489,development,3,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,3,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,3,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,3,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,3,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,3,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,3,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,3,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,4,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,4,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,4,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,4,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,4,33.90999999999994,33.58,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh3_terrible,development,4,46.509999999999906,46.18,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh3_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 at 60%,mfh6_good,development,4,33.92999999999989,33.82,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh6_good,development,4,46.31999999999984,46.21,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh6_good,development,4,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,4,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,4,33.90999999999994,33.58,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,4,46.509999999999906,46.18,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,4,34.14814814814812,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,4,42.7037037037038,42.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,4,38.5555555555556,38.44,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,4,38.5555555555556,38.44,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,4,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,4,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,4,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,4,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,4,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,4,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,4,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,4,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,5,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,5,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,5,33.959999999999916,33.63,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh3_terrible,development,5,46.55999999999988,46.23,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,5,38.159999999999904,37.83,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh3_terrible,development,5,38.159999999999904,37.83,0.0,0.0,5,5
+R2b core +H2 at 60%,mfh6_good,development,5,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,5,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,5,33.40999999999991,33.3,0.0,0.0,5,4
+R2b core +H2 at 85%,mfh6_terrible,development,5,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,5,41.669999999999874,41.56,0.0,0.0,3,2
+R2b core +H2 cap 0.1,mfh6_terrible,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_xgboost_40981,development,5,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,5,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,5,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,5,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,5,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,5,43.51851851851874,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,5,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,5,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,5,31.255102040816386,31.21,0.005154639175257732,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,5,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,5,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,5,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,6,30.839999999999836,30.73,0.0,0.0,5,4
+R2b core +H2 at 85%,mfh3_good,development,6,43.229999999999784,43.12,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,6,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,6,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,6,33.40999999999991,33.3,0.0,0.0,6,6
+R2b core +H2 at 85%,mfh3_terrible,development,6,46.15999999999987,45.83,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,6,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 cap 0.1,mfh3_terrible,development,6,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 at 60%,mfh6_good,development,6,30.579999999999853,30.47,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,6,42.9699999999998,42.86,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,6,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,6,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,6,33.83999999999993,33.51,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,6,46.4399999999999,46.11,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,6,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,6,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,6,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,6,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,6,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,6,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,6,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,6,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,6,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,6,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,6,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,6,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,6,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,6,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,7,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,7,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,7,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,7,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,7,33.40999999999991,33.3,0.0,0.0,6,6
+R2b core +H2 at 85%,mfh3_terrible,development,7,46.15999999999987,45.83,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,7,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 cap 0.1,mfh3_terrible,development,7,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2 at 60%,mfh6_good,development,7,33.92999999999989,33.82,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh6_good,development,7,46.31999999999984,46.21,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh6_good,development,7,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,7,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,7,33.769999999999925,33.44,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,7,46.36999999999989,46.04,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,7,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,7,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,7,30.370370370370384,30.33,0.005291005291005291,0.0,4,4
+R2b core +H2 at 85%,iaml_xgboost_40981,development,7,43.074074074074254,42.96,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,7,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,7,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,7,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,7,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,7,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,7,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,7,31.255102040816386,31.21,0.02577319587628866,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,7,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,7,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,7,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,8,30.769999999999836,30.73,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,8,43.74999999999975,43.64,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,8,39.61999999999977,39.51,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,8,39.61999999999977,39.51,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,8,33.90999999999994,33.58,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh3_terrible,development,8,46.509999999999906,46.18,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_terrible,development,8,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh3_terrible,development,8,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 at 60%,mfh6_good,development,8,33.40999999999991,33.3,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh6_good,development,8,45.799999999999855,45.69,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_good,development,8,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,8,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,8,34.42999999999993,33.77,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,8,46.699999999999896,46.37,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,8,38.29999999999992,37.97,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,8,38.29999999999992,37.97,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,8,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,8,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,8,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,8,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,8,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,8,43.51851851851874,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,8,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,8,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,8,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,8,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,8,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,8,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_good,development,9,30.839999999999836,30.73,0.0,0.0,4,4
+R2b core +H2 at 85%,mfh3_good,development,9,43.229999999999784,43.12,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh3_good,development,9,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh3_good,development,9,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh3_terrible,development,9,33.40999999999991,33.3,0.0,0.0,4,5
+R2b core +H2 at 85%,mfh3_terrible,development,9,46.019999999999854,45.69,0.0,0.0,2,2
+R2b core +H2 cap 0.03,mfh3_terrible,development,9,41.669999999999874,41.56,0.0,0.0,3,3
+R2b core +H2 cap 0.1,mfh3_terrible,development,9,41.669999999999874,41.56,0.0,0.0,2,3
+R2b core +H2 at 60%,mfh6_good,development,9,33.66999999999991,33.56,0.0,0.0,3,3
+R2b core +H2 at 85%,mfh6_good,development,9,46.05999999999985,45.95,0.0,0.0,0,0
+R2b core +H2 cap 0.03,mfh6_good,development,9,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 cap 0.1,mfh6_good,development,9,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2 at 60%,mfh6_terrible,development,9,33.90999999999994,33.58,0.0,0.0,7,7
+R2b core +H2 at 85%,mfh6_terrible,development,9,46.509999999999906,46.18,0.0,0.0,1,1
+R2b core +H2 cap 0.03,mfh6_terrible,development,9,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 cap 0.1,mfh6_terrible,development,9,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2 at 60%,iaml_xgboost_40981,development,9,34.22222222222219,34.11,0.0,0.0,3,3
+R2b core +H2 at 85%,iaml_xgboost_40981,development,9,46.6666666666668,46.56,0.0,0.0,0,0
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,9,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,9,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2 at 60%,iaml_super_1489,development,9,30.370370370370384,30.33,0.0,0.0,4,4
+R2b core +H2 at 85%,iaml_super_1489,development,9,43.37037037037059,43.33,0.0,0.0,1,1
+R2b core +H2 cap 0.03,iaml_super_1489,development,9,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 cap 0.1,iaml_super_1489,development,9,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2 at 60%,nb301_cifar10,development,9,31.255102040816386,31.21,0.0,0.0,4,4
+R2b core +H2 at 85%,nb301_cifar10,development,9,44.63265306122456,44.59,0.0,0.0,1,1
+R2b core +H2 cap 0.03,nb301_cifar10,development,9,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2 cap 0.1,nb301_cifar10,development,9,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,0,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,0,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2,mfh6_good,development,0,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,0,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_40981,development,0,38.74074074074082,38.63,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,0,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,0,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,0,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,0,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,0,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,0,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,0,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,1,37.79999999999989,37.69,0.0,0.0,4,4
+R2b core +H2,mfh6_good,development,1,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,1,38.55999999999991,37.9,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,1,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,1,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,1,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,1,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,1,38.62999999999992,37.97,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,1,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,1,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,1,38.481481481481524,38.44,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,2,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_good,development,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,2,38.62999999999992,37.97,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,2,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,2,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,2,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,2,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,2,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,2,37.85185185185188,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,2,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,2,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,3,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,3,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2,mfh6_good,development,3,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,3,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,3,38.59259259259262,38.26,0.0,0.0,5,5
+R2b core +H2,iaml_super_1489,development,3,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,3,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,3,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_moderate,fresh,3,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,3,38.185185185185176,38.07,0.015625,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,3,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,3,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,4,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,mfh6_good,development,4,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,4,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,4,38.5555555555556,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,4,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,4,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,4,41.88999999999987,41.56,0.0,0.0,4,4
+R2b core +H2,mfh6_moderate,fresh,4,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,4,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,4,38.77777777777783,38.44,0.0,0.0,4,4
+R2b core +H2,iaml_super_41146,fresh,4,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,5,38.159999999999904,37.83,0.0,0.0,5,5
+R2b core +H2,mfh6_good,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,5,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_40981,development,5,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,5,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,5,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,5,37.79999999999989,37.69,0.0,0.0,3,2
+R2b core +H2,mfh6_moderate,fresh,5,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,5,38.185185185185176,38.07,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,5,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,5,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,6,39.0999999999998,38.99,0.0,0.0,3,2
+R2b core +H2,mfh3_terrible,development,6,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2,mfh6_good,development,6,38.83999999999982,38.73,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,6,38.03999999999992,37.71,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,6,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,6,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,6,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,6,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,6,38.31999999999985,38.21,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,6,37.629629629629655,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,6,39.111111111111256,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,6,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,7,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,7,41.95999999999988,41.63,0.0,0.0,3,3
+R2b core +H2,mfh6_good,development,7,38.059999999999874,37.95,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,7,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,7,38.92592592592605,38.81,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,7,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,7,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,7,38.60999999999986,38.28,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,7,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,iaml_ranger_41146,fresh,7,37.629629629629655,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,7,39.18518518518533,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,7,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,8,39.61999999999977,39.51,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,8,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,mfh6_good,development,8,41.669999999999874,41.56,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,8,38.29999999999992,37.97,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,8,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,8,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,8,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,8,38.489999999999895,38.16,0.0,0.0,5,5
+R2b core +H2,mfh6_moderate,fresh,8,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,8,38.55555555555561,38.44,0.0,0.0,2,2
+R2b core +H2,iaml_xgboost_1067,fresh,8,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,8,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,mfh3_good,development,9,39.0999999999998,38.99,0.0,0.0,2,2
+R2b core +H2,mfh3_terrible,development,9,41.669999999999874,41.56,0.0,0.0,3,3
+R2b core +H2,mfh6_good,development,9,37.79999999999989,37.69,0.0,0.0,2,2
+R2b core +H2,mfh6_terrible,development,9,38.10999999999993,37.78,0.0,0.0,5,5
+R2b core +H2,iaml_xgboost_40981,development,9,38.370370370370395,38.26,0.0,0.0,2,2
+R2b core +H2,iaml_super_1489,development,9,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,nb301_cifar10,development,9,40.17346938775519,40.13,0.0,0.0,2,2
+R2b core +H2,mfh3_bad,fresh,9,41.669999999999874,41.56,0.0,0.0,2,3
+R2b core +H2,mfh6_moderate,fresh,9,37.969999999999914,37.64,0.0,0.0,5,5
+R2b core +H2,iaml_ranger_41146,fresh,9,37.629629629629655,37.52,0.0,0.0,3,3
+R2b core +H2,iaml_xgboost_1067,fresh,9,39.03703703703718,39.0,0.0,0.0,2,2
+R2b core +H2,iaml_super_41146,fresh,9,39.111111111111256,39.0,0.0,0.0,2,2

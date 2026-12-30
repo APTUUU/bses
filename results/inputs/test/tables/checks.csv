@@ -1,0 +1,7 @@
+check,result,detail
+Every job has a result or a recorded failure,pass,"13160 jobs: 12920 ok, 240 exhausted, 0 failed, 0 missing"
+"Job ids, seeds, budget and commit are as launched",pass,"commit 0535d1c3211a, 20 seeds, B = 50"
+The code that ran is the frozen code,pass,launch commit 0535d1c3211a against v1.0-freeze; allowed changes: experiments/jobs/test.jsonl
+"Every ok run reached B, and no run went on after it",pass,12920 ok runs ended at cost 50 to 51
+Recomputed incumbents equal the stored ones and never get worse,pass,"search value, 13160 runs, 3232336 evaluations"
+Failures are under 1% and not all in one method,pass,0 of 13160 jobs failed (0.00%)

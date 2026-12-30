@@ -1,0 +1,267 @@
+task_id,metric,better,method_id,median,runs_with_incumbent,runs
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses,0.7004680335521698,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,random_search,0.7053299248218536,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.7048647403717041,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,dehb,0.6874557137489319,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.7040022015571594,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,tpe,0.6970328092575073,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.7071578502655029,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,pso,0.704609751701355,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,de,0.7018892467021942,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.6873256266117096,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.6992308497428894,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.686718612909317,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.69321608543396,20,20
+yahpo/lcbench/168910/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.6988026201725006,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses,0.8886816799640656,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,random_search,0.7929812967777252,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.8448002338409424,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,dehb,0.803429901599884,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.9152381420135498,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,tpe,0.868218719959259,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.7861939668655396,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,pso,0.8327433168888092,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,de,0.7871753573417664,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.893948882818222,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.8827957510948181,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.8902857005596161,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.8878406286239624,20,20
+yahpo/lcbench/189873/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.8843293786048889,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses,0.27123379707336426,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,random_search,0.21767137199640274,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.2553507834672928,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,dehb,0.21780607849359512,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.3326118737459183,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,tpe,0.2698247730731964,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.23143842816352844,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,pso,0.2501351833343506,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,de,0.22160226106643677,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.2847031056880951,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.2846921980381012,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.27187877893447876,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.27299433946609497,20,20
+yahpo/lcbench/168329/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.27123379707336426,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses,0.9512074887752533,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,random_search,0.9357696175575256,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.9364237785339355,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,dehb,0.9401121437549591,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.9471991062164307,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,tpe,0.9418620765209198,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.9421216547489166,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,pso,0.9331236481666565,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,de,0.9372422695159912,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.9488092958927155,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.9498016238212585,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.9497009813785553,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.9521586298942566,20,20
+yahpo/lcbench/189865/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.9495545029640198,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses,0.8126968443393707,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,random_search,0.7550069987773895,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.7534804344177246,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,dehb,0.7814913094043732,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.7871849536895752,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,tpe,0.793586790561676,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.7707823216915131,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,pso,0.7731010317802429,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,de,0.7895880937576294,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.8065919280052185,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.8091166615486145,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.7927057445049286,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.8175096809864044,20,20
+yahpo/lcbench/167190/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.8130027055740356,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses,0.3662603497505188,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,random_search,0.36883997917175293,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.36798858642578125,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,dehb,0.36941903829574585,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.36817897856235504,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,tpe,0.36885569989681244,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.3683997690677643,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,pso,0.3635065406560898,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,de,0.3646516501903534,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.36656011641025543,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.36859235167503357,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.3673452287912369,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.36787424981594086,20,20
+yahpo/lcbench/167201/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.3674317002296448,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses,0.9672166109085083,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,random_search,0.9585682451725006,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.9625705480575562,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,dehb,0.9614008963108063,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.9664835631847382,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,tpe,0.9627633392810822,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.9607555866241455,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,pso,0.959497481584549,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,de,0.9591491222381592,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.9680370390415192,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.9646621644496918,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.9692369401454926,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.9665693640708923,20,20
+yahpo/lcbench/167152/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.9668919444084167,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses,0.8346109092235565,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,random_search,0.8105059266090393,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,hyperband,0.795467883348465,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,dehb,0.8160454630851746,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,smac_mf,0.8506001830101013,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,tpe,0.8097962141036987,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,cmaes,0.7919926047325134,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,pso,0.756070077419281,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,de,0.7767448425292969,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses_A1,0.8376731276512146,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses_A2,0.8234953582286835,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses_A3,0.8327848613262177,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses_A4,0.8378581702709198,20,20
+yahpo/lcbench/146212/epoch,test balanced accuracy at epoch 52,higher,bses_A5,0.802960067987442,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses,90.66550827026367,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,random_search,90.15780639648438,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,hyperband,89.95352172851562,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,dehb,90.4906997680664,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,smac_mf,90.12910461425781,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,tpe,90.97187805175781,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,cmaes,90.66951751708984,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,pso,90.21810913085938,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,de,90.29328536987305,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses_A1,90.98521423339844,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses_A2,90.4906005859375,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses_A3,90.76726913452148,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses_A4,90.53631210327148,20,20
+jahs_bench_201/cifar10,test accuracy (%) at epoch 200,higher,bses_A5,90.51862335205078,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses,94.3506851196289,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,random_search,94.27790451049805,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,hyperband,94.39936828613281,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,dehb,94.43899536132812,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,smac_mf,94.31237411499023,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,tpe,94.32720565795898,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,cmaes,94.57096099853516,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,pso,94.2100601196289,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,de,94.16358184814453,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses_A1,94.56025314331055,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses_A2,94.30939102172852,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses_A3,94.48554611206055,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses_A4,94.27516174316406,20,20
+jahs_bench_201/fashion_mnist,test accuracy (%) at epoch 200,higher,bses_A5,94.36402893066406,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses,94.76602172851562,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,random_search,94.27933120727539,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,hyperband,94.48362350463867,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,dehb,94.44324111938477,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,smac_mf,94.56648254394531,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,tpe,94.56209564208984,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,cmaes,94.64474105834961,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,pso,94.40434265136719,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,de,94.27120208740234,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses_A1,94.78998184204102,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses_A2,94.41465377807617,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses_A3,94.67435455322266,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses_A4,94.63269424438477,20,20
+jahs_bench_201/colorectal_histology,test accuracy (%) at epoch 200,higher,bses_A5,94.69755554199219,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses,-0.33826588450771133,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,random_search,-0.3299370723988808,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,hyperband,-0.3290915445819298,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,dehb,-0.33256559166724387,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,smac_mf,-0.3335025109920089,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,tpe,-0.3364712238203609,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,cmaes,-0.3327689916062688,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,pso,-0.3328212262384973,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,de,-0.3340891718020558,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses_A1,-0.33980446658168795,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses_A2,-0.33433384378504627,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses_A3,-0.3381555663013458,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses_A4,-0.3375919383858026,20,20
+bolt/qwen3_8b_lora/tokens,minus the noiseless score at full fidelity,lower,bses_A5,-0.33697740796439213,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses,-0.3228506137486047,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,random_search,-0.32297241497969686,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,hyperband,-0.32894921714572334,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,dehb,-0.32697992376424523,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,smac_mf,-0.32860462613634844,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,tpe,-0.3303944930786571,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,cmaes,-0.320690678283432,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,pso,-0.31731070128259375,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,de,-0.3265711089853909,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses_A1,-0.32270579872159466,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses_A2,-0.3284649343049857,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses_A3,-0.3228506137486047,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses_A4,-0.3228506137486047,20,20
+bolt/qwen3_8b_lora/model_size,minus the noiseless score at full fidelity,lower,bses_A5,-0.3268959568316703,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,random_search,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,hyperband,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,dehb,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,tpe,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,cmaes,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,pso,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,de,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,-1.7,20,20
+hpo_rl_bench/DQN/Breakout-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,-1.7,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses,-348.0625,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,random_search,-186.875,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,hyperband,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,dehb,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,-348.0625,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,tpe,-353.35,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,cmaes,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,pso,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,de,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,-342.775,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,-348.0625,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,-66.225,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,-353.35,20,20
+hpo_rl_bench/DQN/CartPole-v1,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,-353.35,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,random_search,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,hyperband,-1390.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,dehb,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,tpe,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,cmaes,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,pso,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,de,-1387.5,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,-1417.0,20,20
+hpo_rl_bench/PPO/Seaquest-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,-1417.0,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses,-2246.039014475,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,random_search,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,hyperband,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,dehb,-2185.9784937875,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,-1855.6132898250003,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,tpe,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,cmaes,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,pso,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,de,-2125.9179731000004,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,-2246.039014475,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,-2246.039014475,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,-2246.039014475,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,-2246.039014475,20,20
+hpo_rl_bench/PPO/Hopper-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,-2246.039014475,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses,-959.930752725,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,random_search,-1897.8941994499999,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,hyperband,-1165.1291688125,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,dehb,-958.8716952,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,-1340.8293626375,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,tpe,-1897.8941994499999,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,cmaes,-1897.8941994499999,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,pso,-1897.8941994499999,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,de,-1872.1392809625,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,-960.5458733250001,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,-959.3156321250001,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,-959.3156321250001,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,-960.5458733250001,20,20
+hpo_rl_bench/SAC/Ant-v2,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,-960.5458733250001,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses,156.17308921249997,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,random_search,155.82990317499997,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,hyperband,157.3296442,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,dehb,154.67334818749998,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,smac_mf,157.3296442,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,tpe,157.3296442,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,cmaes,139.15451000000002,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,pso,155.82990317499997,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,de,155.82990317499997,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A1,139.340787825,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A2,140.6941110125,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A3,157.3296442,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A4,152.14284072499999,20,20
+hpo_rl_bench/SAC/Pendulum-v0,minus the mean return over seeds 6-9 at index 100,lower,bses_A5,153.29939571249997,20,20

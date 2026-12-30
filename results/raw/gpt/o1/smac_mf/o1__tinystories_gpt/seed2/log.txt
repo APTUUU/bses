@@ -1,0 +1,281 @@
+[INFO][abstract_initial_design.py:91] Reducing the number of initial configurations from 60 to 12 (max_ratio == 0.25).
+[WARNING][target_function_runner.py:74] The argument instance is not set by SMAC: Consider removing it from the target function.
+[WARNING][target_function_runner.py:74] The argument cutoff is not set by SMAC: Consider removing it from the target function.
+[INFO][abstract_initial_design.py:143] Using 12 initial design configurations and 0 additional configurations.
+[INFO][abstract_intensifier.py:313] Using only one seed for deterministic scenario.
+[INFO][successive_halving.py:164] Successive Halving uses budget type BUDGETS with eta 3, min budget 48, and max budget 1296.
+[INFO][successive_halving.py:328] Number of configs in stage:
+[INFO][successive_halving.py:330] --- Bracket 0: [27, 9, 3, 1]
+[INFO][successive_halving.py:330] --- Bracket 1: [12, 4, 1]
+[INFO][successive_halving.py:330] --- Bracket 2: [6, 2]
+[INFO][successive_halving.py:330] --- Bracket 3: [4]
+[INFO][successive_halving.py:332] Budgets in stage:
+[INFO][successive_halving.py:334] --- Bracket 0: [48.0, 144.0, 432.0, 1296.0]
+[INFO][successive_halving.py:334] --- Bracket 1: [144.0, 432.0, 1296.0]
+[INFO][successive_halving.py:334] --- Bracket 2: [432.0, 1296.0]
+[INFO][successive_halving.py:334] --- Bracket 3: [1296.0]
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:523] Added config 0496e2 as new incumbent because there are no incumbents yet.
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 8285c9 and rejected config 0496e2 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 0e9b16 and rejected config 8285c9 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 7d2597 and rejected config 0e9b16 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 25: cum_cost 1.000 incumbent None
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config bfd52e and rejected config 7d2597 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 6ecd61 and rejected config bfd52e as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 50: cum_cost 5.778 incumbent 2.274304624646902
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 6ed012 and rejected config 6ecd61 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 75: cum_cost 15.519 incumbent 2.2589903734624386
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 100: cum_cost 17.111 incumbent 2.2589903734624386
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config d2f5f9 and rejected config 6ed012 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 125: cum_cost 24.111 incumbent 2.155365537852049
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 1a4b7a and rejected config d2f5f9 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config b2cbb2 and rejected config 1a4b7a as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 150: cum_cost 31.407 incumbent 2.1392829827964306
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 175: cum_cost 35.000 incumbent 2.1392829827964306
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config a9431b and rejected config b2cbb2 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 6f8a80 and rejected config a9431b as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+[INFO][abstract_intensifier.py:630] Added config 5b0ae6 and rejected config 6f8a80 as incumbent because it is not better than the incumbents on 1 instances: 
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 200: cum_cost 44.444 incumbent 2.006780691444874
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+eval 225: cum_cost 47.296 incumbent 2.006780691444874
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+number of parameters: 4.21M
+{"status": "ok", "error": null, "n_evals": 242, "total_cost": 50.44444444444444, "incumbent_value": 2.006780691444874, "wall_time_s": 3131.351602274}

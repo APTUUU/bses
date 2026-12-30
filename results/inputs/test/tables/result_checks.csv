@@ -1,0 +1,8 @@
+check,result,detail
+Failures are under 1% and not all in one method,pass,0 of 13160 jobs failed (0.00%)
+"Incumbent curves (search value) never get worse, and every run stops at B",pass,"12920 ok runs ended at cost 50 to 51; search value, 13160 runs, 3232336 evaluations"
+Random search ends worse than DEHB and SMAC on most YAHPO tasks,pass,worse than DEHB on 21 and than SMAC with Hyperband on 30 of 32
+Results on 2-3 tasks look like carps's published baselines,to do,by hand: the published results are not in this repository; tables/final_search_values.csv holds ours
+The ablations give other results than BSES (per variant),pass,"ties: A1 7 of 47, A2 9 of 47, A3 10 of 47, A4 13 of 47, A5 12 of 47"
+Test metrics were not used during the search,pass,"no run code asks for a test metric; JAHS servers loaded only [('valid-acc',)]"
+Every method ran the same tasks and seeds,pass,"47 tasks, 14 methods, 20 seeds"

@@ -1,0 +1,42 @@
+{
+ "steps": 50,
+ "config": {
+  "beta2": 0.9495,
+  "dropout": 0.15,
+  "learning_rate": 0.001,
+  "lr_floor": 0.1,
+  "warmup_fraction": 0.1,
+  "weight_decay": 0.0054772255751
+ },
+ "loss": 4.942627526819706,
+ "eval": {
+  "eval_index": 0,
+  "steps": 50,
+  "seed": 3831201730,
+  "warmup_steps": 5,
+  "loss": 4.942627526819706,
+  "final_train_loss": 5.09824275970459,
+  "wall_s": 3.68099242,
+  "train_s": 3.222535358999999,
+  "eval_s": 0.4584536039999989
+ },
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA A10",
+  "gpu_memory_mb": 22609,
+  "gpu_capability": "8.6",
+  "cudnn": 91002,
+  "driver_gpu_count": 1
+ },
+ "nvidia_smi": "NVIDIA A10, 23028 MiB, 620.70.10",
+ "data_check_s": 2.0579518309999996,
+ "device_load_s": 0.2428578039999998,
+ "training_call_s": 3.686070203781128,
+ "function_s": 9.412715435028076,
+ "peak_gpu_memory_mb": 2410,
+ "code_commit": "89f037ccf9e55da7436a3309c6558bdb5213d387",
+ "code_dirty": true,
+ "finished": 0
+}

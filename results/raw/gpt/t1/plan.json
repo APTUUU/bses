@@ -1,0 +1,325 @@
+{
+ "items": [
+  {
+   "method": "bses",
+   "run_seed": 0,
+   "job_id": "85b9d72820493b57",
+   "eval_index": 429,
+   "seed": 4059659665,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.94483770251,
+    "dropout": 0.025701072484,
+    "learning_rate": 0.0018695716452,
+    "lr_floor": 0.177209863297,
+    "warmup_fraction": 0.1525231939666,
+    "weight_decay": 0.0078175119882
+   },
+   "stored_value": 2.0568532198667526,
+   "cum_cost": 43.333333333333336,
+   "changed_after_B": false
+  },
+  {
+   "method": "bses",
+   "run_seed": 1,
+   "job_id": "7122ea705e6eebd5",
+   "eval_index": 387,
+   "seed": 521014107,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9412455713485,
+    "dropout": 0.0087013214452,
+    "learning_rate": 0.002876537326,
+    "lr_floor": 0.1541805642085,
+    "warmup_fraction": 0.180992233244,
+    "weight_decay": 0.0007056997619
+   },
+   "stored_value": 2.013031205162406,
+   "cum_cost": 42.96296296296296,
+   "changed_after_B": false
+  },
+  {
+   "method": "bses",
+   "run_seed": 2,
+   "job_id": "30786a58dc44e798",
+   "eval_index": 42,
+   "seed": 3504205321,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9518858019606,
+    "dropout": 0.0537130024263,
+    "learning_rate": 0.0040422091507,
+    "lr_floor": 0.0492635067333,
+    "warmup_fraction": 0.1714491970353,
+    "weight_decay": 0.2028138976213
+   },
+   "stored_value": 2.0147991869598627,
+   "cum_cost": 4.333333333333333,
+   "changed_after_B": false
+  },
+  {
+   "method": "bses",
+   "run_seed": 3,
+   "job_id": "0556d9401c7ef2c0",
+   "eval_index": 451,
+   "seed": 1124637633,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9511825699781,
+    "dropout": 0.0029862056616,
+    "learning_rate": 0.0025833020774,
+    "lr_floor": 0.1740293013217,
+    "warmup_fraction": 0.1873365122066,
+    "weight_decay": 0.0001062610361
+   },
+   "stored_value": 2.015659471973777,
+   "cum_cost": 47.48148148148148,
+   "changed_after_B": false
+  },
+  {
+   "method": "random_search",
+   "run_seed": 0,
+   "job_id": "b590c7ae9a96b27c",
+   "eval_index": 18,
+   "seed": 1046925682,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9002676181755,
+    "dropout": 0.005061502011,
+    "learning_rate": 0.009099278915,
+    "lr_floor": 0.0181771464065,
+    "warmup_fraction": 0.1237652336483,
+    "weight_decay": 0.1611075049164
+   },
+   "stored_value": 1.999019941315055,
+   "cum_cost": 19.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "random_search",
+   "run_seed": 1,
+   "job_id": "abaea58d566d2d11",
+   "eval_index": 46,
+   "seed": 2102060310,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9343227932545,
+    "dropout": 0.0077777378353,
+    "learning_rate": 0.008125942777,
+    "lr_floor": 0.1856218157001,
+    "warmup_fraction": 0.1036065123189,
+    "weight_decay": 0.2778193161792
+   },
+   "stored_value": 2.0171699933707714,
+   "cum_cost": 47.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "random_search",
+   "run_seed": 2,
+   "job_id": "cf6ad38ab7447ee6",
+   "eval_index": 14,
+   "seed": 699549556,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9595746082893,
+    "dropout": 0.0083232893958,
+    "learning_rate": 0.0024869932669,
+    "lr_floor": 0.1086637275866,
+    "warmup_fraction": 0.1092777939929,
+    "weight_decay": 0.0005286330966
+   },
+   "stored_value": 2.021687541157007,
+   "cum_cost": 15.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "random_search",
+   "run_seed": 3,
+   "job_id": "97e37d1749c3d357",
+   "eval_index": 31,
+   "seed": 3547657740,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9307336591678,
+    "dropout": 0.0646222597939,
+    "learning_rate": 0.0042395982321,
+    "lr_floor": 0.0574233833186,
+    "warmup_fraction": 0.0755681407777,
+    "weight_decay": 0.0571696770871
+   },
+   "stored_value": 2.054465649649501,
+   "cum_cost": 32.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "dehb",
+   "run_seed": 0,
+   "job_id": "e144a3ba6667ba4b",
+   "eval_index": 189,
+   "seed": 653462365,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9433507842003,
+    "dropout": 0.102350353933,
+    "learning_rate": 0.0046594134196,
+    "lr_floor": 0.1417885334115,
+    "warmup_fraction": 0.0940839483216,
+    "weight_decay": 0.0061580669184
+   },
+   "stored_value": 2.0772387608885765,
+   "cum_cost": 40.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "dehb",
+   "run_seed": 1,
+   "job_id": "885325c007a653c8",
+   "eval_index": 192,
+   "seed": 169696533,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9455740728527,
+    "dropout": 0.0315463577109,
+    "learning_rate": 0.0031230043929,
+    "lr_floor": 0.1253446015638,
+    "warmup_fraction": 0.1379569069012,
+    "weight_decay": 0.0028471690748
+   },
+   "stored_value": 2.02267999202013,
+   "cum_cost": 43.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "dehb",
+   "run_seed": 2,
+   "job_id": "283f8ba58827094a",
+   "eval_index": 62,
+   "seed": 714869886,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9921752981877,
+    "dropout": 0.0232385891894,
+    "learning_rate": 0.0026357834804,
+    "lr_floor": 0.12179881718,
+    "warmup_fraction": 0.1824688617378,
+    "weight_decay": 0.0023397327522
+   },
+   "stored_value": 2.018820308148861,
+   "cum_cost": 13.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "dehb",
+   "run_seed": 3,
+   "job_id": "9b64d033c8096e64",
+   "eval_index": 125,
+   "seed": 654533834,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9552946904868,
+    "dropout": 0.0012546944397,
+    "learning_rate": 0.0044930230313,
+    "lr_floor": 0.1860248346065,
+    "warmup_fraction": 0.0979145481856,
+    "weight_decay": 0.0104818979093
+   },
+   "stored_value": 2.0066811442375183,
+   "cum_cost": 26.0,
+   "changed_after_B": false
+  },
+  {
+   "method": "smac_mf",
+   "run_seed": 0,
+   "job_id": "db6e8ed699b5109d",
+   "eval_index": 190,
+   "seed": 387544670,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9155522169912,
+    "dropout": 0.0336307229125,
+    "learning_rate": 0.0065686460128,
+    "lr_floor": 0.0705652310046,
+    "warmup_fraction": 0.1761632507354,
+    "weight_decay": 0.0001103128039
+   },
+   "stored_value": 2.011337596923113,
+   "cum_cost": 38.77777777777778,
+   "changed_after_B": false
+  },
+  {
+   "method": "smac_mf",
+   "run_seed": 1,
+   "job_id": "46f5ffc5b40147e1",
+   "eval_index": 196,
+   "seed": 3819682041,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9491132218632,
+    "dropout": 0.0144970965892,
+    "learning_rate": 0.0067463417322,
+    "lr_floor": 0.1924561704955,
+    "warmup_fraction": 0.1759139019206,
+    "weight_decay": 0.0009730332396
+   },
+   "stored_value": 2.0002805832773447,
+   "cum_cost": 41.44444444444444,
+   "changed_after_B": false
+  },
+  {
+   "method": "smac_mf",
+   "run_seed": 2,
+   "job_id": "7e79999b08d15324",
+   "eval_index": 197,
+   "seed": 3858100698,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9356861405881,
+    "dropout": 0.0099216701094,
+    "learning_rate": 0.0098614627871,
+    "lr_floor": 0.0403374758096,
+    "warmup_fraction": 0.1949550515329,
+    "weight_decay": 0.0001120423284
+   },
+   "stored_value": 2.006780691444874,
+   "cum_cost": 42.44444444444444,
+   "changed_after_B": false
+  },
+  {
+   "method": "smac_mf",
+   "run_seed": 3,
+   "job_id": "5fd6e1a5fdc7930f",
+   "eval_index": 199,
+   "seed": 212975922,
+   "steps": 1296,
+   "config": {
+    "beta2": 0.9460444302081,
+    "dropout": 0.0135541307276,
+    "learning_rate": 0.0049264197367,
+    "lr_floor": 0.1166483013432,
+    "warmup_fraction": 0.1997931285577,
+    "weight_decay": 0.2851386040159
+   },
+   "stored_value": 1.9854289535433054,
+   "cum_cost": 43.77777777777778,
+   "changed_after_B": true
+  }
+ ],
+ "s1_runs": {
+  "bses": 2,
+  "random_search": 1,
+  "dehb": 2,
+  "smac_mf": 1
+ },
+ "failed_runs": [],
+ "s1": {
+  "prompts": [
+   "Once upon a time,",
+   "One day, a little girl named Lily",
+   "The dog was very sad because"
+  ],
+  "seed": 2026,
+  "temperature": 0.8,
+  "n_new": 200
+ }
+}

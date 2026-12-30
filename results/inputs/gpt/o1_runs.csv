@@ -1,0 +1,17 @@
+method,seed,status,error,stop_reason,n_evals,total_cost,n_full_fidelity_evals
+BSES,0,ok,,budget,512,50.0,11
+BSES,1,ok,,budget,431,50.25925925925926,11
+BSES,2,ok,,budget,431,50.25925925925926,11
+BSES,3,ok,,budget,472,50.2962962962963,11
+Random search,0,ok,,budget,50,50.0,50
+Random search,1,ok,,budget,50,50.0,50
+Random search,2,ok,,budget,50,50.0,50
+Random search,3,ok,,budget,50,50.0,50
+DEHB,0,ok,,budget,244,50.0,25
+DEHB,1,ok,,budget,244,50.0,25
+DEHB,2,ok,,budget,244,50.0,25
+DEHB,3,ok,,budget,244,50.0,25
+SMAC with Hyperband,0,ok,,budget,243,50.77777777777778,25
+SMAC with Hyperband,1,ok,,budget,242,50.44444444444444,25
+SMAC with Hyperband,2,ok,,budget,242,50.44444444444444,25
+SMAC with Hyperband,3,ok,,budget,243,50.77777777777778,25

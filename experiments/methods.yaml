@@ -1,0 +1,150 @@
+# Baselines and BSES variants: package versions and settings.
+# Never change without asking (study rule 1).
+#
+# Every baseline runs with its package defaults, through carps 1.1.0's own
+# optimizer config (carps_config: a file under carps/configs/optimizer/). The
+# carps configs were checked against the packages' own defaults (tests/test_methods.py):
+# SMAC Hyperband eta=3; DEHB mutation 0.5, crossover 0.5, rand1_bin, eta 3; Nevergrad DE and CMA-ES
+# with their constructor defaults; Optuna TPESampler with its defaults.
+#
+# Shared by all methods (experiments/runner.py):
+# - n_trials = B (50) is given to every carps optimizer as task.optimization_resources.n_trials, the way
+#   carps counts budget (full-fidelity equivalents). It is NOT the stop rule: the runner drives
+#   ask/tell and the ledger (benchmarks/cost.py) stops the run once the total cost reaches B. Settings
+#   that depend on n_trials therefore see 50 for every method: SMAC's initial design
+#   (at most 0.25 x n_trials = 12 configurations) and Nevergrad's budget argument.
+# - Seed: the job's seed, wherever the carps config takes one (SMAC scenario, DEHB, Optuna sampler,
+#   Nevergrad), and the seed of the search space (random search samples from it).
+# - Full-fidelity-only methods evaluate at the task's maximum fidelity.
+# - BoLT: DEHB, SMAC and Hyperband see the cost as their fidelity (benchmarks/fidelity_map.py).
+# - Optimizer output folders (SMAC, DEHB) go to a temporary folder and are not kept; the result files
+#   are written by the runner.
+
+packages:  # from package metadata of requirements/main.lock; checked by tests/test_methods.py
+  carps: 1.1.0
+  smac: 2.4.1
+  dehb: 0.1.2
+  optuna: 5.1.0
+  nevergrad: 1.0.12
+  configspace: 1.2.2
+
+n_trials: budget  # = B, see above
+
+methods:
+  random_search:
+    label: Random search
+    kind: carps
+    carps_config: randomsearch/config.yaml
+    fidelity: full
+    phases: [pilot, dev, test]
+  hyperband:
+    label: Hyperband
+    kind: carps
+    carps_config: smac20/hyperband.yaml   # SMAC HyperbandFacade, eta 3 (SMAC default)
+    fidelity: multi
+    phases: [pilot, dev, test]
+  dehb:
+    label: DEHB
+    kind: carps
+    carps_config: dehb/multifidelity.yaml
+    fidelity: multi
+    phases: [pilot, dev, test]
+  smac_mf:
+    label: SMAC with Hyperband
+    kind: carps
+    carps_config: smac20/multifidelity.yaml   # SMAC MultiFidelityFacade with the Hyperband intensifier, eta 3
+    fidelity: multi
+    phases: [pilot, dev, test]
+  tpe:
+    label: TPE
+    kind: carps
+    carps_config: optuna/SO_TPE.yaml   # Optuna TPESampler, full fidelity only
+    fidelity: full
+    phases: [pilot, dev, test]
+  cmaes:
+    label: CMA-ES
+    kind: carps
+    # Plan: "Optuna or Nevergrad". Nevergrad's, because carps ships a config for it and it handles
+    # categorical hyperparameters itself (Optuna's CmaEsSampler samples them at random).
+    carps_config: nevergrad/cmaes.yaml
+    fidelity: full
+    phases: [pilot, dev, test]
+  pso:
+    label: PSO
+    kind: carps
+    # carps 1.1.0 ships no PSO config: carps's Nevergrad wrapper with Nevergrad's registry optimizer
+    # "PSO" (its defaults), the same way carps's nevergrad/default.yaml runs "NGOpt".
+    carps_config: nevergrad/base.yaml
+    overrides:
+      optimizer:
+        nevergrad_cfg: {optimizer_name: PSO, seed: "${seed}"}
+        optimizer_cfg: null
+    fidelity: full
+    phases: [pilot, dev, test]
+  de:
+    label: DE
+    kind: carps
+    carps_config: nevergrad/DE.yaml
+    fidelity: full
+    phases: [pilot, dev, test]
+  bses_dummy:
+    label: Dummy (BSES adapter path)
+    kind: bses_adapter
+    inner: dummy   # bses_carps/dummy.py: random points at random kept levels; a pipeline stand-in
+    fidelity: multi
+    phases: [pilot]
+
+  # ---- BSES. docs/bses_spec.md sections 6 and 8. ------------------------
+  # Through bses_carps/adapter.py (inner "bses" = bses.optimizer.BSES). `settings` are overrides of
+  # bses/defaults.py, checked there against the allowed values of spec section 6; the budget is B from
+  # the job. The development settings S01-S17 (spec section 7) are in experiments/sensitivity.yaml.
+  # At the freeze (rule D2-a in docs/protocols/development_phase.md) `bses` gets the frozen default's settings. The ablations take
+  # `bses`'s settings through `base: bses` and change one switch. If the frozen default already has
+  # one of these components off, that variant must be rewritten as "with the component" (spec section 8).
+  bses:
+    label: BSES
+    kind: bses_adapter
+    inner: bses
+    settings: {}   # the defaults of spec section 6 ("R2b core + H2")
+    fidelity: multi
+    phases: [test]
+  bses_A1:
+    label: BSES without the swarm (A1)
+    base: bses
+    kind: bses_adapter
+    inner: bses
+    fidelity: multi
+    settings: {swarm: "off"}   # ES and the random point fill all slots
+    phases: [test]
+  bses_A2:
+    label: BSES without the ES (A2)
+    base: bses
+    kind: bses_adapter
+    inner: bses
+    fidelity: multi
+    settings: {es: "off"}      # also removes B3 and H2, which act on the ES
+    phases: [test]
+  bses_A3:
+    label: BSES without B1 (A3)
+    base: bses
+    kind: bses_adapter
+    inner: bses
+    fidelity: multi
+    settings: {b1: "off"}      # fixed start level, no probes
+    phases: [test]
+  bses_A4:
+    label: BSES without B3 (A4)
+    base: bses
+    kind: bses_adapter
+    inner: bses
+    fidelity: multi
+    settings: {b3: "off"}
+    phases: [test]
+  bses_A5:
+    label: BSES without H2 (A5)
+    base: bses
+    kind: bses_adapter
+    inner: bses
+    fidelity: multi
+    settings: {h2: "off"}
+    phases: [test]

@@ -1,0 +1,992 @@
+{
+ "task_id": "hpo_rl_bench/PPO/Seaquest-v0",
+ "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "n_configs": 0,
+ "configs": [],
+ "rows": [
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -210.66666666666666,
+   "score": -191.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -189.33333333333334,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -126.66666666666667,
+   "score": -160.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -153.33333333333334,
+   "score": -270.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -321.3333333333333,
+   "score": -161.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -393.3333333333333,
+   "score": -596.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -513.3333333333334,
+   "score": -657.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -500.6666666666667,
+   "score": -489.0
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -651.3333333333334,
+   "score": -307.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -318.0,
+   "score": -558.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -316.6666666666667,
+   "score": -282.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -332.6666666666667,
+   "score": -628.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -206.0,
+   "score": -351.5
+  },
+  {
+   "config": {
+    "lr": -6,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -140.0,
+   "score": -209.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -223.33333333333334,
+   "score": -231.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -264.6666666666667,
+   "score": -275.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -440.6666666666667,
+   "score": -430.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -284.0,
+   "score": -363.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -478.6666666666667,
+   "score": -374.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -553.3333333333334,
+   "score": -500.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -932.0,
+   "score": -868.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -912.0,
+   "score": -977.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -910.0,
+   "score": -769.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -799.3333333333334,
+   "score": -789.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -787.3333333333334,
+   "score": -798.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -786.0,
+   "score": -791.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -779.3333333333334,
+   "score": -784.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -792.0,
+   "score": -784.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -786.0,
+   "score": -790.5
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -758.0,
+   "score": -746.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -771.3333333333334,
+   "score": -746.0
+  },
+  {
+   "config": {
+    "lr": -5,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -764.6666666666666,
+   "score": -757.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -240.66666666666666,
+   "score": -378.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -288.6666666666667,
+   "score": -331.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -285.3333333333333,
+   "score": -307.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -568.0,
+   "score": -583.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -908.3333333333334,
+   "score": -994.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -752.6666666666666,
+   "score": -1020.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -1410.0,
+   "score": -1249.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -1338.0,
+   "score": -1442.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -1298.6666666666667,
+   "score": -1369.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -1309.3333333333333,
+   "score": -1335.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -1350.6666666666667,
+   "score": -1395.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -1348.6666666666667,
+   "score": -1390.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -1228.0,
+   "score": -1217.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -1435.3333333333333,
+   "score": -1387.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -1390.0,
+   "score": -1417.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -870.6666666666666,
+   "score": -990.0
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -1129.3333333333333,
+   "score": -1214.5
+  },
+  {
+   "config": {
+    "lr": -4,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -1258.0,
+   "score": -1232.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -251.33333333333334,
+   "score": -261.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -294.0,
+   "score": -236.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -218.0,
+   "score": -225.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -270.0,
+   "score": -335.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -282.0,
+   "score": -276.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -281.3333333333333,
+   "score": -258.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -386.6666666666667,
+   "score": -479.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -336.0,
+   "score": -318.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -314.0,
+   "score": -348.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -440.0,
+   "score": -523.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -448.0,
+   "score": -503.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -545.3333333333334,
+   "score": -476.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -425.3333333333333,
+   "score": -325.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -290.6666666666667,
+   "score": -277.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -389.3333333333333,
+   "score": -294.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -352.6666666666667,
+   "score": -274.0
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -236.0,
+   "score": -221.5
+  },
+  {
+   "config": {
+    "lr": -3,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -196.66666666666666,
+   "score": -239.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -120.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -180.0,
+   "score": -198.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -180.0,
+   "score": -160.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -180.0,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -146.0,
+   "score": -178.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -221.33333333333334,
+   "score": -214.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -180.0,
+   "score": -160.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -174.0,
+   "score": -148.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -344.6666666666667,
+   "score": -110.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -480.0,
+   "score": -138.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -321.3333333333333,
+   "score": -238.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -334.0,
+   "score": -558.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -266.0,
+   "score": -265.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -184.0,
+   "score": -201.0
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -252.0,
+   "score": -207.5
+  },
+  {
+   "config": {
+    "lr": -2,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -174.0,
+   "score": -194.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.8,
+    "clip": 0.1
+   },
+   "search": -60.0,
+   "score": -170.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.8,
+    "clip": 0.2
+   },
+   "search": -153.33333333333334,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.8,
+    "clip": 0.3
+   },
+   "search": -180.0,
+   "score": -170.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.9,
+    "clip": 0.1
+   },
+   "search": -140.0,
+   "score": -150.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.9,
+    "clip": 0.2
+   },
+   "search": -126.66666666666667,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.9,
+    "clip": 0.3
+   },
+   "search": -66.66666666666667,
+   "score": -125.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.95,
+    "clip": 0.1
+   },
+   "search": -93.33333333333333,
+   "score": -180.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.95,
+    "clip": 0.2
+   },
+   "search": -93.33333333333333,
+   "score": -140.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.95,
+    "clip": 0.3
+   },
+   "search": -140.0,
+   "score": -170.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.98,
+    "clip": 0.1
+   },
+   "search": -93.33333333333333,
+   "score": -145.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.98,
+    "clip": 0.2
+   },
+   "search": -126.66666666666667,
+   "score": -130.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.98,
+    "clip": 0.3
+   },
+   "search": -126.66666666666667,
+   "score": -95.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.99,
+    "clip": 0.1
+   },
+   "search": -80.0,
+   "score": -115.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.99,
+    "clip": 0.2
+   },
+   "search": -93.33333333333333,
+   "score": -120.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 0.99,
+    "clip": 0.3
+   },
+   "search": -93.33333333333333,
+   "score": -105.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 1.0,
+    "clip": 0.1
+   },
+   "search": -140.0,
+   "score": -160.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 1.0,
+    "clip": 0.2
+   },
+   "search": -126.66666666666667,
+   "score": -120.0
+  },
+  {
+   "config": {
+    "lr": -1,
+    "gamma": 1.0,
+    "clip": 0.3
+   },
+   "search": -153.33333333333334,
+   "score": -140.0
+  }
+ ],
+ "host": {
+  "cpu_id": {
+   "vendor": "AuthenticAMD",
+   "family": "25",
+   "model_number": "1",
+   "stepping": "unknown"
+  },
+  "cpu_isa": [
+   "avx2",
+   "fma"
+  ]
+ }
+}

@@ -1,0 +1,601 @@
+set,budget,comparison,better,worse,n,win_rate
+development,1.0,R2b core vs without ES,0,0,70,0.5
+development,2.0,R2b core vs without ES,0,0,70,0.5
+development,3.0,R2b core vs without ES,0,0,70,0.5
+development,4.0,R2b core vs without ES,0,0,70,0.5
+development,5.0,R2b core vs without ES,32,31,70,0.5071428571428571
+development,6.0,R2b core vs without ES,32,31,70,0.5071428571428571
+development,7.0,R2b core vs without ES,32,31,70,0.5071428571428571
+development,8.0,R2b core vs without ES,32,31,70,0.5071428571428571
+development,9.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,10.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,11.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,12.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,13.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,14.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,15.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,16.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,17.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,18.0,R2b core vs without ES,35,35,70,0.5
+development,19.0,R2b core vs without ES,35,35,70,0.5
+development,20.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,21.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,22.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,23.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,24.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,25.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,26.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,27.0,R2b core vs without ES,35,35,70,0.5
+development,28.0,R2b core vs without ES,35,35,70,0.5
+development,29.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,30.0,R2b core vs without ES,35,35,70,0.5
+development,31.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,32.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,33.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,34.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,35.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,36.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,37.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,38.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,39.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,40.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,41.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,42.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,43.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,44.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,45.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,46.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,47.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,48.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,49.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,50.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,51.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,52.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,53.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,54.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,55.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,56.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,57.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,58.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,59.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,60.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,61.0,R2b core vs without ES,32,38,70,0.45714285714285713
+development,62.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,63.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,64.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,65.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,66.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,67.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,68.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,69.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,70.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,71.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,72.0,R2b core vs without ES,35,35,70,0.5
+development,73.0,R2b core vs without ES,35,35,70,0.5
+development,74.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,75.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,76.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,77.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,78.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,79.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,80.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,81.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,82.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,83.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,84.0,R2b core vs without ES,35,35,70,0.5
+development,85.0,R2b core vs without ES,35,35,70,0.5
+development,86.0,R2b core vs without ES,35,35,70,0.5
+development,87.0,R2b core vs without ES,35,35,70,0.5
+development,88.0,R2b core vs without ES,35,35,70,0.5
+development,89.0,R2b core vs without ES,35,35,70,0.5
+development,90.0,R2b core vs without ES,35,35,70,0.5
+development,91.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,92.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,93.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,94.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,95.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,96.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,97.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,98.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,99.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,100.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,101.0,R2b core vs without ES,35,35,70,0.5
+development,102.0,R2b core vs without ES,35,35,70,0.5
+development,103.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,104.0,R2b core vs without ES,35,35,70,0.5
+development,105.0,R2b core vs without ES,35,35,70,0.5
+development,106.0,R2b core vs without ES,35,35,70,0.5
+development,107.0,R2b core vs without ES,35,35,70,0.5
+development,108.0,R2b core vs without ES,35,35,70,0.5
+development,109.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,110.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,111.0,R2b core vs without ES,33,37,70,0.4714285714285714
+development,112.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,113.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,114.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,115.0,R2b core vs without ES,34,36,70,0.4857142857142857
+development,116.0,R2b core vs without ES,35,35,70,0.5
+development,117.0,R2b core vs without ES,35,35,70,0.5
+development,118.0,R2b core vs without ES,35,35,70,0.5
+development,119.0,R2b core vs without ES,35,35,70,0.5
+development,120.0,R2b core vs without ES,35,35,70,0.5
+development,121.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,122.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,123.0,R2b core vs without ES,36,34,70,0.5142857142857142
+development,124.0,R2b core vs without ES,37,33,70,0.5285714285714286
+development,125.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,126.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,127.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,128.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,129.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,130.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,131.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,132.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,133.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,134.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,135.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,136.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,137.0,R2b core vs without ES,38,32,70,0.5428571428571428
+development,138.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,139.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,140.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,141.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,142.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,143.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,144.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,145.0,R2b core vs without ES,39,31,70,0.5571428571428572
+development,146.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,147.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,148.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,149.0,R2b core vs without ES,40,30,70,0.5714285714285714
+development,150.0,R2b core vs without ES,40,30,70,0.5714285714285714
+fresh,1.0,R2b core vs without ES,0,0,50,0.5
+fresh,2.0,R2b core vs without ES,0,0,50,0.5
+fresh,3.0,R2b core vs without ES,0,0,50,0.5
+fresh,4.0,R2b core vs without ES,0,0,50,0.5
+fresh,5.0,R2b core vs without ES,19,24,50,0.45
+fresh,6.0,R2b core vs without ES,19,24,50,0.45
+fresh,7.0,R2b core vs without ES,19,24,50,0.45
+fresh,8.0,R2b core vs without ES,19,24,50,0.45
+fresh,9.0,R2b core vs without ES,25,22,50,0.53
+fresh,10.0,R2b core vs without ES,25,22,50,0.53
+fresh,11.0,R2b core vs without ES,25,22,50,0.53
+fresh,12.0,R2b core vs without ES,25,22,50,0.53
+fresh,13.0,R2b core vs without ES,23,25,50,0.48
+fresh,14.0,R2b core vs without ES,24,24,50,0.5
+fresh,15.0,R2b core vs without ES,24,24,50,0.5
+fresh,16.0,R2b core vs without ES,24,24,50,0.5
+fresh,17.0,R2b core vs without ES,27,21,50,0.56
+fresh,18.0,R2b core vs without ES,28,20,50,0.58
+fresh,19.0,R2b core vs without ES,28,20,50,0.58
+fresh,20.0,R2b core vs without ES,28,20,50,0.58
+fresh,21.0,R2b core vs without ES,29,19,50,0.6
+fresh,22.0,R2b core vs without ES,28,21,50,0.57
+fresh,23.0,R2b core vs without ES,28,21,50,0.57
+fresh,24.0,R2b core vs without ES,28,21,50,0.57
+fresh,25.0,R2b core vs without ES,28,21,50,0.57
+fresh,26.0,R2b core vs without ES,30,19,50,0.61
+fresh,27.0,R2b core vs without ES,30,19,50,0.61
+fresh,28.0,R2b core vs without ES,30,19,50,0.61
+fresh,29.0,R2b core vs without ES,30,19,50,0.61
+fresh,30.0,R2b core vs without ES,31,18,50,0.63
+fresh,31.0,R2b core vs without ES,31,18,50,0.63
+fresh,32.0,R2b core vs without ES,31,18,50,0.63
+fresh,33.0,R2b core vs without ES,31,18,50,0.63
+fresh,34.0,R2b core vs without ES,31,19,50,0.62
+fresh,35.0,R2b core vs without ES,31,19,50,0.62
+fresh,36.0,R2b core vs without ES,31,19,50,0.62
+fresh,37.0,R2b core vs without ES,31,19,50,0.62
+fresh,38.0,R2b core vs without ES,30,20,50,0.6
+fresh,39.0,R2b core vs without ES,30,20,50,0.6
+fresh,40.0,R2b core vs without ES,30,20,50,0.6
+fresh,41.0,R2b core vs without ES,29,21,50,0.58
+fresh,42.0,R2b core vs without ES,28,22,50,0.56
+fresh,43.0,R2b core vs without ES,27,23,50,0.54
+fresh,44.0,R2b core vs without ES,28,22,50,0.56
+fresh,45.0,R2b core vs without ES,28,22,50,0.56
+fresh,46.0,R2b core vs without ES,26,24,50,0.52
+fresh,47.0,R2b core vs without ES,26,24,50,0.52
+fresh,48.0,R2b core vs without ES,27,23,50,0.54
+fresh,49.0,R2b core vs without ES,27,23,50,0.54
+fresh,50.0,R2b core vs without ES,27,23,50,0.54
+fresh,51.0,R2b core vs without ES,26,24,50,0.52
+fresh,52.0,R2b core vs without ES,26,24,50,0.52
+fresh,53.0,R2b core vs without ES,26,24,50,0.52
+fresh,54.0,R2b core vs without ES,26,24,50,0.52
+fresh,55.0,R2b core vs without ES,26,24,50,0.52
+fresh,56.0,R2b core vs without ES,26,24,50,0.52
+fresh,57.0,R2b core vs without ES,26,24,50,0.52
+fresh,58.0,R2b core vs without ES,26,24,50,0.52
+fresh,59.0,R2b core vs without ES,26,24,50,0.52
+fresh,60.0,R2b core vs without ES,25,25,50,0.5
+fresh,61.0,R2b core vs without ES,25,25,50,0.5
+fresh,62.0,R2b core vs without ES,25,25,50,0.5
+fresh,63.0,R2b core vs without ES,24,26,50,0.48
+fresh,64.0,R2b core vs without ES,24,26,50,0.48
+fresh,65.0,R2b core vs without ES,24,26,50,0.48
+fresh,66.0,R2b core vs without ES,23,27,50,0.46
+fresh,67.0,R2b core vs without ES,24,26,50,0.48
+fresh,68.0,R2b core vs without ES,25,25,50,0.5
+fresh,69.0,R2b core vs without ES,25,25,50,0.5
+fresh,70.0,R2b core vs without ES,25,25,50,0.5
+fresh,71.0,R2b core vs without ES,24,26,50,0.48
+fresh,72.0,R2b core vs without ES,24,26,50,0.48
+fresh,73.0,R2b core vs without ES,24,26,50,0.48
+fresh,74.0,R2b core vs without ES,24,26,50,0.48
+fresh,75.0,R2b core vs without ES,26,24,50,0.52
+fresh,76.0,R2b core vs without ES,25,25,50,0.5
+fresh,77.0,R2b core vs without ES,25,25,50,0.5
+fresh,78.0,R2b core vs without ES,25,25,50,0.5
+fresh,79.0,R2b core vs without ES,26,24,50,0.52
+fresh,80.0,R2b core vs without ES,26,24,50,0.52
+fresh,81.0,R2b core vs without ES,25,25,50,0.5
+fresh,82.0,R2b core vs without ES,26,24,50,0.52
+fresh,83.0,R2b core vs without ES,27,23,50,0.54
+fresh,84.0,R2b core vs without ES,28,22,50,0.56
+fresh,85.0,R2b core vs without ES,28,22,50,0.56
+fresh,86.0,R2b core vs without ES,28,22,50,0.56
+fresh,87.0,R2b core vs without ES,28,22,50,0.56
+fresh,88.0,R2b core vs without ES,27,23,50,0.54
+fresh,89.0,R2b core vs without ES,27,23,50,0.54
+fresh,90.0,R2b core vs without ES,27,23,50,0.54
+fresh,91.0,R2b core vs without ES,26,24,50,0.52
+fresh,92.0,R2b core vs without ES,26,24,50,0.52
+fresh,93.0,R2b core vs without ES,26,24,50,0.52
+fresh,94.0,R2b core vs without ES,26,24,50,0.52
+fresh,95.0,R2b core vs without ES,26,24,50,0.52
+fresh,96.0,R2b core vs without ES,27,23,50,0.54
+fresh,97.0,R2b core vs without ES,27,23,50,0.54
+fresh,98.0,R2b core vs without ES,27,23,50,0.54
+fresh,99.0,R2b core vs without ES,27,23,50,0.54
+fresh,100.0,R2b core vs without ES,25,25,50,0.5
+fresh,101.0,R2b core vs without ES,25,25,50,0.5
+fresh,102.0,R2b core vs without ES,25,25,50,0.5
+fresh,103.0,R2b core vs without ES,25,25,50,0.5
+fresh,104.0,R2b core vs without ES,24,26,50,0.48
+fresh,105.0,R2b core vs without ES,24,26,50,0.48
+fresh,106.0,R2b core vs without ES,24,26,50,0.48
+fresh,107.0,R2b core vs without ES,24,26,50,0.48
+fresh,108.0,R2b core vs without ES,24,26,50,0.48
+fresh,109.0,R2b core vs without ES,24,26,50,0.48
+fresh,110.0,R2b core vs without ES,23,27,50,0.46
+fresh,111.0,R2b core vs without ES,23,27,50,0.46
+fresh,112.0,R2b core vs without ES,23,27,50,0.46
+fresh,113.0,R2b core vs without ES,21,29,50,0.42
+fresh,114.0,R2b core vs without ES,21,29,50,0.42
+fresh,115.0,R2b core vs without ES,21,29,50,0.42
+fresh,116.0,R2b core vs without ES,21,29,50,0.42
+fresh,117.0,R2b core vs without ES,21,29,50,0.42
+fresh,118.0,R2b core vs without ES,21,29,50,0.42
+fresh,119.0,R2b core vs without ES,22,28,50,0.44
+fresh,120.0,R2b core vs without ES,22,28,50,0.44
+fresh,121.0,R2b core vs without ES,22,28,50,0.44
+fresh,122.0,R2b core vs without ES,23,27,50,0.46
+fresh,123.0,R2b core vs without ES,23,27,50,0.46
+fresh,124.0,R2b core vs without ES,23,27,50,0.46
+fresh,125.0,R2b core vs without ES,25,25,50,0.5
+fresh,126.0,R2b core vs without ES,24,26,50,0.48
+fresh,127.0,R2b core vs without ES,24,26,50,0.48
+fresh,128.0,R2b core vs without ES,24,26,50,0.48
+fresh,129.0,R2b core vs without ES,24,26,50,0.48
+fresh,130.0,R2b core vs without ES,24,26,50,0.48
+fresh,131.0,R2b core vs without ES,24,26,50,0.48
+fresh,132.0,R2b core vs without ES,24,26,50,0.48
+fresh,133.0,R2b core vs without ES,24,26,50,0.48
+fresh,134.0,R2b core vs without ES,24,26,50,0.48
+fresh,135.0,R2b core vs without ES,24,26,50,0.48
+fresh,136.0,R2b core vs without ES,25,25,50,0.5
+fresh,137.0,R2b core vs without ES,25,25,50,0.5
+fresh,138.0,R2b core vs without ES,26,24,50,0.52
+fresh,139.0,R2b core vs without ES,25,25,50,0.5
+fresh,140.0,R2b core vs without ES,25,25,50,0.5
+fresh,141.0,R2b core vs without ES,25,25,50,0.5
+fresh,142.0,R2b core vs without ES,26,24,50,0.52
+fresh,143.0,R2b core vs without ES,26,24,50,0.52
+fresh,144.0,R2b core vs without ES,26,24,50,0.52
+fresh,145.0,R2b core vs without ES,25,25,50,0.5
+fresh,146.0,R2b core vs without ES,25,25,50,0.5
+fresh,147.0,R2b core vs without ES,25,25,50,0.5
+fresh,148.0,R2b core vs without ES,26,24,50,0.52
+fresh,149.0,R2b core vs without ES,26,24,50,0.52
+fresh,150.0,R2b core vs without ES,26,24,50,0.52
+development,1.0,E4 vs R2b core,0,0,70,0.5
+development,2.0,E4 vs R2b core,0,0,70,0.5
+development,3.0,E4 vs R2b core,0,0,70,0.5
+development,4.0,E4 vs R2b core,0,0,70,0.5
+development,5.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,6.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,7.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,8.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,9.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,10.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,11.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,12.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,13.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,14.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,15.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,16.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,17.0,E4 vs R2b core,27,43,70,0.38571428571428573
+development,18.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,19.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,20.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,21.0,E4 vs R2b core,28,42,70,0.4
+development,22.0,E4 vs R2b core,28,42,70,0.4
+development,23.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,24.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,25.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,26.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,27.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,28.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,29.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,30.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,31.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,32.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,33.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,34.0,E4 vs R2b core,35,35,70,0.5
+development,35.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,36.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,37.0,E4 vs R2b core,35,35,70,0.5
+development,38.0,E4 vs R2b core,35,35,70,0.5
+development,39.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,40.0,E4 vs R2b core,35,35,70,0.5
+development,41.0,E4 vs R2b core,35,35,70,0.5
+development,42.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,43.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,44.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,45.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,46.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,47.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,48.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,49.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,50.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,51.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,52.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,53.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,54.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,55.0,E4 vs R2b core,29,41,70,0.4142857142857143
+development,56.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,57.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,58.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,59.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,60.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,61.0,E4 vs R2b core,30,40,70,0.42857142857142855
+development,62.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,63.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,64.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,65.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,66.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,67.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,68.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,69.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,70.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,71.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,72.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,73.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,74.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,75.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,76.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,77.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,78.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,79.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,80.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,81.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,82.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,83.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,84.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,85.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,86.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,87.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,88.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,89.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,90.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,91.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,92.0,E4 vs R2b core,31,39,70,0.44285714285714284
+development,93.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,94.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,95.0,E4 vs R2b core,35,35,70,0.5
+development,96.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,97.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,98.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,99.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,100.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,101.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,102.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,103.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,104.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,105.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,106.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,107.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,108.0,E4 vs R2b core,32,38,70,0.45714285714285713
+development,109.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,110.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,111.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,112.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,113.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,114.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,115.0,E4 vs R2b core,35,35,70,0.5
+development,116.0,E4 vs R2b core,35,35,70,0.5
+development,117.0,E4 vs R2b core,35,35,70,0.5
+development,118.0,E4 vs R2b core,35,35,70,0.5
+development,119.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,120.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,121.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,122.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,123.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,124.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,125.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,126.0,E4 vs R2b core,35,35,70,0.5
+development,127.0,E4 vs R2b core,35,35,70,0.5
+development,128.0,E4 vs R2b core,35,35,70,0.5
+development,129.0,E4 vs R2b core,35,35,70,0.5
+development,130.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,131.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,132.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,133.0,E4 vs R2b core,38,32,70,0.5428571428571428
+development,134.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,135.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,136.0,E4 vs R2b core,38,32,70,0.5428571428571428
+development,137.0,E4 vs R2b core,38,32,70,0.5428571428571428
+development,138.0,E4 vs R2b core,37,33,70,0.5285714285714286
+development,139.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,140.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,141.0,E4 vs R2b core,36,34,70,0.5142857142857142
+development,142.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,143.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,144.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,145.0,E4 vs R2b core,33,37,70,0.4714285714285714
+development,146.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,147.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,148.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,149.0,E4 vs R2b core,34,36,70,0.4857142857142857
+development,150.0,E4 vs R2b core,35,35,70,0.5
+fresh,1.0,E4 vs R2b core,0,0,50,0.5
+fresh,2.0,E4 vs R2b core,0,0,50,0.5
+fresh,3.0,E4 vs R2b core,0,0,50,0.5
+fresh,4.0,E4 vs R2b core,0,0,50,0.5
+fresh,5.0,E4 vs R2b core,26,24,50,0.52
+fresh,6.0,E4 vs R2b core,26,24,50,0.52
+fresh,7.0,E4 vs R2b core,26,24,50,0.52
+fresh,8.0,E4 vs R2b core,26,24,50,0.52
+fresh,9.0,E4 vs R2b core,23,27,50,0.46
+fresh,10.0,E4 vs R2b core,23,27,50,0.46
+fresh,11.0,E4 vs R2b core,23,27,50,0.46
+fresh,12.0,E4 vs R2b core,23,27,50,0.46
+fresh,13.0,E4 vs R2b core,21,29,50,0.42
+fresh,14.0,E4 vs R2b core,22,28,50,0.44
+fresh,15.0,E4 vs R2b core,22,28,50,0.44
+fresh,16.0,E4 vs R2b core,22,28,50,0.44
+fresh,17.0,E4 vs R2b core,20,30,50,0.4
+fresh,18.0,E4 vs R2b core,19,31,50,0.38
+fresh,19.0,E4 vs R2b core,19,31,50,0.38
+fresh,20.0,E4 vs R2b core,19,31,50,0.38
+fresh,21.0,E4 vs R2b core,19,31,50,0.38
+fresh,22.0,E4 vs R2b core,20,30,50,0.4
+fresh,23.0,E4 vs R2b core,22,28,50,0.44
+fresh,24.0,E4 vs R2b core,22,28,50,0.44
+fresh,25.0,E4 vs R2b core,22,28,50,0.44
+fresh,26.0,E4 vs R2b core,21,29,50,0.42
+fresh,27.0,E4 vs R2b core,22,28,50,0.44
+fresh,28.0,E4 vs R2b core,22,28,50,0.44
+fresh,29.0,E4 vs R2b core,20,30,50,0.4
+fresh,30.0,E4 vs R2b core,18,32,50,0.36
+fresh,31.0,E4 vs R2b core,19,31,50,0.38
+fresh,32.0,E4 vs R2b core,19,31,50,0.38
+fresh,33.0,E4 vs R2b core,18,32,50,0.36
+fresh,34.0,E4 vs R2b core,18,32,50,0.36
+fresh,35.0,E4 vs R2b core,18,32,50,0.36
+fresh,36.0,E4 vs R2b core,19,31,50,0.38
+fresh,37.0,E4 vs R2b core,19,31,50,0.38
+fresh,38.0,E4 vs R2b core,19,31,50,0.38
+fresh,39.0,E4 vs R2b core,19,31,50,0.38
+fresh,40.0,E4 vs R2b core,19,31,50,0.38
+fresh,41.0,E4 vs R2b core,19,31,50,0.38
+fresh,42.0,E4 vs R2b core,19,31,50,0.38
+fresh,43.0,E4 vs R2b core,19,31,50,0.38
+fresh,44.0,E4 vs R2b core,20,30,50,0.4
+fresh,45.0,E4 vs R2b core,20,30,50,0.4
+fresh,46.0,E4 vs R2b core,19,31,50,0.38
+fresh,47.0,E4 vs R2b core,17,33,50,0.34
+fresh,48.0,E4 vs R2b core,16,34,50,0.32
+fresh,49.0,E4 vs R2b core,16,34,50,0.32
+fresh,50.0,E4 vs R2b core,16,34,50,0.32
+fresh,51.0,E4 vs R2b core,15,35,50,0.3
+fresh,52.0,E4 vs R2b core,16,34,50,0.32
+fresh,53.0,E4 vs R2b core,16,34,50,0.32
+fresh,54.0,E4 vs R2b core,16,34,50,0.32
+fresh,55.0,E4 vs R2b core,16,34,50,0.32
+fresh,56.0,E4 vs R2b core,16,34,50,0.32
+fresh,57.0,E4 vs R2b core,16,34,50,0.32
+fresh,58.0,E4 vs R2b core,16,34,50,0.32
+fresh,59.0,E4 vs R2b core,17,33,50,0.34
+fresh,60.0,E4 vs R2b core,17,33,50,0.34
+fresh,61.0,E4 vs R2b core,18,32,50,0.36
+fresh,62.0,E4 vs R2b core,18,32,50,0.36
+fresh,63.0,E4 vs R2b core,18,32,50,0.36
+fresh,64.0,E4 vs R2b core,17,33,50,0.34
+fresh,65.0,E4 vs R2b core,18,32,50,0.36
+fresh,66.0,E4 vs R2b core,18,32,50,0.36
+fresh,67.0,E4 vs R2b core,17,33,50,0.34
+fresh,68.0,E4 vs R2b core,17,33,50,0.34
+fresh,69.0,E4 vs R2b core,18,32,50,0.36
+fresh,70.0,E4 vs R2b core,19,31,50,0.38
+fresh,71.0,E4 vs R2b core,20,30,50,0.4
+fresh,72.0,E4 vs R2b core,20,30,50,0.4
+fresh,73.0,E4 vs R2b core,20,30,50,0.4
+fresh,74.0,E4 vs R2b core,21,29,50,0.42
+fresh,75.0,E4 vs R2b core,20,30,50,0.4
+fresh,76.0,E4 vs R2b core,21,29,50,0.42
+fresh,77.0,E4 vs R2b core,22,28,50,0.44
+fresh,78.0,E4 vs R2b core,22,28,50,0.44
+fresh,79.0,E4 vs R2b core,21,29,50,0.42
+fresh,80.0,E4 vs R2b core,22,28,50,0.44
+fresh,81.0,E4 vs R2b core,22,28,50,0.44
+fresh,82.0,E4 vs R2b core,21,29,50,0.42
+fresh,83.0,E4 vs R2b core,20,30,50,0.4
+fresh,84.0,E4 vs R2b core,20,30,50,0.4
+fresh,85.0,E4 vs R2b core,20,30,50,0.4
+fresh,86.0,E4 vs R2b core,20,30,50,0.4
+fresh,87.0,E4 vs R2b core,20,30,50,0.4
+fresh,88.0,E4 vs R2b core,20,30,50,0.4
+fresh,89.0,E4 vs R2b core,21,29,50,0.42
+fresh,90.0,E4 vs R2b core,22,28,50,0.44
+fresh,91.0,E4 vs R2b core,22,28,50,0.44
+fresh,92.0,E4 vs R2b core,20,30,50,0.4
+fresh,93.0,E4 vs R2b core,20,30,50,0.4
+fresh,94.0,E4 vs R2b core,21,29,50,0.42
+fresh,95.0,E4 vs R2b core,21,29,50,0.42
+fresh,96.0,E4 vs R2b core,21,29,50,0.42
+fresh,97.0,E4 vs R2b core,21,29,50,0.42
+fresh,98.0,E4 vs R2b core,21,29,50,0.42
+fresh,99.0,E4 vs R2b core,21,29,50,0.42
+fresh,100.0,E4 vs R2b core,21,29,50,0.42
+fresh,101.0,E4 vs R2b core,21,29,50,0.42
+fresh,102.0,E4 vs R2b core,21,29,50,0.42
+fresh,103.0,E4 vs R2b core,20,30,50,0.4
+fresh,104.0,E4 vs R2b core,20,30,50,0.4
+fresh,105.0,E4 vs R2b core,20,30,50,0.4
+fresh,106.0,E4 vs R2b core,20,30,50,0.4
+fresh,107.0,E4 vs R2b core,20,30,50,0.4
+fresh,108.0,E4 vs R2b core,19,31,50,0.38
+fresh,109.0,E4 vs R2b core,19,31,50,0.38
+fresh,110.0,E4 vs R2b core,19,31,50,0.38
+fresh,111.0,E4 vs R2b core,19,31,50,0.38
+fresh,112.0,E4 vs R2b core,20,30,50,0.4
+fresh,113.0,E4 vs R2b core,20,30,50,0.4
+fresh,114.0,E4 vs R2b core,20,30,50,0.4
+fresh,115.0,E4 vs R2b core,20,30,50,0.4
+fresh,116.0,E4 vs R2b core,21,29,50,0.42
+fresh,117.0,E4 vs R2b core,21,29,50,0.42
+fresh,118.0,E4 vs R2b core,21,29,50,0.42
+fresh,119.0,E4 vs R2b core,22,28,50,0.44
+fresh,120.0,E4 vs R2b core,22,28,50,0.44
+fresh,121.0,E4 vs R2b core,22,28,50,0.44
+fresh,122.0,E4 vs R2b core,21,29,50,0.42
+fresh,123.0,E4 vs R2b core,21,29,50,0.42
+fresh,124.0,E4 vs R2b core,21,29,50,0.42
+fresh,125.0,E4 vs R2b core,21,29,50,0.42
+fresh,126.0,E4 vs R2b core,21,29,50,0.42
+fresh,127.0,E4 vs R2b core,22,28,50,0.44
+fresh,128.0,E4 vs R2b core,22,28,50,0.44
+fresh,129.0,E4 vs R2b core,22,28,50,0.44
+fresh,130.0,E4 vs R2b core,22,28,50,0.44
+fresh,131.0,E4 vs R2b core,22,28,50,0.44
+fresh,132.0,E4 vs R2b core,22,28,50,0.44
+fresh,133.0,E4 vs R2b core,22,28,50,0.44
+fresh,134.0,E4 vs R2b core,22,28,50,0.44
+fresh,135.0,E4 vs R2b core,22,28,50,0.44
+fresh,136.0,E4 vs R2b core,22,28,50,0.44
+fresh,137.0,E4 vs R2b core,22,28,50,0.44
+fresh,138.0,E4 vs R2b core,22,28,50,0.44
+fresh,139.0,E4 vs R2b core,22,28,50,0.44
+fresh,140.0,E4 vs R2b core,23,27,50,0.46
+fresh,141.0,E4 vs R2b core,23,27,50,0.46
+fresh,142.0,E4 vs R2b core,23,27,50,0.46
+fresh,143.0,E4 vs R2b core,23,27,50,0.46
+fresh,144.0,E4 vs R2b core,23,27,50,0.46
+fresh,145.0,E4 vs R2b core,23,27,50,0.46
+fresh,146.0,E4 vs R2b core,23,27,50,0.46
+fresh,147.0,E4 vs R2b core,23,27,50,0.46
+fresh,148.0,E4 vs R2b core,23,27,50,0.46
+fresh,149.0,E4 vs R2b core,23,27,50,0.46
+fresh,150.0,E4 vs R2b core,23,27,50,0.46

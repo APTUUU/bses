@@ -1,0 +1,48 @@
+number,task,domain,learner or model,dataset or environment,best value,worst value
+1,yahpo/rbv2_aknn/1590/repl,Classical learners,Nearest neighbors,adult,-0.837757349,-0.5286703706
+2,yahpo/rbv2_aknn/4541/trainsize,Classical learners,Nearest neighbors,Diabetes130US,-0.6029607058,-0.2243844718
+3,yahpo/rbv2_aknn/40996/trainsize,Classical learners,Nearest neighbors,Fashion-MNIST,-0.9226481915,-0.12705791
+4,yahpo/rbv2_aknn/24/repl,Classical learners,Nearest neighbors,mushroom,-1,-0.8920654058
+5,yahpo/rbv2_aknn/24/trainsize,Classical learners,Nearest neighbors,mushroom,-1,-0.8920654058
+6,yahpo/rbv2_glmnet/1476/repl,Classical learners,Elastic net,gas-drift,-0.9835298657,-0.1959839314
+7,yahpo/rbv2_glmnet/54/repl,Classical learners,Elastic net,vehicle,-0.8368263245,-0.2502707541
+8,yahpo/rbv2_rpart/18/repl,Classical learners,Decision tree,mfeat-morphological,-0.840906322,-0.0726153031
+9,yahpo/rbv2_ranger/4154/repl,Classical learners,Random forest,CreditCardSubset,-0.9989672303,-0.9856402278
+10,yahpo/rbv2_ranger/4154/trainsize,Classical learners,Random forest,CreditCardSubset,-0.9989634156,-0.9856402278
+11,yahpo/rbv2_ranger/40923/trainsize,Classical learners,Random forest,Devnagari-Script,-1,-0.2042274922
+12,yahpo/rbv2_ranger/41159/repl,Classical learners,Random forest,guillermo,-1,-0.3816185892
+13,yahpo/rbv2_ranger/1056/trainsize,Classical learners,Random forest,mc1,-0.9964756966,-0.9777941108
+14,yahpo/rbv2_xgboost/375/repl,Classical learners,Gradient boosting (XGBoost),JapaneseVowels,-1,-0.09327813983
+15,yahpo/rbv2_xgboost/41162/repl,Classical learners,Gradient boosting (XGBoost),kick,-1,-0.6945371628
+16,yahpo/rbv2_xgboost/40685/trainsize,Classical learners,Gradient boosting (XGBoost),shuttle,-1,-0.05556501076
+17,yahpo/rbv2_xgboost/40498/repl,Classical learners,Gradient boosting (XGBoost),wine-quality-white,-1,-0.1111875325
+18,yahpo/rbv2_svm/40981/repl,Classical learners,Support vector machine,Australian,-0.876044929,-0.5459537506
+19,yahpo/rbv2_svm/1462/trainsize,Classical learners,Support vector machine,banknote-authentication,-0.999740839,-0.5435632467
+20,yahpo/rbv2_svm/41164/trainsize,Classical learners,Support vector machine,fabert,-0.6950474381,-0.1890647113
+21,yahpo/rbv2_super/458/repl,Classical learners,Choice of the learner,analcatdata_authorship,-0.996745646,-0.1659760475
+22,yahpo/rbv2_super/1479/repl,Classical learners,Choice of the learner,hill-valley,-0.9941350222,-0.3747826219
+23,yahpo/rbv2_super/40496/trainsize,Classical learners,Choice of the learner,LED-display-domain-7digit,-0.8644792438,-0.0346682556
+24,yahpo/rbv2_super/32/trainsize,Classical learners,Choice of the learner,pendigits,-0.9959208965,-0.07592374086
+25,yahpo/lcbench/167201/epoch,Tabular deep learning,Fully connected network,connect-4,-84.6657486,-15.26579285
+26,yahpo/lcbench/189873/epoch,Tabular deep learning,Fully connected network,dionis,-98.13983154,-0.196768254
+27,yahpo/lcbench/168910/epoch,Tabular deep learning,Fully connected network,fabert,-86.21714783,-10.38745785
+28,yahpo/lcbench/168329/epoch,Tabular deep learning,Fully connected network,helena,-49.83930588,-0.2698119581
+29,yahpo/lcbench/167152/epoch,Tabular deep learning,Fully connected network,mfeat-factors,-98.43791199,-4.261995792
+30,yahpo/lcbench/167190/epoch,Tabular deep learning,Fully connected network,phoneme,-93.56784058,-34.88640976
+31,yahpo/lcbench/146212/epoch,Tabular deep learning,Fully connected network,shuttle,-99.11578369,-0.0007506503607
+32,yahpo/lcbench/189865/epoch,Tabular deep learning,Fully connected network,sylvine,-98.33132172,-40.66012573
+33,jahs_bench_201/cifar10,Vision,Cell network,CIFAR-10,-91.57317352,-3.834410667
+34,jahs_bench_201/colorectal_histology,Vision,Cell network,Colorectal Histology,-96.19405365,-9.162841797
+35,jahs_bench_201/fashion_mnist,Vision,Cell network,Fashion-MNIST,-95.41966248,-7.211641312
+36,pd1/imagenet_resnet_512,Vision,ResNet,ImageNet,0.1861750484,1
+37,pd1/cifar100_wideresnet_2048,Vision,WideResNet,CIFAR-100,0.1831502318,1
+38,bolt/qwen3_8b_lora/model_size,Language,Qwen3 with LoRA,model size,-0.3541817531,-0.01416530382
+39,bolt/qwen3_8b_lora/tokens,Language,Qwen3 with LoRA,training tokens,-0.3549032976,-0.03552594525
+40,pd1/lm1b_transformer_2048,Language,Transformer,One Billion Word,0.5867694616,0.9761725068
+41,pd1/translatewmt_xformer_64,Language,Transformer,WMT translation,0.3058308959,0.9385014772
+42,hpo_rl_bench/DQN/Breakout-v0,Reinforcement learning,DQN,Breakout,-4.025,-1.35
+43,hpo_rl_bench/DQN/CartPole-v1,Reinforcement learning,DQN,CartPole,-364.05,-9.025
+44,hpo_rl_bench/PPO/Hopper-v2,Reinforcement learning,PPO,Hopper,-2670.202084,-4.950252925
+45,hpo_rl_bench/PPO/Seaquest-v0,Reinforcement learning,PPO,Seaquest,-1442,-95
+46,hpo_rl_bench/SAC/Ant-v2,Reinforcement learning,SAC,Ant,-2816.52642,1130.513049
+47,hpo_rl_bench/SAC/Pendulum-v0,Reinforcement learning,SAC,Pendulum,125.6476924,1498.781827

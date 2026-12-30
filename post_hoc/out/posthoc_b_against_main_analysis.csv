@@ -1,0 +1,23 @@
+label,tasks,test,p main,p check,effect main,effect check,conclusion main,conclusion check,changes side
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against Random search, budget 50",0.0002834519951114771,0.00568610548376504,0.6817375886524822,0.6595365418894831,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against Hyperband, budget 50",0.0010011961179063381,0.018268060002878415,0.601063829787234,0.5472370766488414,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against DEHB, budget 50",0.0002331357940675493,0.002630187682358797,0.700354609929078,0.7165775401069518,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against SMAC with Hyperband, budget 50",0.3673020131419942,0.5266081426604503,-0.2225177304964539,-0.22281639928698752,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against TPE, budget 50",0.8822209421079166,0.6550883296514651,0.024822695035460994,0.08912655971479501,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against CMA-ES, budget 50",0.0006812781481303305,0.00938601375975633,0.6391843971631206,0.6203208556149733,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against PSO, budget 50",0.00026316969111675156,0.0051280494908468015,0.6906028368794326,0.6737967914438503,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against DE, budget 50",0.0008675423666293201,0.013541802043060712,0.6196808510638298,0.5846702317290553,BSES better,BSES better,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against BSES without the swarm (A1), budget 50",1.0,1.0,-0.06382978723404255,-0.14616755793226383,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against BSES without the ES (A2), budget 50",0.069001310425348,0.3755116322364304,0.4122340425531915,0.35472370766488415,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against BSES without B1 (A3), budget 50",1.0,1.0,0.10904255319148937,0.18181818181818182,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against BSES without B3 (A4), budget 50",1.0,1.0,0.015070921985815602,0.21568627450980393,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Wilcoxon, BSES against BSES without H2 (A5), budget 50",1.0,1.0,0.1453900709219858,0.0338680926916221,no difference shown,no difference shown,False
+"post hoc, decided after the test results were read",33,"Friedman, budget 10",4.458801638372642e-18,6.338772603362858e-12,,,rejected,rejected,False
+"post hoc, decided after the test results were read",33,"Nemenyi, Random search and SMAC with Hyperband, budget 10",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Nemenyi, DEHB and TPE, budget 10",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Nemenyi, SMAC with Hyperband and TPE, budget 10",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Nemenyi, SMAC with Hyperband and DE, budget 10",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Friedman, budget 50",1.0156457443760275e-23,5.835812065585799e-14,,,rejected,rejected,False
+"post hoc, decided after the test results were read",33,"Nemenyi, Random search and Hyperband, budget 50",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Nemenyi, Hyperband and SMAC with Hyperband, budget 50",,,,,different,no difference shown,True
+"post hoc, decided after the test results were read",33,"Nemenyi, Hyperband and TPE, budget 50",,,,,different,no difference shown,True

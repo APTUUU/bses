@@ -1,0 +1,6 @@
+task,best baseline,median regret
+mfh3_bad,HB,0.09841094817927251
+mfh6_moderate,HB,0.35079190944177147
+iaml_ranger_41146,DEHB,0.11978965092234939
+iaml_xgboost_1067,RS,0.4771473495739693
+iaml_super_41146,TPE,0.027597067072143173

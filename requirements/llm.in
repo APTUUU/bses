@@ -1,0 +1,7 @@
+# llm group (BoLT): Python 3.12, its own lock (llm.lock) and Modal image. Queried from the main
+# environment through the subprocess server benchmarks/servers/bolt_server.py.
+# Separate from main because every bolt-bench release needs numpy>=2.2 and main holds numpy<2
+#. Change only through this file and the lock, and ask first.
+# Compiled with --torch-backend cpu, so torch is the CPU-only build (no CUDA download).
+bolt-bench==0.2.0
+torch

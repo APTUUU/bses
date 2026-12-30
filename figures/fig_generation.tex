@@ -1,0 +1,63 @@
+% Figure 3.1: one generation of BSES. Compile with pdflatex; the thesis includes the PDF.
+\documentclass[border=1pt]{standalone}
+\input{figure_style}
+\begin{document}
+\fontsize{8.5}{10.5}\selectfont
+\begin{tikzpicture}[x=1cm,y=1cm,text=ink,
+    box/.style={draw=edge,line width=0.6pt,rounded corners=2.5pt,fill=white},
+    title/.style={anchor=north west,font=\bfseries\fontsize{9.5}{11}\selectfont},
+    pill/.style={rounded corners=2pt,minimum width=3.16cm,minimum height=0.52cm,inner sep=2pt},
+    flow/.style={-{Stealth[length=5.5pt,width=5pt]},line width=1.3pt,draw=edge},
+    ctrlflow/.style={-{Stealth[length=5pt,width=4.5pt]},line width=1.1pt,draw=ctrl}]
+  % the four steps
+  \foreach \i/\x/\t in {1/0/Propose,2/4.13/Race,3/8.26/Learn,4/12.39/Check}{
+    \draw[box] (\x,0) rectangle (\x+3.6,-3.55);
+    \node[title] at (\x+0.1,-0.08) {\i\quad \t};
+  }
+  % step 1
+  \node[anchor=north west] at (0.1,-0.62) {$N_s$ candidates from};
+  \node[pill,fill=swarm,text=white] at (1.8,-1.42) {particle swarm: $N_{\mathrm{PS}}$};
+  \node[pill,fill=es!75]            at (1.8,-2.10) {evolution strategy: $N_{\mathrm{ES}}$};
+  \node[pill,fill=rand!35]          at (1.8,-2.78) {random: 1};
+  % step 2: the funnel
+  \begin{scope}[shift={(5.93,-0.66)}]
+    \foreach \a/\b/\y/\g/\t in {1.62/1.40/0/12/{27 at level 0},1.40/1.18/-0.56/20/{9 at level 1},%
+        1.18/0.96/-1.12/28/{3 at level 2},0.96/0.74/-1.68/38/{1 at level 3}}{
+      \fill[black!\g] (-\a,\y) -- (\a,\y) -- (\b,\y-0.50) -- (-\b,\y-0.50) -- cycle;
+      \node at (0,\y-0.25) {\t};
+    }
+    \node[text=ctrl] at (0,-2.50) {and a few probes};
+  \end{scope}
+  % step 3
+  \begin{scope}[shift={(8.26,0)}]
+    \draw[swarm,line width=2pt] (0.17,-0.72) -- (0.17,-1.42);
+    \node[anchor=north west,align=left] at (0.22,-0.62) {swarm:\\best points $\boldsymbol{b}_i$ and $\boldsymbol{x}^{*}$};
+    \draw[es,line width=2pt] (0.17,-1.62) -- (0.17,-2.70);
+    \node[anchor=north west,align=left] at (0.22,-1.52) {evolution strategy:\\center, step size, scales,\\category probabilities};
+    \draw[rand,line width=2pt] (0.17,-2.92) -- (0.17,-3.25);
+    \node[anchor=north west,align=left] at (0.22,-2.84) {share $\rho$ of the strategy};
+  \end{scope}
+  % step 4
+  \begin{scope}[shift={(12.39,0)}]
+    \node[anchor=north west,align=left] at (0.1,-0.62) {rank agreement of\\level $s$ and level $s+1$:};
+    \node[text=ctrl,font=\fontsize{13}{15}\selectfont] at (1.8,-2.02) {$\tau_W \pm \mathrm{SE}$};
+    \node[anchor=north west,align=left] at (0.1,-2.46) {one signal,\\two uses};
+  \end{scope}
+  % flow between the steps
+  \foreach \x in {3.6,7.73,11.86} \draw[flow] (\x+0.04,-1.8) -- (\x+0.50,-1.8);
+  % the two uses of the signal
+  \draw[ctrlflow] (14.95,0) -- (14.95,1.32) -- (5.93,1.32) -- (5.93,0.04);
+  \node[text=ctrl,anchor=south] at (10.44,1.32) {fidelity control: start level $s$ goes up, stays or goes down};
+  \draw[ctrlflow] (13.45,0) -- (13.45,0.55) -- (10.06,0.55) -- (10.06,0.04);
+  \node[text=ctrl,anchor=south] at (11.75,0.53) {gate for shape learning};
+  % finisher
+  \draw[draw=fin,line width=0.9pt,rounded corners=2.5pt,fill=fin!7] (0,0.45) rectangle (4.95,1.72);
+  \node[anchor=north west,align=left,text=fin] at (0.06,1.68) {\textbf{Finisher}, last quarter of the budget:\\centers the evolution strategy on\\$\boldsymbol{x}^{*}$, gives it 85\,\% of the candidates};
+  \draw[-{Stealth[length=5pt,width=4.5pt]},line width=1.1pt,draw=fin] (1.8,0.45) -- (1.8,0.04);
+  % loop and output
+  \draw[flow] (14.19,-3.55) -- (14.19,-4.12) -- (1.8,-4.12) -- (1.8,-3.59);
+  \node[fill=white,inner sep=2.5pt] at (7.995,-4.12) {next generation, until the budget $B$ is spent};
+  \draw[flow] (7.995,-4.34) -- (7.995,-4.80);
+  \node[anchor=north] at (7.995,-4.80) {\textbf{Output:} the best configuration measured with a full training};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,47 @@
+# The two versions of the post hoc population check, written like the entries of
+# experiments/methods.yaml, which stays as it is. `default` names the test method that a version differs from only in its population.
+methods:
+  pso_pop10:
+    label: PSO, population 10
+    default: pso
+    kind: carps
+    carps_config: nevergrad/base.yaml
+    overrides:
+      optimizer:
+        nevergrad_cfg: {optimizer_name: ConfPSO, seed: "${seed}"}
+        optimizer_cfg: {transform: arctan, popsize: 10}   # Nevergrad's "PSO" is ConfPSO(transform="arctan")
+    fidelity: full
+    phases: [population_check]
+  de_pop10:
+    label: DE, population 10
+    default: de
+    kind: carps
+    carps_config: nevergrad/DE.yaml
+    overrides:
+      optimizer:
+        optimizer_cfg: {popsize: 10}   # in place of "standard"
+    fidelity: full
+    phases: [population_check]
+
+  # Only for the reproduction test: the default population sizes through the same code path.
+  pso_pop40:
+    label: PSO, population 40 written out
+    default: pso
+    kind: carps
+    carps_config: nevergrad/base.yaml
+    overrides:
+      optimizer:
+        nevergrad_cfg: {optimizer_name: ConfPSO, seed: "${seed}"}
+        optimizer_cfg: {transform: arctan, popsize: 40}
+    fidelity: full
+    phases: [population_check_repro]
+  de_pop30:
+    label: DE, population 30 written out
+    default: de
+    kind: carps
+    carps_config: nevergrad/DE.yaml
+    overrides:
+      optimizer:
+        optimizer_cfg: {popsize: 30}
+    fidelity: full
+    phases: [population_check_repro]

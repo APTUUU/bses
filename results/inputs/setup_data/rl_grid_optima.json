@@ -1,0 +1,5 @@
+{
+ "hpo_rl_bench/DQN/Asteroids-v0": -564.3333333333334,
+ "hpo_rl_bench/PPO/Acrobot-v1": 62.70000000000001,
+ "hpo_rl_bench/SAC/Humanoid-v2": -1963.4893241
+}

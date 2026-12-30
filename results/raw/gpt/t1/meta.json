@@ -1,0 +1,59 @@
+{
+ "kind": "o1_t1",
+ "n_expected": 16,
+ "s1_runs": {
+  "bses": 2,
+  "random_search": 1,
+  "dehb": 2,
+  "smac_mf": 1
+ },
+ "s1_settings": {
+  "prompts": [
+   "Once upon a time,",
+   "One day, a little girl named Lily",
+   "The dog was very sad because"
+  ],
+  "seed": 2026,
+  "temperature": 0.8,
+  "n_new": 200
+ },
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA A10",
+  "gpu_memory_mb": 22609,
+  "gpu_capability": "8.6",
+  "cudnn": 91002,
+  "driver_gpu_count": 1
+ },
+ "start_time": 0,
+ "code_commit": "57e616657cb3d68eb23adb3427686d52c2b0766b",
+ "analysis_commit": "14c9cb2a652b8241836b6786b3b06bca504b13dd",
+ "code_dirty": false,
+ "modal_container_id": "container-0810",
+ "train_settings": {
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 256,
+  "block_size": 256,
+  "vocab_size": 4096,
+  "bias": true,
+  "batch_size": 128,
+  "eval_tokens": 1048576,
+  "eval_batch_size": 64,
+  "beta1": 0.9,
+  "eps": 1e-08,
+  "grad_clip": 1.0,
+  "amp": "bf16"
+ },
+ "status": "ok",
+ "error": null,
+ "n_trainings": 16,
+ "n_diverged": 0,
+ "n_half_a_equal": 16,
+ "n_stories": 12,
+ "training_s": 960.8875182920001,
+ "wall_time_s": 972.594654579,
+ "end_time": 972
+}

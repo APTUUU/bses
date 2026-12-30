@@ -1,0 +1,3 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]  # the repository root, so `pytest -q` imports bses, benchmarks, ... as written

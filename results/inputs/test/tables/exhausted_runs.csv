@@ -1,0 +1,13 @@
+method,task_id,runs,lowest_cost,highest_cost
+Hyperband,hpo_rl_bench/DQN/Breakout-v0,20,13.51,21.94
+SMAC with Hyperband,hpo_rl_bench/DQN/Breakout-v0,20,15.05,19.59
+Hyperband,hpo_rl_bench/DQN/CartPole-v1,20,14.89,22.52
+SMAC with Hyperband,hpo_rl_bench/DQN/CartPole-v1,20,15.64,21.48
+Hyperband,hpo_rl_bench/PPO/Seaquest-v0,20,15.42,21.42
+SMAC with Hyperband,hpo_rl_bench/PPO/Seaquest-v0,20,16.12,21.77
+Hyperband,hpo_rl_bench/PPO/Hopper-v2,20,15.96,22.27
+SMAC with Hyperband,hpo_rl_bench/PPO/Hopper-v2,20,9.42,19.44
+Hyperband,hpo_rl_bench/SAC/Ant-v2,20,13.37,21.52
+SMAC with Hyperband,hpo_rl_bench/SAC/Ant-v2,20,9.41,22.49
+Hyperband,hpo_rl_bench/SAC/Pendulum-v0,20,12.92,18.93
+SMAC with Hyperband,hpo_rl_bench/SAC/Pendulum-v0,20,6.8,21.44

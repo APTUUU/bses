@@ -1,0 +1,40 @@
+# Direct dependencies of the main environment (Python 3.12). Compiled into main.lock.
+# Change only through this file and the lock file, and ask first (study rule 6).
+# Choices and reasons: docs/environments.md.
+
+# Tests
+pytest
+
+# Framework
+carps==1.1.0
+configspace
+
+# YAHPO Gym: automl's fork (ConfigSpace >= 1.0), pinned to a commit; PyPI yahpo-gym needs ConfigSpace <= 0.6.1
+yahpo-gym @ git+https://github.com/automl/yahpo_gym@93f5b151d4e2f44daa5314cd10533aafec37d630#subdirectory=yahpo_gym
+onnxruntime
+
+# MFPBench (PD1 surrogates need xgboost; the CPU-only build avoids the CUDA/NCCL download)
+mf-prior-bench
+xgboost-cpu
+scikit-learn
+
+# Optimizers (SMAC without the optional pyrfr; Nevergrad without carps's extra packages)
+smac
+dehb
+optuna
+nevergrad
+
+# Cloud
+modal
+
+# Analysis
+autorank
+rliable
+scipy
+statsmodels
+matplotlib
+
+# Runtime bounds: pyarrow 26 needs NumPy >= 2, but numpy is held < 2 by dehb,
+# mf-prior-bench and yahpo-gym; arch 7.2.0 (needed by rliable) breaks with pandas 3.
+pyarrow<26
+pandas<3

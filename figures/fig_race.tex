@@ -1,0 +1,67 @@
+% Figure 3.2: the race of one generation from each start level. Compile with pdflatex; the thesis includes the PDF.
+\documentclass[border=1pt]{standalone}
+\input{figure_style}
+\begin{document}
+\fontsize{8.5}{10.5}\selectfont
+\begin{tikzpicture}[x=1cm,y=1cm,text=ink]
+  \def\p{0.168}      % distance between two candidates
+  \def\h{1.12}       % distance between two levels
+  \def\r{0.058}      % radius of a dot
+  \tikzset{prom/.style={fill=ink,draw=ink,line width=0.4pt},
+           rej/.style={fill=white,draw=edge,line width=0.55pt},
+           lnk/.style={draw=ctrl,line width=0.5pt},
+           hdr/.style={anchor=south west,align=left,inner sep=0pt},
+           cnt/.style={anchor=west,fill=white,inner xsep=1.5pt,inner ysep=1pt}}
+  % \dots{x0}{level}{number}{number promoted}
+  \newcommand{\race}[4]{%
+    \foreach \k in {1,...,#3}{\ifnum\k>#4 \draw[rej] (#1+\k*\p,#2*\h) circle (\r);\else \draw[prom] (#1+\k*\p,#2*\h) circle (\r);\fi}}
+  \newcommand{\full}[2]{\foreach \k in {1,...,#2}{\fill[ink] (#1+\k*\p-0.068,3*\h-0.068) rectangle ++(0.136,0.136);}}
+  \newcommand{\riser}[3]{\fill[black!9] (#1+0.5*\p,#2*\h+0.10) rectangle (#1+#3*\p+0.5*\p,#2*\h+\h-0.10);}
+  \newcommand{\upprobe}[3]{\draw[lnk] (#1+#3*\p,#2*\h+\r) -- (#1+#3*\p,#2*\h+\h-0.07);
+      \fill[ctrl] (#1+#3*\p-0.075,#2*\h+\h-0.065) -- ++(0.15,0) -- ++(-0.075,0.135) -- cycle;}
+  \newcommand{\downprobe}[3]{\draw[lnk] (#1+#3*\p,#2*\h-\r) -- (#1+#3*\p,#2*\h-\h+0.07);
+      \fill[ctrl] (#1+#3*\p-0.075,#2*\h-\h+0.065) -- ++(0.15,0) -- ++(-0.075,-0.135) -- cycle;}
+  % level lines and names
+  \foreach \l/\t in {0/{1/27},1/{1/9},2/{1/3},3/{full}}{
+    \draw[black!18,line width=0.4pt] (0.02,\l*\h) -- (13.65,\l*\h);
+    \node[anchor=east] at (-0.08,\l*\h) {level \l\;(\t)};}
+  % start level 0
+  \def\a{0}
+  \riser{\a}{0}{9}\riser{\a}{1}{3}\riser{\a}{2}{1}
+  \race{\a}{0}{27}{9}\race{\a}{1}{9}{3}\race{\a}{2}{3}{1}\full{\a}{1}
+  \upprobe{\a}{0}{13}\upprobe{\a}{0}{18}\upprobe{\a}{0}{25}
+  \node[cnt] at (\a+27*\p+0.10,0) {27};
+  \node[cnt] at (\a+27*\p+0.10,\h) {9\,\textcolor{ctrl}{+\,3}};
+  \node[cnt] at (\a+27*\p+0.10,2*\h) {3};
+  \node[cnt] at (\a+27*\p+0.10,3*\h) {1};
+  \node[hdr] at (\a+0.1,3*\h+0.35) {\textbf{Start level 0}\\4.33 FFE};
+  % start level 1
+  \def\b{6.15}
+  \riser{\b}{1}{4}\riser{\b}{2}{1}
+  \race{\b}{1}{12}{4}\race{\b}{2}{4}{1}\full{\b}{1}
+  \upprobe{\b}{1}{9}
+  \downprobe{\b}{1}{2}\downprobe{\b}{1}{5}\downprobe{\b}{1}{8}\downprobe{\b}{1}{11}
+  \node[cnt] at (\b+12*\p+0.10,0) {\textcolor{ctrl}{4}};
+  \node[cnt] at (\b+12*\p+0.10,\h) {12};
+  \node[cnt] at (\b+12*\p+0.10,2*\h) {4\,\textcolor{ctrl}{+\,1}};
+  \node[cnt] at (\b+12*\p+0.10,3*\h) {1};
+  \node[hdr] at (\b+0.1,3*\h+0.35) {\textbf{Start level 1}\\4.15 FFE};
+  % start level 2
+  \def\c{10.55}
+  \riser{\c}{2}{2}
+  \race{\c}{2}{6}{2}\full{\c}{2}
+  \downprobe{\c}{2}{2}\downprobe{\c}{2}{5}
+  \node[cnt] at (\c+6*\p+0.10,\h) {\textcolor{ctrl}{2}};
+  \node[cnt] at (\c+6*\p+0.10,2*\h) {6};
+  \node[cnt] at (\c+6*\p+0.10,3*\h) {2};
+  \node[hdr] at (\c+0.1,3*\h+0.35) {\textbf{Start level 2}\\4.22 FFE};
+  % legend
+  \begin{scope}[shift={(0.02,-0.80)}]
+    \draw[prom] (0.10,0) circle (\r);   \node[anchor=west] at (0.17,0) {goes one level up};
+    \draw[rej]  (3.30,0) circle (\r);   \node[anchor=west] at (3.37,0) {stops here};
+    \fill[ink]  (5.43,-0.068) rectangle ++(0.136,0.136); \node[anchor=west] at (5.57,0) {full training};
+    \fill[ctrl] (7.97,-0.065) -- ++(0.15,0) -- ++(-0.075,0.135) -- cycle; \node[anchor=west] at (8.12,0) {upward probe};
+    \fill[ctrl] (10.62,0.065) -- ++(0.15,0) -- ++(-0.075,-0.135) -- cycle; \node[anchor=west] at (10.77,0) {downward probe};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

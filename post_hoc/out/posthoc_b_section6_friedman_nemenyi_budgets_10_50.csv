@@ -1,0 +1,19 @@
+label,tasks,budget,method,mean rank,p Friedman,critical difference,different from
+"post hoc, decided after the test results were read",33,10.0,BSES,3.227272727272727,6.338772603362858e-12,2.09119094035153,"Random search, DE, TPE, PSO, CMA-ES"
+"post hoc, decided after the test results were read",33,10.0,Hyperband,3.303030303030303,6.338772603362858e-12,2.09119094035153,"Random search, DE, TPE, PSO, CMA-ES"
+"post hoc, decided after the test results were read",33,10.0,SMAC with Hyperband,3.893939393939394,6.338772603362858e-12,2.09119094035153,"PSO, CMA-ES"
+"post hoc, decided after the test results were read",33,10.0,DEHB,4.090909090909091,6.338772603362858e-12,2.09119094035153,CMA-ES
+"post hoc, decided after the test results were read",33,10.0,Random search,5.5,6.338772603362858e-12,2.09119094035153,"BSES, Hyperband"
+"post hoc, decided after the test results were read",33,10.0,DE,5.863636363636363,6.338772603362858e-12,2.09119094035153,"BSES, Hyperband"
+"post hoc, decided after the test results were read",33,10.0,TPE,5.954545454545454,6.338772603362858e-12,2.09119094035153,"BSES, Hyperband"
+"post hoc, decided after the test results were read",33,10.0,PSO,6.045454545454546,6.338772603362858e-12,2.09119094035153,"BSES, Hyperband, SMAC with Hyperband"
+"post hoc, decided after the test results were read",33,10.0,CMA-ES,7.121212121212121,6.338772603362858e-12,2.09119094035153,"BSES, Hyperband, SMAC with Hyperband, DEHB"
+"post hoc, decided after the test results were read",33,50.0,TPE,3.106060606060606,5.835812065585799e-14,2.09119094035153,"DEHB, DE, CMA-ES, PSO, Random search"
+"post hoc, decided after the test results were read",33,50.0,SMAC with Hyperband,3.121212121212121,5.835812065585799e-14,2.09119094035153,"DEHB, DE, CMA-ES, PSO, Random search"
+"post hoc, decided after the test results were read",33,50.0,BSES,3.3636363636363638,5.835812065585799e-14,2.09119094035153,"DEHB, DE, CMA-ES, PSO, Random search"
+"post hoc, decided after the test results were read",33,50.0,Hyperband,4.833333333333333,5.835812065585799e-14,2.09119094035153,none
+"post hoc, decided after the test results were read",33,50.0,DEHB,5.742424242424242,5.835812065585799e-14,2.09119094035153,"TPE, SMAC with Hyperband, BSES"
+"post hoc, decided after the test results were read",33,50.0,DE,5.757575757575758,5.835812065585799e-14,2.09119094035153,"TPE, SMAC with Hyperband, BSES"
+"post hoc, decided after the test results were read",33,50.0,CMA-ES,6.136363636363637,5.835812065585799e-14,2.09119094035153,"TPE, SMAC with Hyperband, BSES"
+"post hoc, decided after the test results were read",33,50.0,PSO,6.166666666666667,5.835812065585799e-14,2.09119094035153,"TPE, SMAC with Hyperband, BSES"
+"post hoc, decided after the test results were read",33,50.0,Random search,6.7727272727272725,5.835812065585799e-14,2.09119094035153,"TPE, SMAC with Hyperband, BSES"

@@ -1,0 +1,6 @@
+label,tasks,BSES against,median_regret_bses,median_regret_other,median_difference,tasks_better,tasks_worse,tasks_equal,effect_size,p_raw,p_holm,conclusion
+"post hoc, decided after the test results were read",41,BSES without the swarm (A1),0.022230455139,0.031204862444,0.0,16,19,6,-0.1091753774680604,0.5423476738003326,1.0,no difference shown
+"post hoc, decided after the test results were read",41,BSES without the ES (A2),0.022230455139,0.038997700491,0.000155843539,23,10,8,0.40301974448315914,0.02443245176478349,0.12216225882391746,no difference shown
+"post hoc, decided after the test results were read",41,BSES without B1 (A3),0.022230455139,0.023072728999,0.0,19,13,9,0.19279907084785133,0.28152455099765306,0.9579521284482011,no difference shown
+"post hoc, decided after the test results were read",41,BSES without B3 (A4),0.022230455139,0.024137484855,0.0,17,12,12,0.21022067363530778,0.23948803211205028,0.9579521284482011,no difference shown
+"post hoc, decided after the test results were read",41,BSES without H2 (A5),0.022230455139,0.020137656318,0.0,16,14,11,0.11265969802555169,0.528736106386682,1.0,no difference shown

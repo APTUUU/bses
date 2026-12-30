@@ -1,0 +1,15 @@
+test_task,dataset_id,dataset_name,shared_with_prototype,shared_with_development,prototype_tasks,development_tasks
+yahpo/rbv2_aknn/24/repl,24,mushroom,no,yes,,yahpo/rbv2_svm/24/repl; yahpo/rbv2_svm/24/trainsize; yahpo/rbv2_xgboost/24/repl
+yahpo/rbv2_aknn/24/trainsize,24,mushroom,no,yes,,yahpo/rbv2_svm/24/repl; yahpo/rbv2_svm/24/trainsize; yahpo/rbv2_xgboost/24/repl
+yahpo/rbv2_aknn/1590/repl,1590,adult,yes,no,yahpo/lcbench/126025,
+yahpo/rbv2_aknn/40996/trainsize,40996,Fashion-MNIST,no,yes,,yahpo/lcbench/189908/epoch
+yahpo/rbv2_glmnet/54/repl,54,vehicle,no,yes,,yahpo/lcbench/167168/epoch
+yahpo/rbv2_ranger/40923/trainsize,40923,Devnagari-Script,yes,no,yahpo/rbv2_xgboost/40923,
+yahpo/rbv2_rpart/18/repl,18,mfeat-morphological,no,yes,,yahpo/rbv2_aknn/18/repl
+yahpo/rbv2_super/458/repl,458,analcatdata_authorship,no,yes,,yahpo/rbv2_xgboost/458/trainsize
+yahpo/rbv2_super/1479/repl,1479,hill-valley,no,yes,,yahpo/rbv2_aknn/1479/trainsize
+yahpo/rbv2_svm/40981/repl,40981,Australian,yes,no,yahpo/iaml_xgboost/40981; yahpo/iaml_super/40981; yahpo/iaml_ranger/40981,
+yahpo/lcbench/189865/epoch,41146,sylvine,yes,yes,yahpo/iaml_xgboost/41146; yahpo/iaml_super/41146; yahpo/iaml_ranger/41146,yahpo/iaml_glmnet/41146/trainsize
+yahpo/lcbench/167190/epoch,1489,phoneme,yes,yes,yahpo/iaml_xgboost/1489; yahpo/iaml_super/1489; yahpo/iaml_ranger/1489,yahpo/iaml_ranger/1489/trainsize
+jahs_bench_201/cifar10,,CIFAR-10,yes,no,yahpo/nb301/CIFAR10,
+jahs_bench_201/fashion_mnist,40996,Fashion-MNIST,no,yes,,yahpo/lcbench/189908/epoch

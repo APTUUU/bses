@@ -1,0 +1,55 @@
+family,comparison,a,b,pairs,a_better,a_worse,ties,win_rate,median_diff,p,tasks_a_better,tasks_a_worse,p_holm
+"Primary, pre-declared: 12 never-used tasks",T1: H4a vs R2b core + H2,H4a fast B1,R2b core +H2,240,66,66,108,0.5,0.0,0.8443338315525151,5,5,1.0
+"Primary, pre-declared: 12 never-used tasks",T2: H4a vs A1+B1+B3,H4a fast B1,A1+B1+B3,240,108,112,20,0.49166666666666664,0.0,0.7324860863651153,4,5,1.0
+"By family, descriptive: LCBench (6 tasks)",H4a vs R2b core + H2,H4a fast B1,R2b core +H2,120,38,34,48,0.5166666666666667,0.0,0.6141189596786356,3,3,1.0
+"By family, descriptive: LCBench (6 tasks)",H4a vs A1+B1+B3,H4a fast B1,A1+B1+B3,120,53,67,0,0.44166666666666665,0.00106230812127025,0.3648675261015413,1,3,1.0
+"By family, descriptive: LCBench (6 tasks)",R2b core + H2 vs A1+B1+B3,R2b core +H2,A1+B1+B3,120,54,66,0,0.45,0.0008771044200289449,0.49925112875466515,2,3,1.0
+"By family, descriptive: rbv2 (6 tasks)",H4a vs R2b core + H2,H4a fast B1,R2b core +H2,120,28,32,60,0.48333333333333334,0.0,0.727471237894082,2,2,0.727471237894082
+"By family, descriptive: rbv2 (6 tasks)",H4a vs A1+B1+B3,H4a fast B1,A1+B1+B3,120,55,45,20,0.5416666666666666,0.0,0.10821179250423404,3,2,0.3246353775127021
+"By family, descriptive: rbv2 (6 tasks)",R2b core + H2 vs A1+B1+B3,R2b core +H2,A1+B1+B3,120,53,47,20,0.525,0.0,0.2446504769649932,3,2,0.4893009539299864
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_3945,H4a fast B1,R2b core +H2,20,2,3,15,0.475,0.0,0.6654110249345817,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_3945,H4a fast B1,A1+B1+B3,20,6,14,0,0.3,0.0007369182016795496,0.12582555325177947,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_7593,H4a fast B1,R2b core +H2,20,9,3,8,0.65,0.0,0.10583912120431674,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_7593,H4a fast B1,A1+B1+B3,20,7,13,0,0.35,0.027836527684074512,0.36827659606933594,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_34539,H4a fast B1,R2b core +H2,20,1,3,16,0.45,0.0,0.4990683548846472,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_34539,H4a fast B1,A1+B1+B3,20,11,9,0,0.55,-0.001484304736934437,0.36827659606933594,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_126025,H4a fast B1,R2b core +H2,20,11,7,2,0.6,-0.010214637434701218,0.19771487587658687,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_126025,H4a fast B1,A1+B1+B3,20,10,10,0,0.5,-0.01593792042593295,0.7841262817382812,0,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_126026,H4a fast B1,R2b core +H2,20,5,10,5,0.375,2.988362462751082e-05,0.06970895982246046,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_126026,H4a fast B1,A1+B1+B3,20,9,11,0,0.45,0.01684399650178631,0.7841262817382812,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: lcbench_126029,H4a fast B1,R2b core +H2,20,10,8,2,0.55,-0.00017607557434921872,0.7794626092260875,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: lcbench_126029,H4a fast B1,A1+B1+B3,20,10,10,0,0.5,0.0024846499022290747,0.5958194732666016,0,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_xgboost_16,H4a fast B1,R2b core +H2,20,9,7,4,0.55,0.0,0.369551477845143,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_xgboost_16,H4a fast B1,A1+B1+B3,20,7,13,0,0.35,0.001521977914161872,0.5705966949462891,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_xgboost_40923,H4a fast B1,R2b core +H2,20,0,0,20,0.5,0.0,1.0,0,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_xgboost_40923,H4a fast B1,A1+B1+B3,20,0,0,20,0.5,0.0,1.0,0,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_ranger_4135,H4a fast B1,R2b core +H2,20,5,9,6,0.4,0.0,0.4426869808286068,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_ranger_4135,H4a fast B1,A1+B1+B3,20,13,7,0,0.65,-0.0644508948629533,0.17685317993164062,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_ranger_4134,H4a fast B1,R2b core +H2,20,9,9,2,0.5,0.0,0.6407152270059902,0,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_ranger_4134,H4a fast B1,A1+B1+B3,20,9,11,0,0.45,0.005694886187416093,0.6476554870605469,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_svm_1220,H4a fast B1,R2b core +H2,20,1,6,13,0.375,0.0,0.09333754717802287,0,1,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_svm_1220,H4a fast B1,A1+B1+B3,20,11,9,0,0.55,-0.025080342540181322,0.7561664581298828,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs R2b core + H2: rbv2_svm_40978,H4a fast B1,R2b core +H2,20,4,1,15,0.575,0.0,0.2711716023222781,1,0,1.0
+"Per task, new tasks (descriptive)",H4a vs A1+B1+B3: rbv2_svm_40978,H4a fast B1,A1+B1+B3,20,15,5,0,0.75,-0.011106959850162,0.012079238891601562,1,0,0.2899017333984375
+"Descriptive: the two earlier versions, 12 never-used tasks",R2b core + H2 vs A1+B1+B3,R2b core +H2,A1+B1+B3,240,107,113,20,0.4875,0.0,0.8062869011800065,5,5,0.8062869011800065
+"Secondary: H4b, 12 never-used tasks",H4b vs H4a,H4b fast B1 to full,H4a fast B1,240,0,0,240,0.5,0.0,1.0,0,0,1.0
+"Secondary: H4b, 12 never-used tasks",H4b vs R2b core + H2,H4b fast B1 to full,R2b core +H2,240,66,66,108,0.5,0.0,0.8443338315525151,5,5,1.0
+"Secondary: H4b, 12 never-used tasks",H4b vs A1+B1+B3,H4b fast B1 to full,A1+B1+B3,240,108,112,20,0.49166666666666664,0.0,0.7324860863651153,4,5,1.0
+"Secondary, seeds 30-49: 12 tasks seen in the H2 round",H4a vs R2b core + H2,H4a fast B1,R2b core +H2,240,116,98,26,0.5375,0.0,0.04625709466168309,7,4,0.04625709466168309
+"Secondary, seeds 30-49: 12 tasks seen in the H2 round",H4a vs A1+B1+B3,H4a fast B1,A1+B1+B3,240,100,140,0,0.4166666666666667,0.007564977486443405,0.018781163167667807,2,10,0.037562326335335613
+"Secondary, seeds 30-49: 12 tasks seen in the H2 round",R2b core + H2 vs A1+B1+B3,R2b core +H2,A1+B1+B3,240,102,138,0,0.425,0.00819009167603652,0.003029710381741415,3,8,0.009089131145224246
+"Secondary, seeds 30-49: dataset 1067 (3 of them)",H4a vs R2b core + H2,H4a fast B1,R2b core +H2,60,39,18,3,0.675,-0.019804277560270533,0.0006532865853207889,3,0,0.0013065731706415778
+"Secondary, seeds 30-49: dataset 1067 (3 of them)",H4a vs A1+B1+B3,H4a fast B1,A1+B1+B3,60,24,36,0,0.4,0.039784059078834005,0.08103711874892952,0,3,0.08103711874892952
+"Secondary, seeds 30-49: dataset 1067 (3 of them)",R2b core + H2 vs A1+B1+B3,R2b core +H2,A1+B1+B3,60,21,39,0,0.35,0.18478620165468954,0.0002393069842694115,0,3,0.0007179209528082345
+"Context: R2b core +H2 vs each baseline, 12 never-used tasks",R2b core +H2 vs RS,R2b core +H2,RS,240,192,28,20,0.8416666666666667,-0.06673511081964428,6.189996775390354e-26,11,0,2.4759987101561415e-25
+"Context: R2b core +H2 vs each baseline, 12 never-used tasks",R2b core +H2 vs HB,R2b core +H2,HB,240,167,53,20,0.7375,-0.023975956752712423,7.087237084192052e-15,9,1,1.4174474168384104e-14
+"Context: R2b core +H2 vs each baseline, 12 never-used tasks",R2b core +H2 vs DEHB,R2b core +H2,DEHB,240,174,46,20,0.7666666666666667,-0.022579943054868122,4.731841934697422e-17,9,0,1.4195525804092265e-16
+"Context: R2b core +H2 vs each baseline, 12 never-used tasks",R2b core +H2 vs TPE,R2b core +H2,TPE,240,150,69,21,0.66875,-0.009926447584083837,2.163083091010551e-10,9,2,2.163083091010551e-10
+"Context: H4a fast B1 vs each baseline, 12 never-used tasks",H4a fast B1 vs RS,H4a fast B1,RS,240,190,30,20,0.8333333333333334,-0.0733340149316588,5.776693524404512e-26,11,0,2.310677409761805e-25
+"Context: H4a fast B1 vs each baseline, 12 never-used tasks",H4a fast B1 vs HB,H4a fast B1,HB,240,163,57,20,0.7208333333333333,-0.024180278516674075,9.845974540495369e-14,9,1,1.9691949080990737e-13
+"Context: H4a fast B1 vs each baseline, 12 never-used tasks",H4a fast B1 vs DEHB,H4a fast B1,DEHB,240,173,47,20,0.7625,-0.02535771006750135,5.809681967794221e-17,9,0,1.7429045903382664e-16
+"Context: H4a fast B1 vs each baseline, 12 never-used tasks",H4a fast B1 vs TPE,H4a fast B1,TPE,240,149,70,21,0.6645833333333333,-0.00957800961997167,5.054848758867205e-10,9,2,5.054848758867205e-10
+"Context: A1+B1+B3 vs each baseline, 12 never-used tasks",A1+B1+B3 vs RS,A1+B1+B3,RS,240,188,32,20,0.825,-0.06441673417992147,8.182014754853989e-24,11,0,3.2728059019415956e-23
+"Context: A1+B1+B3 vs each baseline, 12 never-used tasks",A1+B1+B3 vs HB,A1+B1+B3,HB,240,162,58,20,0.7166666666666667,-0.021155091429564024,1.1001560706485815e-11,9,2,2.200312141297163e-11
+"Context: A1+B1+B3 vs each baseline, 12 never-used tasks",A1+B1+B3 vs DEHB,A1+B1+B3,DEHB,240,175,45,20,0.7708333333333334,-0.027274999373485244,3.5864384230178146e-17,10,1,1.0759315269053444e-16
+"Context: A1+B1+B3 vs each baseline, 12 never-used tasks",A1+B1+B3 vs TPE,A1+B1+B3,TPE,240,161,59,20,0.7125,-0.00998759336453938,1.026434833720428e-10,9,2,1.026434833720428e-10

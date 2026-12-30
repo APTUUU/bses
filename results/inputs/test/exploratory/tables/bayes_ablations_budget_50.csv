@@ -1,0 +1,6 @@
+BSES against,ROPE 0.001: P(BSES better),ROPE 0.001: P(practically equivalent),ROPE 0.001: P(other better),ROPE 0.0025: P(BSES better),ROPE 0.0025: P(practically equivalent),ROPE 0.0025: P(other better),ROPE 0.005: P(BSES better),ROPE 0.005: P(practically equivalent),ROPE 0.005: P(other better)
+BSES without the swarm (A1),0.2528,0.07252,0.67468,0.01306,0.88648,0.10046,0.00118,0.99364,0.00518
+BSES without the ES (A2),0.877,0.10592,0.01708,0.08204,0.91778,0.00018,0.00206,0.99794,0.0
+BSES without B1 (A3),0.13808,0.82856,0.03336,0.00314,0.9965,0.00036,8e-05,0.99992,0.0
+BSES without B3 (A4),0.01628,0.94462,0.0391,0.0,1.0,0.0,0.0,1.0,0.0
+BSES without H2 (A5),0.12486,0.85872,0.01642,2e-05,0.99996,2e-05,0.0,1.0,0.0

@@ -1,0 +1,11 @@
+# o1 group: the optional GPT case study (small GPT on TinyStories).
+# Its own lock (o1.lock) and Modal GPU image (case_study/modal_gpt.py); the main environment is unchanged.
+# Everything of the main environment, at exactly the versions of main.lock (compiled with -c main.lock),
+# plus GPU torch (CUDA 12.8 build), the Hugging Face tokenizers library (byte-level BPE) and huggingface-hub
+# (the TinyStories download). tokenizers below 1.0: the 1.0 releases have no training API (no trainers module). Compiled with:
+#   uv pip compile requirements/o1.in -c requirements/main.lock --python-version 3.12 \
+#     --python-platform x86_64-manylinux_2_28 --torch-backend cu128 --annotation-style line -o requirements/o1.lock
+-r main.in
+torch
+tokenizers<1
+huggingface-hub

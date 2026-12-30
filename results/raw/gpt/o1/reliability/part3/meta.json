@@ -1,0 +1,62 @@
+{
+ "kind": "o1_reliability",
+ "part": 3,
+ "n_parts": 4,
+ "n_configs": 40,
+ "config_indices": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "levels": [
+  48,
+  144,
+  432,
+  1296
+ ],
+ "seed": 2026,
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA A10",
+  "gpu_memory_mb": 22609,
+  "gpu_capability": "8.6",
+  "cudnn": 91002,
+  "driver_gpu_count": 1
+ },
+ "start_time": 3174,
+ "code_commit": "70f3611049de06213d7ba1bffd85040c215f542a",
+ "code_dirty": false,
+ "modal_container_id": "container-0805",
+ "train_settings": {
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 256,
+  "block_size": 256,
+  "vocab_size": 4096,
+  "bias": true,
+  "batch_size": 128,
+  "eval_tokens": 1048576,
+  "eval_batch_size": 64,
+  "beta1": 0.9,
+  "eps": 1e-08,
+  "grad_clip": 1.0,
+  "amp": "bf16"
+ },
+ "status": "ok",
+ "error": null,
+ "n_trainings": 40,
+ "n_trainings_expected": 40,
+ "n_diverged": 0,
+ "training_s": 882.3289910499999,
+ "wall_time_s": 883.323962775,
+ "end_time": 4057
+}

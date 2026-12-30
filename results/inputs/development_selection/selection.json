@@ -1,0 +1,29 @@
+{
+ "rule": "D2-a, docs/protocol_wp6.md",
+ "chosen": "bses_S01",
+ "chosen_overrides": {},
+ "chosen_settings": {
+  "cat_handling": "mixed",
+  "b1": "new",
+  "b3": "gated",
+  "split": "adaptive",
+  "h2": "on",
+  "h2_at": 0.75,
+  "h2_cap": 0.05,
+  "b1_raise": 0.3,
+  "swarm": "on",
+  "es": "on"
+ },
+ "alpha": 0.05,
+ "step3_lower_median": [
+  "bses_S02",
+  "bses_S04",
+  "bses_S06",
+  "bses_S07",
+  "bses_S15"
+ ],
+ "step3_holm_below_alpha": [],
+ "step3_passing": [],
+ "step4_needed": false,
+ "dev_code_commit": "42e764826f41ec632f06055174f8da64f0cfd860"
+}

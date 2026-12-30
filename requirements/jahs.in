@@ -1,0 +1,9 @@
+# jahs group (JAHS-Bench-201): Python 3.10, its own lock (jahs.lock) and Modal image. Queried from
+# the main environment through the subprocess server benchmarks/servers/jahs_server.py.
+# jahs-bench 1.1.0 needs Python <3.11, ConfigSpace<0.5, pandas<1.4, scikit-learn<1.1, xgboost<1.6
+#. Change only through this file and the lock, and ask first.
+jahs-bench==1.1.0
+numpy<2
+# xgboost 1.5.2 imports pkg_resources without declaring setuptools, and uv environments have none.
+# setuptools 82.0.0 removed pkg_resources, so the bound is <82.
+setuptools<82

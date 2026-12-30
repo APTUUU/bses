@@ -1,0 +1,2441 @@
+method,task,set,seed,source,regret
+R2b core,mfh3_bad,fresh,10,confirmation,0.012536808409141268
+R2b core +H2,mfh3_bad,fresh,10,confirmation,0.012536808409141268
+R2b core,mfh6_moderate,fresh,10,confirmation,0.15589504011947433
+R2b core +H2,mfh6_moderate,fresh,10,confirmation,0.1516331127569803
+R2b core,iaml_ranger_41146,fresh,10,confirmation,0.14698225132436116
+R2b core +H2,iaml_ranger_41146,fresh,10,confirmation,0.14297320988145315
+R2b core,iaml_xgboost_1067,fresh,10,confirmation,0.8156651708951508
+R2b core +H2,iaml_xgboost_1067,fresh,10,confirmation,0.8156651708951508
+R2b core,iaml_super_41146,fresh,10,confirmation,0.021878800885888033
+R2b core +H2,iaml_super_41146,fresh,10,confirmation,0.02056057949560519
+R2b core,mfh3_bad,fresh,11,confirmation,0.02935431301909146
+R2b core +H2,mfh3_bad,fresh,11,confirmation,0.016351806633382596
+R2b core,mfh6_moderate,fresh,11,confirmation,0.1594727393143828
+R2b core +H2,mfh6_moderate,fresh,11,confirmation,0.23827446588951
+R2b core,iaml_ranger_41146,fresh,11,confirmation,0.10816247014318622
+R2b core +H2,iaml_ranger_41146,fresh,11,confirmation,0.09998743538955836
+R2b core,iaml_xgboost_1067,fresh,11,confirmation,0.8932624457880982
+R2b core +H2,iaml_xgboost_1067,fresh,11,confirmation,0.8874964063086358
+R2b core,iaml_super_41146,fresh,11,confirmation,0.016378641965081046
+R2b core +H2,iaml_super_41146,fresh,11,confirmation,0.016378641965081046
+R2b core,mfh3_bad,fresh,12,confirmation,0.052664077881237996
+R2b core +H2,mfh3_bad,fresh,12,confirmation,0.052664077881237996
+R2b core,mfh6_moderate,fresh,12,confirmation,0.22986704658687343
+R2b core +H2,mfh6_moderate,fresh,12,confirmation,0.10802081872728928
+R2b core,iaml_ranger_41146,fresh,12,confirmation,0.04799342748189172
+R2b core +H2,iaml_ranger_41146,fresh,12,confirmation,0.04799342748189172
+R2b core,iaml_xgboost_1067,fresh,12,confirmation,0.5746460113171852
+R2b core +H2,iaml_xgboost_1067,fresh,12,confirmation,0.569809249604978
+R2b core,iaml_super_41146,fresh,12,confirmation,0.016069656711609464
+R2b core +H2,iaml_super_41146,fresh,12,confirmation,0.01756817684667973
+R2b core,mfh3_bad,fresh,13,confirmation,0.011544952429140214
+R2b core +H2,mfh3_bad,fresh,13,confirmation,0.011544952429140214
+R2b core,mfh6_moderate,fresh,13,confirmation,0.2098967619030857
+R2b core +H2,mfh6_moderate,fresh,13,confirmation,0.11159568292784251
+R2b core,iaml_ranger_41146,fresh,13,confirmation,0.07816731830600326
+R2b core +H2,iaml_ranger_41146,fresh,13,confirmation,0.05734623582039333
+R2b core,iaml_xgboost_1067,fresh,13,confirmation,0.5871325359828953
+R2b core +H2,iaml_xgboost_1067,fresh,13,confirmation,0.5871325359828953
+R2b core,iaml_super_41146,fresh,13,confirmation,0.0209338032829398
+R2b core +H2,iaml_super_41146,fresh,13,confirmation,0.006977705039931031
+R2b core,mfh3_bad,fresh,14,confirmation,0.026634490147990998
+R2b core +H2,mfh3_bad,fresh,14,confirmation,0.028172107517657106
+R2b core,mfh6_moderate,fresh,14,confirmation,0.10332627342757775
+R2b core +H2,mfh6_moderate,fresh,14,confirmation,0.07496698778956357
+R2b core,iaml_ranger_41146,fresh,14,confirmation,0.03666962520232448
+R2b core +H2,iaml_ranger_41146,fresh,14,confirmation,0.06918446794162955
+R2b core,iaml_xgboost_1067,fresh,14,confirmation,0.8936012449740768
+R2b core +H2,iaml_xgboost_1067,fresh,14,confirmation,0.8905894815436737
+R2b core,iaml_super_41146,fresh,14,confirmation,0.020916509443828096
+R2b core +H2,iaml_super_41146,fresh,14,confirmation,0.020299945183317892
+R2b core,mfh3_bad,fresh,15,confirmation,0.04432103245169976
+R2b core +H2,mfh3_bad,fresh,15,confirmation,0.020834139070508132
+R2b core,mfh6_moderate,fresh,15,confirmation,0.18823611206765997
+R2b core +H2,mfh6_moderate,fresh,15,confirmation,0.141686025925248
+R2b core,iaml_ranger_41146,fresh,15,confirmation,0.18683935320600678
+R2b core +H2,iaml_ranger_41146,fresh,15,confirmation,0.13529758666408367
+R2b core,iaml_xgboost_1067,fresh,15,confirmation,0.8549891084128369
+R2b core +H2,iaml_xgboost_1067,fresh,15,confirmation,0.8541921236610589
+R2b core,iaml_super_41146,fresh,15,confirmation,0.006340585645390135
+R2b core +H2,iaml_super_41146,fresh,15,confirmation,0.004465670188476883
+R2b core,mfh3_bad,fresh,16,confirmation,0.1190392324841749
+R2b core +H2,mfh3_bad,fresh,16,confirmation,0.11152393043171192
+R2b core,mfh6_moderate,fresh,16,confirmation,0.0778116959349459
+R2b core +H2,mfh6_moderate,fresh,16,confirmation,0.1082496423424657
+R2b core,iaml_ranger_41146,fresh,16,confirmation,0.128389800751508
+R2b core +H2,iaml_ranger_41146,fresh,16,confirmation,0.10505727685548034
+R2b core,iaml_xgboost_1067,fresh,16,confirmation,0.5804720666524495
+R2b core +H2,iaml_xgboost_1067,fresh,16,confirmation,0.5578873902492321
+R2b core,iaml_super_41146,fresh,16,confirmation,0.018410309019063882
+R2b core +H2,iaml_super_41146,fresh,16,confirmation,0.017488529442327903
+R2b core,mfh3_bad,fresh,17,confirmation,0.15036868903011852
+R2b core +H2,mfh3_bad,fresh,17,confirmation,0.04061861251576304
+R2b core,mfh6_moderate,fresh,17,confirmation,0.39311535349591903
+R2b core +H2,mfh6_moderate,fresh,17,confirmation,0.18115990194957063
+R2b core,iaml_ranger_41146,fresh,17,confirmation,0.08482740794201878
+R2b core +H2,iaml_ranger_41146,fresh,17,confirmation,0.08732615782673742
+R2b core,iaml_xgboost_1067,fresh,17,confirmation,0.6330640256248361
+R2b core +H2,iaml_xgboost_1067,fresh,17,confirmation,0.6330640256248361
+R2b core,iaml_super_41146,fresh,17,confirmation,0.019477530381132035
+R2b core +H2,iaml_super_41146,fresh,17,confirmation,0.022480315317551892
+R2b core,mfh3_bad,fresh,18,confirmation,0.02217721566060227
+R2b core +H2,mfh3_bad,fresh,18,confirmation,0.006802279241751796
+R2b core,mfh6_moderate,fresh,18,confirmation,0.1811676684752994
+R2b core +H2,mfh6_moderate,fresh,18,confirmation,0.10954266112078105
+R2b core,iaml_ranger_41146,fresh,18,confirmation,0.09399872746302367
+R2b core +H2,iaml_ranger_41146,fresh,18,confirmation,0.08800473140078104
+R2b core,iaml_xgboost_1067,fresh,18,confirmation,0.5687999506966536
+R2b core +H2,iaml_xgboost_1067,fresh,18,confirmation,0.5687999506966536
+R2b core,iaml_super_41146,fresh,18,confirmation,0.014310322743430668
+R2b core +H2,iaml_super_41146,fresh,18,confirmation,0.005683629200103459
+R2b core,mfh3_bad,fresh,19,confirmation,0.022435933715730855
+R2b core +H2,mfh3_bad,fresh,19,confirmation,0.022435933715730855
+R2b core,mfh6_moderate,fresh,19,confirmation,0.10495265059087631
+R2b core +H2,mfh6_moderate,fresh,19,confirmation,0.2632761012276416
+R2b core,iaml_ranger_41146,fresh,19,confirmation,0.09153974435882878
+R2b core +H2,iaml_ranger_41146,fresh,19,confirmation,0.12138429009104945
+R2b core,iaml_xgboost_1067,fresh,19,confirmation,0.6784637618777364
+R2b core +H2,iaml_xgboost_1067,fresh,19,confirmation,0.671556775806255
+R2b core,iaml_super_41146,fresh,19,confirmation,0.01491602599425653
+R2b core +H2,iaml_super_41146,fresh,19,confirmation,0.011359808286125254
+R2b core,mfh3_bad,fresh,20,confirmation,0.047762894402561054
+R2b core +H2,mfh3_bad,fresh,20,confirmation,0.03345810656587556
+R2b core,mfh6_moderate,fresh,20,confirmation,0.4308445669822972
+R2b core +H2,mfh6_moderate,fresh,20,confirmation,0.17694698003759965
+R2b core,iaml_ranger_41146,fresh,20,confirmation,0.09820681433397878
+R2b core +H2,iaml_ranger_41146,fresh,20,confirmation,0.0940939139057667
+R2b core,iaml_xgboost_1067,fresh,20,confirmation,0.8135904292133969
+R2b core +H2,iaml_xgboost_1067,fresh,20,confirmation,0.8183536231023629
+R2b core,iaml_super_41146,fresh,20,confirmation,0.015935734178972805
+R2b core +H2,iaml_super_41146,fresh,20,confirmation,0.002644581057795391
+R2b core,mfh3_bad,fresh,21,confirmation,0.010084990164917379
+R2b core +H2,mfh3_bad,fresh,21,confirmation,0.014149018330951797
+R2b core,mfh6_moderate,fresh,21,confirmation,0.45873335627748846
+R2b core +H2,mfh6_moderate,fresh,21,confirmation,0.4350117780728528
+R2b core,iaml_ranger_41146,fresh,21,confirmation,0.10233071408446338
+R2b core +H2,iaml_ranger_41146,fresh,21,confirmation,0.06601116346600533
+R2b core,iaml_xgboost_1067,fresh,21,confirmation,0.8343417180216336
+R2b core +H2,iaml_xgboost_1067,fresh,21,confirmation,0.845289126385327
+R2b core,iaml_super_41146,fresh,21,confirmation,0.03317718313101551
+R2b core +H2,iaml_super_41146,fresh,21,confirmation,0.03269630669121738
+R2b core,mfh3_bad,fresh,22,confirmation,0.2488491670515668
+R2b core +H2,mfh3_bad,fresh,22,confirmation,0.2488491670515668
+R2b core,mfh6_moderate,fresh,22,confirmation,0.18384544518210372
+R2b core +H2,mfh6_moderate,fresh,22,confirmation,0.19885982634255026
+R2b core,iaml_ranger_41146,fresh,22,confirmation,0.027782595856978756
+R2b core +H2,iaml_ranger_41146,fresh,22,confirmation,0.01686872985749149
+R2b core,iaml_xgboost_1067,fresh,22,confirmation,0.6338513303998718
+R2b core +H2,iaml_xgboost_1067,fresh,22,confirmation,0.584426659817547
+R2b core,iaml_super_41146,fresh,22,confirmation,0.020107349262276298
+R2b core +H2,iaml_super_41146,fresh,22,confirmation,0.020107349262276298
+R2b core,mfh3_bad,fresh,23,confirmation,0.009510070215888577
+R2b core +H2,mfh3_bad,fresh,23,confirmation,0.017305265467920723
+R2b core,mfh6_moderate,fresh,23,confirmation,0.31103366791801157
+R2b core +H2,mfh6_moderate,fresh,23,confirmation,0.25700156585829603
+R2b core,iaml_ranger_41146,fresh,23,confirmation,0.10613161450590665
+R2b core +H2,iaml_ranger_41146,fresh,23,confirmation,0.10613161450590665
+R2b core,iaml_xgboost_1067,fresh,23,confirmation,0.551632189278395
+R2b core +H2,iaml_xgboost_1067,fresh,23,confirmation,0.551632189278395
+R2b core,iaml_super_41146,fresh,23,confirmation,0.021038852883495503
+R2b core +H2,iaml_super_41146,fresh,23,confirmation,0.019453354910539896
+R2b core,mfh3_bad,fresh,24,confirmation,0.05220998085289001
+R2b core +H2,mfh3_bad,fresh,24,confirmation,0.0309867354415634
+R2b core,mfh6_moderate,fresh,24,confirmation,0.41091009952856716
+R2b core +H2,mfh6_moderate,fresh,24,confirmation,0.34417167604110294
+R2b core,iaml_ranger_41146,fresh,24,confirmation,0.35808547488727865
+R2b core +H2,iaml_ranger_41146,fresh,24,confirmation,0.467419584377917
+R2b core,iaml_xgboost_1067,fresh,24,confirmation,0.8057515840475288
+R2b core +H2,iaml_xgboost_1067,fresh,24,confirmation,0.79974806247199
+R2b core,iaml_super_41146,fresh,24,confirmation,0.010107141915727784
+R2b core +H2,iaml_super_41146,fresh,24,confirmation,0.013544666440889974
+R2b core,mfh3_bad,fresh,25,confirmation,0.03662418686992322
+R2b core +H2,mfh3_bad,fresh,25,confirmation,0.07814254226690484
+R2b core,mfh6_moderate,fresh,25,confirmation,0.17767920635941462
+R2b core +H2,mfh6_moderate,fresh,25,confirmation,0.08214567488106692
+R2b core,iaml_ranger_41146,fresh,25,confirmation,0.009942329707223823
+R2b core +H2,iaml_ranger_41146,fresh,25,confirmation,0.009942329707223823
+R2b core,iaml_xgboost_1067,fresh,25,confirmation,0.8642592994729912
+R2b core +H2,iaml_xgboost_1067,fresh,25,confirmation,0.8642592994729912
+R2b core,iaml_super_41146,fresh,25,confirmation,0.025346484909016656
+R2b core +H2,iaml_super_41146,fresh,25,confirmation,0.014326000895151314
+R2b core,mfh3_bad,fresh,26,confirmation,0.13264188222042061
+R2b core +H2,mfh3_bad,fresh,26,confirmation,0.07237056847093662
+R2b core,mfh6_moderate,fresh,26,confirmation,0.23910857665509822
+R2b core +H2,mfh6_moderate,fresh,26,confirmation,0.09510951538806028
+R2b core,iaml_ranger_41146,fresh,26,confirmation,0.09717901227778239
+R2b core +H2,iaml_ranger_41146,fresh,26,confirmation,0.09496920612814592
+R2b core,iaml_xgboost_1067,fresh,26,confirmation,0.8788876803258681
+R2b core +H2,iaml_xgboost_1067,fresh,26,confirmation,0.8786301929445244
+R2b core,iaml_super_41146,fresh,26,confirmation,0.021335929922492242
+R2b core +H2,iaml_super_41146,fresh,26,confirmation,0.017496159077230126
+R2b core,mfh3_bad,fresh,27,confirmation,0.021635386219312693
+R2b core +H2,mfh3_bad,fresh,27,confirmation,0.0038093469251820997
+R2b core,mfh6_moderate,fresh,27,confirmation,0.5028575848910083
+R2b core +H2,mfh6_moderate,fresh,27,confirmation,0.48342416476246186
+R2b core,iaml_ranger_41146,fresh,27,confirmation,0.06479214242260961
+R2b core +H2,iaml_ranger_41146,fresh,27,confirmation,0.05108889059989499
+R2b core,iaml_xgboost_1067,fresh,27,confirmation,0.8341861930619748
+R2b core +H2,iaml_xgboost_1067,fresh,27,confirmation,0.8270301089223264
+R2b core,iaml_super_41146,fresh,27,confirmation,0.020987061126571
+R2b core +H2,iaml_super_41146,fresh,27,confirmation,0.022444530833853626
+R2b core,mfh3_bad,fresh,28,confirmation,0.07158768268465346
+R2b core +H2,mfh3_bad,fresh,28,confirmation,0.061415008791284476
+R2b core,mfh6_moderate,fresh,28,confirmation,0.1346911235368037
+R2b core +H2,mfh6_moderate,fresh,28,confirmation,0.12937335395377023
+R2b core,iaml_ranger_41146,fresh,28,confirmation,0.05981960265371383
+R2b core +H2,iaml_ranger_41146,fresh,28,confirmation,0.0661865180460808
+R2b core,iaml_xgboost_1067,fresh,28,confirmation,0.5773635034546241
+R2b core +H2,iaml_xgboost_1067,fresh,28,confirmation,0.5760360559773712
+R2b core,iaml_super_41146,fresh,28,confirmation,0.014732136833044529
+R2b core +H2,iaml_super_41146,fresh,28,confirmation,0.012340410851950527
+R2b core,mfh3_bad,fresh,29,confirmation,0.06295889514786954
+R2b core +H2,mfh3_bad,fresh,29,confirmation,0.09413362472295567
+R2b core,mfh6_moderate,fresh,29,confirmation,0.12192197494414048
+R2b core +H2,mfh6_moderate,fresh,29,confirmation,0.07314466971076981
+R2b core,iaml_ranger_41146,fresh,29,confirmation,0.09364146101459483
+R2b core +H2,iaml_ranger_41146,fresh,29,confirmation,0.09364146101459483
+R2b core,iaml_xgboost_1067,fresh,29,confirmation,0.8684900946411339
+R2b core +H2,iaml_xgboost_1067,fresh,29,confirmation,0.8636604315785378
+R2b core,iaml_super_41146,fresh,29,confirmation,0.012734429134410802
+R2b core +H2,iaml_super_41146,fresh,29,confirmation,0.010982006717849312
+R2b core,iaml_ranger_40981,holdout,10,confirmation,0.35843127982172274
+R2b core +H2,iaml_ranger_40981,holdout,10,confirmation,0.35843127982172274
+R2b core,iaml_ranger_1489,holdout,10,confirmation,0.057118354593100405
+R2b core +H2,iaml_ranger_1489,holdout,10,confirmation,0.02576540285380869
+R2b core,iaml_ranger_1067,holdout,10,confirmation,1.1855334967201834
+R2b core +H2,iaml_ranger_1067,holdout,10,confirmation,1.150465749186696
+R2b core,iaml_xgboost_1489,holdout,10,confirmation,0.006322642637633578
+R2b core +H2,iaml_xgboost_1489,holdout,10,confirmation,0.0
+R2b core,iaml_xgboost_41146,holdout,10,confirmation,0.006470660337482097
+R2b core +H2,iaml_xgboost_41146,holdout,10,confirmation,0.015614959932925644
+R2b core,iaml_super_40981,holdout,10,confirmation,0.27930409488961616
+R2b core +H2,iaml_super_40981,holdout,10,confirmation,0.27930409488961616
+R2b core,iaml_super_1067,holdout,10,confirmation,0.37016042677574057
+R2b core +H2,iaml_super_1067,holdout,10,confirmation,0.37016042677574057
+R2b core,iaml_ranger_40981,holdout,11,confirmation,0.3639857324181505
+R2b core +H2,iaml_ranger_40981,holdout,11,confirmation,0.3639857324181505
+R2b core,iaml_ranger_1489,holdout,11,confirmation,0.10751501560934222
+R2b core +H2,iaml_ranger_1489,holdout,11,confirmation,0.11028963019545888
+R2b core,iaml_ranger_1067,holdout,11,confirmation,0.5291751864688653
+R2b core +H2,iaml_ranger_1067,holdout,11,confirmation,0.5020673108684508
+R2b core,iaml_xgboost_1489,holdout,11,confirmation,0.07316911651957476
+R2b core +H2,iaml_xgboost_1489,holdout,11,confirmation,0.06994307084988707
+R2b core,iaml_xgboost_41146,holdout,11,confirmation,0.10081419909131177
+R2b core +H2,iaml_xgboost_41146,holdout,11,confirmation,0.0630919789400659
+R2b core,iaml_super_40981,holdout,11,confirmation,0.302713733796097
+R2b core +H2,iaml_super_40981,holdout,11,confirmation,0.28275202204269967
+R2b core,iaml_super_1067,holdout,11,confirmation,0.6650112707125477
+R2b core +H2,iaml_super_1067,holdout,11,confirmation,0.7709778348012601
+R2b core,iaml_ranger_40981,holdout,12,confirmation,0.385949242564507
+R2b core +H2,iaml_ranger_40981,holdout,12,confirmation,0.4168355681268118
+R2b core,iaml_ranger_1489,holdout,12,confirmation,0.11029200661178444
+R2b core +H2,iaml_ranger_1489,holdout,12,confirmation,0.1136051765476821
+R2b core,iaml_ranger_1067,holdout,12,confirmation,1.0302805452028927
+R2b core +H2,iaml_ranger_1067,holdout,12,confirmation,1.0898039518991753
+R2b core,iaml_xgboost_1489,holdout,12,confirmation,0.023875920359376947
+R2b core +H2,iaml_xgboost_1489,holdout,12,confirmation,0.0416649238715435
+R2b core,iaml_xgboost_41146,holdout,12,confirmation,0.019134926496836784
+R2b core +H2,iaml_xgboost_41146,holdout,12,confirmation,0.021740328838753015
+R2b core,iaml_super_40981,holdout,12,confirmation,0.20984314265121295
+R2b core +H2,iaml_super_40981,holdout,12,confirmation,0.20984314265121295
+R2b core,iaml_super_1067,holdout,12,confirmation,0.7632867391465138
+R2b core +H2,iaml_super_1067,holdout,12,confirmation,0.7632867391465138
+R2b core,iaml_ranger_40981,holdout,13,confirmation,0.2756935815958014
+R2b core +H2,iaml_ranger_40981,holdout,13,confirmation,0.23600936003337172
+R2b core,iaml_ranger_1489,holdout,13,confirmation,0.11578583557842803
+R2b core +H2,iaml_ranger_1489,holdout,13,confirmation,0.1396753547952444
+R2b core,iaml_ranger_1067,holdout,13,confirmation,0.3894117590189082
+R2b core +H2,iaml_ranger_1067,holdout,13,confirmation,0.45563902141914814
+R2b core,iaml_xgboost_1489,holdout,13,confirmation,0.04308552524201146
+R2b core +H2,iaml_xgboost_1489,holdout,13,confirmation,0.03948649679524773
+R2b core,iaml_xgboost_41146,holdout,13,confirmation,0.006493484954075926
+R2b core +H2,iaml_xgboost_41146,holdout,13,confirmation,0.014051355229380292
+R2b core,iaml_super_40981,holdout,13,confirmation,0.23534235309359858
+R2b core +H2,iaml_super_40981,holdout,13,confirmation,0.23534235309359858
+R2b core,iaml_super_1067,holdout,13,confirmation,0.6114044819170187
+R2b core +H2,iaml_super_1067,holdout,13,confirmation,0.5950974812128002
+R2b core,iaml_ranger_40981,holdout,14,confirmation,0.5492153499193609
+R2b core +H2,iaml_ranger_40981,holdout,14,confirmation,0.5492153499193609
+R2b core,iaml_ranger_1489,holdout,14,confirmation,0.19747529529572072
+R2b core +H2,iaml_ranger_1489,holdout,14,confirmation,0.20134424959975972
+R2b core,iaml_ranger_1067,holdout,14,confirmation,1.0539241040713019
+R2b core +H2,iaml_ranger_1067,holdout,14,confirmation,1.1084701738442524
+R2b core,iaml_xgboost_1489,holdout,14,confirmation,0.04791155180039424
+R2b core +H2,iaml_xgboost_1489,holdout,14,confirmation,0.04791155180039424
+R2b core,iaml_xgboost_41146,holdout,14,confirmation,0.011903156020549425
+R2b core +H2,iaml_xgboost_41146,holdout,14,confirmation,0.011903156020549425
+R2b core,iaml_super_40981,holdout,14,confirmation,0.2931446227599136
+R2b core +H2,iaml_super_40981,holdout,14,confirmation,0.2931446227599136
+R2b core,iaml_super_1067,holdout,14,confirmation,0.5715907300399065
+R2b core +H2,iaml_super_1067,holdout,14,confirmation,0.5715907300399065
+R2b core,iaml_ranger_40981,holdout,15,confirmation,0.1815538636906106
+R2b core +H2,iaml_ranger_40981,holdout,15,confirmation,0.08041062796544207
+R2b core,iaml_ranger_1489,holdout,15,confirmation,0.14110551184517306
+R2b core +H2,iaml_ranger_1489,holdout,15,confirmation,0.12234251674668024
+R2b core,iaml_ranger_1067,holdout,15,confirmation,0.3866636696298686
+R2b core +H2,iaml_ranger_1067,holdout,15,confirmation,0.47593588919342944
+R2b core,iaml_xgboost_1489,holdout,15,confirmation,0.05991871026717292
+R2b core +H2,iaml_xgboost_1489,holdout,15,confirmation,0.042708237356497966
+R2b core,iaml_xgboost_41146,holdout,15,confirmation,0.02923335824823201
+R2b core +H2,iaml_xgboost_41146,holdout,15,confirmation,0.038872691396651726
+R2b core,iaml_super_40981,holdout,15,confirmation,0.5851095361982727
+R2b core +H2,iaml_super_40981,holdout,15,confirmation,0.5851095361982727
+R2b core,iaml_super_1067,holdout,15,confirmation,0.7779518494580099
+R2b core +H2,iaml_super_1067,holdout,15,confirmation,0.7594485872218104
+R2b core,iaml_ranger_40981,holdout,16,confirmation,0.34289755046409853
+R2b core +H2,iaml_ranger_40981,holdout,16,confirmation,0.34289755046409853
+R2b core,iaml_ranger_1489,holdout,16,confirmation,0.12364226795074357
+R2b core +H2,iaml_ranger_1489,holdout,16,confirmation,0.12849713797785106
+R2b core,iaml_ranger_1067,holdout,16,confirmation,0.9933984624878995
+R2b core +H2,iaml_ranger_1067,holdout,16,confirmation,0.9933984624878995
+R2b core,iaml_xgboost_1489,holdout,16,confirmation,0.03583808622228971
+R2b core +H2,iaml_xgboost_1489,holdout,16,confirmation,0.04184987470657204
+R2b core,iaml_xgboost_41146,holdout,16,confirmation,0.03930446364204431
+R2b core +H2,iaml_xgboost_41146,holdout,16,confirmation,0.02831271272700622
+R2b core,iaml_super_40981,holdout,16,confirmation,0.09730992476737757
+R2b core +H2,iaml_super_40981,holdout,16,confirmation,0.19003083928619807
+R2b core,iaml_super_1067,holdout,16,confirmation,0.37221198586417953
+R2b core +H2,iaml_super_1067,holdout,16,confirmation,0.3678464739230123
+R2b core,iaml_ranger_40981,holdout,17,confirmation,0.32512687128169604
+R2b core +H2,iaml_ranger_40981,holdout,17,confirmation,0.2760201566400251
+R2b core,iaml_ranger_1489,holdout,17,confirmation,0.22594921865659132
+R2b core +H2,iaml_ranger_1489,holdout,17,confirmation,0.21751903026767236
+R2b core,iaml_ranger_1067,holdout,17,confirmation,1.0459843735145782
+R2b core +H2,iaml_ranger_1067,holdout,17,confirmation,1.0985799524019042
+R2b core,iaml_xgboost_1489,holdout,17,confirmation,0.020059652764303798
+R2b core +H2,iaml_xgboost_1489,holdout,17,confirmation,0.017152480567605755
+R2b core,iaml_xgboost_41146,holdout,17,confirmation,0.017582615634720213
+R2b core +H2,iaml_xgboost_41146,holdout,17,confirmation,0.006768328088146934
+R2b core,iaml_super_40981,holdout,17,confirmation,0.6019950982246153
+R2b core +H2,iaml_super_40981,holdout,17,confirmation,0.6019950982246153
+R2b core,iaml_super_1067,holdout,17,confirmation,0.46132425245109915
+R2b core +H2,iaml_super_1067,holdout,17,confirmation,0.5871922259416117
+R2b core,iaml_ranger_40981,holdout,18,confirmation,0.23096886160490257
+R2b core +H2,iaml_ranger_40981,holdout,18,confirmation,0.2106721333782452
+R2b core,iaml_ranger_1489,holdout,18,confirmation,0.07145334344696523
+R2b core +H2,iaml_ranger_1489,holdout,18,confirmation,0.062302655333339244
+R2b core,iaml_ranger_1067,holdout,18,confirmation,0.34965993300172826
+R2b core +H2,iaml_ranger_1067,holdout,18,confirmation,0.3793668518062007
+R2b core,iaml_xgboost_1489,holdout,18,confirmation,0.07046618373198285
+R2b core +H2,iaml_xgboost_1489,holdout,18,confirmation,0.08048674568960515
+R2b core,iaml_xgboost_41146,holdout,18,confirmation,0.0057050484576877435
+R2b core +H2,iaml_xgboost_41146,holdout,18,confirmation,0.017524724825158704
+R2b core,iaml_super_40981,holdout,18,confirmation,0.5268332905494232
+R2b core +H2,iaml_super_40981,holdout,18,confirmation,0.5268332905494232
+R2b core,iaml_super_1067,holdout,18,confirmation,0.40284517160102046
+R2b core +H2,iaml_super_1067,holdout,18,confirmation,0.4318930616786132
+R2b core,iaml_ranger_40981,holdout,19,confirmation,0.28338147935818236
+R2b core +H2,iaml_ranger_40981,holdout,19,confirmation,0.3043081583532057
+R2b core,iaml_ranger_1489,holdout,19,confirmation,0.08821153432280388
+R2b core +H2,iaml_ranger_1489,holdout,19,confirmation,0.08645907580872056
+R2b core,iaml_ranger_1067,holdout,19,confirmation,0.3448090839218669
+R2b core +H2,iaml_ranger_1067,holdout,19,confirmation,0.17033078585205474
+R2b core,iaml_xgboost_1489,holdout,19,confirmation,0.05813293440453998
+R2b core +H2,iaml_xgboost_1489,holdout,19,confirmation,0.05301078391677331
+R2b core,iaml_xgboost_41146,holdout,19,confirmation,0.0005694307461643589
+R2b core +H2,iaml_xgboost_41146,holdout,19,confirmation,0.0
+R2b core,iaml_super_40981,holdout,19,confirmation,0.2820272438283204
+R2b core +H2,iaml_super_40981,holdout,19,confirmation,0.2820272438283204
+R2b core,iaml_super_1067,holdout,19,confirmation,0.6013897865799746
+R2b core +H2,iaml_super_1067,holdout,19,confirmation,0.49395111629896227
+R2b core,iaml_ranger_40981,holdout,20,confirmation,0.3062417324538417
+R2b core +H2,iaml_ranger_40981,holdout,20,confirmation,0.33344561209398454
+R2b core,iaml_ranger_1489,holdout,20,confirmation,0.12161013494034541
+R2b core +H2,iaml_ranger_1489,holdout,20,confirmation,0.10094823467170637
+R2b core,iaml_ranger_1067,holdout,20,confirmation,0.634643489582078
+R2b core +H2,iaml_ranger_1067,holdout,20,confirmation,0.5306334221165234
+R2b core,iaml_xgboost_1489,holdout,20,confirmation,0.05865520314772646
+R2b core +H2,iaml_xgboost_1489,holdout,20,confirmation,0.06034563352055349
+R2b core,iaml_xgboost_41146,holdout,20,confirmation,0.03863702130697705
+R2b core +H2,iaml_xgboost_41146,holdout,20,confirmation,0.03863702130697705
+R2b core,iaml_super_40981,holdout,20,confirmation,0.2594587982898238
+R2b core +H2,iaml_super_40981,holdout,20,confirmation,0.2594587982898238
+R2b core,iaml_super_1067,holdout,20,confirmation,0.5272802693394822
+R2b core +H2,iaml_super_1067,holdout,20,confirmation,0.6233022383860218
+R2b core,iaml_ranger_40981,holdout,21,confirmation,0.2689889780922579
+R2b core +H2,iaml_ranger_40981,holdout,21,confirmation,0.2689889780922579
+R2b core,iaml_ranger_1489,holdout,21,confirmation,0.13199730217336655
+R2b core +H2,iaml_ranger_1489,holdout,21,confirmation,0.10856286668289573
+R2b core,iaml_ranger_1067,holdout,21,confirmation,0.396959135564356
+R2b core +H2,iaml_ranger_1067,holdout,21,confirmation,0.32482481030852
+R2b core,iaml_xgboost_1489,holdout,21,confirmation,0.043429680675334766
+R2b core +H2,iaml_xgboost_1489,holdout,21,confirmation,0.06848203522566344
+R2b core,iaml_xgboost_41146,holdout,21,confirmation,0.014453589735651456
+R2b core +H2,iaml_xgboost_41146,holdout,21,confirmation,0.010273762716233628
+R2b core,iaml_super_40981,holdout,21,confirmation,0.594361053820013
+R2b core +H2,iaml_super_40981,holdout,21,confirmation,0.594361053820013
+R2b core,iaml_super_1067,holdout,21,confirmation,0.3880559387490639
+R2b core +H2,iaml_super_1067,holdout,21,confirmation,0.39299961734242755
+R2b core,iaml_ranger_40981,holdout,22,confirmation,0.34249691605192245
+R2b core +H2,iaml_ranger_40981,holdout,22,confirmation,0.36504487060802354
+R2b core,iaml_ranger_1489,holdout,22,confirmation,0.1701548250088709
+R2b core +H2,iaml_ranger_1489,holdout,22,confirmation,0.17502974604872534
+R2b core,iaml_ranger_1067,holdout,22,confirmation,0.366781714208374
+R2b core +H2,iaml_ranger_1067,holdout,22,confirmation,0.35891610391661405
+R2b core,iaml_xgboost_1489,holdout,22,confirmation,0.05265198267337357
+R2b core +H2,iaml_xgboost_1489,holdout,22,confirmation,0.055142445697493624
+R2b core,iaml_xgboost_41146,holdout,22,confirmation,0.01272373652715798
+R2b core +H2,iaml_xgboost_41146,holdout,22,confirmation,0.015540009894352832
+R2b core,iaml_super_40981,holdout,22,confirmation,0.5287200743984032
+R2b core +H2,iaml_super_40981,holdout,22,confirmation,0.5287200743984032
+R2b core,iaml_super_1067,holdout,22,confirmation,0.7914760613924243
+R2b core +H2,iaml_super_1067,holdout,22,confirmation,0.7914760613924243
+R2b core,iaml_ranger_40981,holdout,23,confirmation,0.3748198148961948
+R2b core +H2,iaml_ranger_40981,holdout,23,confirmation,0.3748198148961948
+R2b core,iaml_ranger_1489,holdout,23,confirmation,0.2218252451756152
+R2b core +H2,iaml_ranger_1489,holdout,23,confirmation,0.20938723065363204
+R2b core,iaml_ranger_1067,holdout,23,confirmation,1.0263650616406728
+R2b core +H2,iaml_ranger_1067,holdout,23,confirmation,0.9834325094704797
+R2b core,iaml_xgboost_1489,holdout,23,confirmation,0.1403025132167884
+R2b core +H2,iaml_xgboost_1489,holdout,23,confirmation,0.10297528154459525
+R2b core,iaml_xgboost_41146,holdout,23,confirmation,0.03927129291896678
+R2b core +H2,iaml_xgboost_41146,holdout,23,confirmation,0.031212149835631177
+R2b core,iaml_super_40981,holdout,23,confirmation,0.2947830185161789
+R2b core +H2,iaml_super_40981,holdout,23,confirmation,0.2858228070161321
+R2b core,iaml_super_1067,holdout,23,confirmation,0.3610789014190491
+R2b core +H2,iaml_super_1067,holdout,23,confirmation,0.3598846239183497
+R2b core,iaml_ranger_40981,holdout,24,confirmation,0.3890695511154641
+R2b core +H2,iaml_ranger_40981,holdout,24,confirmation,0.3890695511154641
+R2b core,iaml_ranger_1489,holdout,24,confirmation,0.12875423651907303
+R2b core +H2,iaml_ranger_1489,holdout,24,confirmation,0.12390248553839285
+R2b core,iaml_ranger_1067,holdout,24,confirmation,1.0877003865532997
+R2b core +H2,iaml_ranger_1067,holdout,24,confirmation,1.0759128474588882
+R2b core,iaml_xgboost_1489,holdout,24,confirmation,0.07225035573068812
+R2b core +H2,iaml_xgboost_1489,holdout,24,confirmation,0.06762700692442927
+R2b core,iaml_xgboost_41146,holdout,24,confirmation,0.002465137570045511
+R2b core +H2,iaml_xgboost_41146,holdout,24,confirmation,0.008538854921366435
+R2b core,iaml_super_40981,holdout,24,confirmation,0.6735104828626969
+R2b core +H2,iaml_super_40981,holdout,24,confirmation,0.6735104828626969
+R2b core,iaml_super_1067,holdout,24,confirmation,0.5990668300196481
+R2b core +H2,iaml_super_1067,holdout,24,confirmation,0.7531858654653157
+R2b core,iaml_ranger_40981,holdout,25,confirmation,0.3261699484038204
+R2b core +H2,iaml_ranger_40981,holdout,25,confirmation,0.3261699484038204
+R2b core,iaml_ranger_1489,holdout,25,confirmation,0.11378578418842498
+R2b core +H2,iaml_ranger_1489,holdout,25,confirmation,0.0804979839820629
+R2b core,iaml_ranger_1067,holdout,25,confirmation,0.6540041861836638
+R2b core +H2,iaml_ranger_1067,holdout,25,confirmation,0.6389247405387933
+R2b core,iaml_xgboost_1489,holdout,25,confirmation,0.03277335549817006
+R2b core +H2,iaml_xgboost_1489,holdout,25,confirmation,0.029443776191256214
+R2b core,iaml_xgboost_41146,holdout,25,confirmation,0.017929802536265083
+R2b core +H2,iaml_xgboost_41146,holdout,25,confirmation,0.018956357437602718
+R2b core,iaml_super_40981,holdout,25,confirmation,0.3995384165983331
+R2b core +H2,iaml_super_40981,holdout,25,confirmation,0.30474536599288043
+R2b core,iaml_super_1067,holdout,25,confirmation,0.8237099777158247
+R2b core +H2,iaml_super_1067,holdout,25,confirmation,0.7865439589945441
+R2b core,iaml_ranger_40981,holdout,26,confirmation,0.2299132925411959
+R2b core +H2,iaml_ranger_40981,holdout,26,confirmation,0.2299132925411959
+R2b core,iaml_ranger_1489,holdout,26,confirmation,0.0
+R2b core +H2,iaml_ranger_1489,holdout,26,confirmation,0.0
+R2b core,iaml_ranger_1067,holdout,26,confirmation,0.7004800092811498
+R2b core +H2,iaml_ranger_1067,holdout,26,confirmation,0.5835415951647839
+R2b core,iaml_xgboost_1489,holdout,26,confirmation,0.05615507473309488
+R2b core +H2,iaml_xgboost_1489,holdout,26,confirmation,0.07360570516346687
+R2b core,iaml_xgboost_41146,holdout,26,confirmation,0.01246547875462574
+R2b core +H2,iaml_xgboost_41146,holdout,26,confirmation,0.0127651999310049
+R2b core,iaml_super_40981,holdout,26,confirmation,0.30593151301878174
+R2b core +H2,iaml_super_40981,holdout,26,confirmation,0.30593151301878174
+R2b core,iaml_super_1067,holdout,26,confirmation,0.451841418984318
+R2b core +H2,iaml_super_1067,holdout,26,confirmation,0.451841418984318
+R2b core,iaml_ranger_40981,holdout,27,confirmation,0.41506528154828765
+R2b core +H2,iaml_ranger_40981,holdout,27,confirmation,0.42696742503162094
+R2b core,iaml_ranger_1489,holdout,27,confirmation,0.21084590469946748
+R2b core +H2,iaml_ranger_1489,holdout,27,confirmation,0.20885580455282773
+R2b core,iaml_ranger_1067,holdout,27,confirmation,0.7339751181493174
+R2b core +H2,iaml_ranger_1067,holdout,27,confirmation,0.857414362896044
+R2b core,iaml_xgboost_1489,holdout,27,confirmation,0.06220295015574996
+R2b core +H2,iaml_xgboost_1489,holdout,27,confirmation,0.05904105904316939
+R2b core,iaml_xgboost_41146,holdout,27,confirmation,0.05189093655799097
+R2b core +H2,iaml_xgboost_41146,holdout,27,confirmation,0.05189093655799097
+R2b core,iaml_super_40981,holdout,27,confirmation,0.2668546476335938
+R2b core +H2,iaml_super_40981,holdout,27,confirmation,0.2466027027092274
+R2b core,iaml_super_1067,holdout,27,confirmation,0.7562072524864712
+R2b core +H2,iaml_super_1067,holdout,27,confirmation,0.7562072524864712
+R2b core,iaml_ranger_40981,holdout,28,confirmation,0.3783014974714978
+R2b core +H2,iaml_ranger_40981,holdout,28,confirmation,0.3783014974714978
+R2b core,iaml_ranger_1489,holdout,28,confirmation,0.03529735726166739
+R2b core +H2,iaml_ranger_1489,holdout,28,confirmation,0.023664205243948817
+R2b core,iaml_ranger_1067,holdout,28,confirmation,0.6290329077863372
+R2b core +H2,iaml_ranger_1067,holdout,28,confirmation,0.5975213216610062
+R2b core,iaml_xgboost_1489,holdout,28,confirmation,0.05015717233387061
+R2b core +H2,iaml_xgboost_1489,holdout,28,confirmation,0.05543873845465938
+R2b core,iaml_xgboost_41146,holdout,28,confirmation,0.0021004175720167996
+R2b core +H2,iaml_xgboost_41146,holdout,28,confirmation,0.013874365728388014
+R2b core,iaml_super_40981,holdout,28,confirmation,0.10798390681208368
+R2b core +H2,iaml_super_40981,holdout,28,confirmation,0.10234555075499518
+R2b core,iaml_super_1067,holdout,28,confirmation,0.7531762186357462
+R2b core +H2,iaml_super_1067,holdout,28,confirmation,0.7531762186357462
+R2b core,iaml_ranger_40981,holdout,29,confirmation,0.2894918233550237
+R2b core +H2,iaml_ranger_40981,holdout,29,confirmation,0.35925753252923953
+R2b core,iaml_ranger_1489,holdout,29,confirmation,0.10947169740140372
+R2b core +H2,iaml_ranger_1489,holdout,29,confirmation,0.09236699532009372
+R2b core,iaml_ranger_1067,holdout,29,confirmation,1.0824886040092665
+R2b core +H2,iaml_ranger_1067,holdout,29,confirmation,0.6593344000206283
+R2b core,iaml_xgboost_1489,holdout,29,confirmation,0.03268628256967533
+R2b core +H2,iaml_xgboost_1489,holdout,29,confirmation,0.0292311376000025
+R2b core,iaml_xgboost_41146,holdout,29,confirmation,0.04909424971299428
+R2b core +H2,iaml_xgboost_41146,holdout,29,confirmation,0.046353795141405224
+R2b core,iaml_super_40981,holdout,29,confirmation,0.5631768139640245
+R2b core +H2,iaml_super_40981,holdout,29,confirmation,0.5631768139640245
+R2b core,iaml_super_1067,holdout,29,confirmation,0.7408469273240025
+R2b core +H2,iaml_super_1067,holdout,29,confirmation,0.7408469273240025
+R2b core +H2 at 60%,mfh3_good,development,0,confirmation,0.00021593797684312324
+R2b core +H2 at 85%,mfh3_good,development,0,confirmation,0.0021862189810051124
+R2b core +H2 cap 0.03,mfh3_good,development,0,confirmation,0.0014771405485521497
+R2b core +H2 cap 0.1,mfh3_good,development,0,confirmation,0.0021862189810051124
+R2b core +H2 at 60%,mfh3_terrible,development,0,confirmation,0.18033487344379454
+R2b core +H2 at 85%,mfh3_terrible,development,0,confirmation,0.10970828558309696
+R2b core +H2 cap 0.03,mfh3_terrible,development,0,confirmation,0.08555199280533127
+R2b core +H2 cap 0.1,mfh3_terrible,development,0,confirmation,0.12888780380146536
+R2b core +H2 at 60%,mfh6_good,development,0,confirmation,0.047936954706915016
+R2b core +H2 at 85%,mfh6_good,development,0,confirmation,0.0517767917978692
+R2b core +H2 cap 0.03,mfh6_good,development,0,confirmation,0.11102142990735171
+R2b core +H2 cap 0.1,mfh6_good,development,0,confirmation,0.07566393655711291
+R2b core +H2 at 60%,mfh6_terrible,development,0,confirmation,0.31307163695976675
+R2b core +H2 at 85%,mfh6_terrible,development,0,confirmation,0.3841427920149484
+R2b core +H2 cap 0.03,mfh6_terrible,development,0,confirmation,0.3763456672263885
+R2b core +H2 cap 0.1,mfh6_terrible,development,0,confirmation,0.3841427920149484
+R2b core +H2 at 60%,iaml_xgboost_40981,development,0,confirmation,0.0881729674287084
+R2b core +H2 at 85%,iaml_xgboost_40981,development,0,confirmation,0.08680214955756742
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,0,confirmation,0.087386551397785
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,0,confirmation,0.087386551397785
+R2b core +H2 at 60%,iaml_super_1489,development,0,confirmation,0.022999832991278692
+R2b core +H2 at 85%,iaml_super_1489,development,0,confirmation,0.01133530718795605
+R2b core +H2 cap 0.03,iaml_super_1489,development,0,confirmation,0.01384670975000763
+R2b core +H2 cap 0.1,iaml_super_1489,development,0,confirmation,0.019634239021077513
+R2b core +H2 at 60%,nb301_cifar10,development,0,confirmation,0.23077297946632425
+R2b core +H2 at 85%,nb301_cifar10,development,0,confirmation,0.19837280305263902
+R2b core +H2 cap 0.03,nb301_cifar10,development,0,confirmation,0.19837280305263902
+R2b core +H2 cap 0.1,nb301_cifar10,development,0,confirmation,0.19837280305263902
+R2b core +H2 at 60%,mfh3_good,development,1,confirmation,0.031238412322482274
+R2b core +H2 at 85%,mfh3_good,development,1,confirmation,0.07833447470266444
+R2b core +H2 cap 0.03,mfh3_good,development,1,confirmation,0.05282630550544233
+R2b core +H2 cap 0.1,mfh3_good,development,1,confirmation,0.07833447470266444
+R2b core +H2 at 60%,mfh3_terrible,development,1,confirmation,0.008858913260037045
+R2b core +H2 at 85%,mfh3_terrible,development,1,confirmation,0.027666901503662703
+R2b core +H2 cap 0.03,mfh3_terrible,development,1,confirmation,0.004199723859999401
+R2b core +H2 cap 0.1,mfh3_terrible,development,1,confirmation,0.040479768619378846
+R2b core +H2 at 60%,mfh6_good,development,1,confirmation,0.30810770240829016
+R2b core +H2 at 85%,mfh6_good,development,1,confirmation,0.04597311624970092
+R2b core +H2 cap 0.03,mfh6_good,development,1,confirmation,0.3325747435094782
+R2b core +H2 cap 0.1,mfh6_good,development,1,confirmation,0.2866763206930613
+R2b core +H2 at 60%,mfh6_terrible,development,1,confirmation,0.0903806747058268
+R2b core +H2 at 85%,mfh6_terrible,development,1,confirmation,0.17930794723433505
+R2b core +H2 cap 0.03,mfh6_terrible,development,1,confirmation,0.09974290847724612
+R2b core +H2 cap 0.1,mfh6_terrible,development,1,confirmation,0.18397347585843765
+R2b core +H2 at 60%,iaml_xgboost_40981,development,1,confirmation,0.10611640069917981
+R2b core +H2 at 85%,iaml_xgboost_40981,development,1,confirmation,0.10611640069917981
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,1,confirmation,0.10611640069917981
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,1,confirmation,0.10611640069917981
+R2b core +H2 at 60%,iaml_super_1489,development,1,confirmation,0.027019302929827557
+R2b core +H2 at 85%,iaml_super_1489,development,1,confirmation,0.020101530849932298
+R2b core +H2 cap 0.03,iaml_super_1489,development,1,confirmation,0.018825945315690876
+R2b core +H2 cap 0.1,iaml_super_1489,development,1,confirmation,0.019497211096886645
+R2b core +H2 at 60%,nb301_cifar10,development,1,confirmation,0.17460568861035236
+R2b core +H2 at 85%,nb301_cifar10,development,1,confirmation,0.19412084337437469
+R2b core +H2 cap 0.03,nb301_cifar10,development,1,confirmation,0.19412084337437469
+R2b core +H2 cap 0.1,nb301_cifar10,development,1,confirmation,0.19412084337437469
+R2b core +H2 at 60%,mfh3_good,development,2,confirmation,0.24761039759040257
+R2b core +H2 at 85%,mfh3_good,development,2,confirmation,0.23707571168510821
+R2b core +H2 cap 0.03,mfh3_good,development,2,confirmation,0.23707571168510821
+R2b core +H2 cap 0.1,mfh3_good,development,2,confirmation,0.23707571168510821
+R2b core +H2 at 60%,mfh3_terrible,development,2,confirmation,0.01022439686043607
+R2b core +H2 at 85%,mfh3_terrible,development,2,confirmation,0.02014998155176195
+R2b core +H2 cap 0.03,mfh3_terrible,development,2,confirmation,0.02014998155176195
+R2b core +H2 cap 0.1,mfh3_terrible,development,2,confirmation,0.02014998155176195
+R2b core +H2 at 60%,mfh6_good,development,2,confirmation,0.13114964470506912
+R2b core +H2 at 85%,mfh6_good,development,2,confirmation,0.21358084506879774
+R2b core +H2 cap 0.03,mfh6_good,development,2,confirmation,0.226205570560169
+R2b core +H2 cap 0.1,mfh6_good,development,2,confirmation,0.19032095812280297
+R2b core +H2 at 60%,mfh6_terrible,development,2,confirmation,0.4170957181600675
+R2b core +H2 at 85%,mfh6_terrible,development,2,confirmation,0.3307907913353289
+R2b core +H2 cap 0.03,mfh6_terrible,development,2,confirmation,0.5251065522842358
+R2b core +H2 cap 0.1,mfh6_terrible,development,2,confirmation,0.5375828988497595
+R2b core +H2 at 60%,iaml_xgboost_40981,development,2,confirmation,0.1011604689362865
+R2b core +H2 at 85%,iaml_xgboost_40981,development,2,confirmation,0.10172557785985761
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,2,confirmation,0.10172557785985761
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,2,confirmation,0.10172557785985761
+R2b core +H2 at 60%,iaml_super_1489,development,2,confirmation,0.06043872217184553
+R2b core +H2 at 85%,iaml_super_1489,development,2,confirmation,0.07114371991378309
+R2b core +H2 cap 0.03,iaml_super_1489,development,2,confirmation,0.0649086642841994
+R2b core +H2 cap 0.1,iaml_super_1489,development,2,confirmation,0.06431170906938176
+R2b core +H2 at 60%,nb301_cifar10,development,2,confirmation,0.3202176418558525
+R2b core +H2 at 85%,nb301_cifar10,development,2,confirmation,0.38419927923800984
+R2b core +H2 cap 0.03,nb301_cifar10,development,2,confirmation,0.2600932263480174
+R2b core +H2 cap 0.1,nb301_cifar10,development,2,confirmation,0.2600932263480174
+R2b core +H2 at 60%,mfh3_good,development,3,confirmation,0.005000536659998552
+R2b core +H2 at 85%,mfh3_good,development,3,confirmation,0.005000536659998552
+R2b core +H2 cap 0.03,mfh3_good,development,3,confirmation,0.005000536659998552
+R2b core +H2 cap 0.1,mfh3_good,development,3,confirmation,0.005000536659998552
+R2b core +H2 at 60%,mfh3_terrible,development,3,confirmation,0.3629597745027387
+R2b core +H2 at 85%,mfh3_terrible,development,3,confirmation,0.35331156969882116
+R2b core +H2 cap 0.03,mfh3_terrible,development,3,confirmation,0.39047763306676947
+R2b core +H2 cap 0.1,mfh3_terrible,development,3,confirmation,0.3909483200178563
+R2b core +H2 at 60%,mfh6_good,development,3,confirmation,0.1497127497166028
+R2b core +H2 at 85%,mfh6_good,development,3,confirmation,0.22216304511184298
+R2b core +H2 cap 0.03,mfh6_good,development,3,confirmation,0.21863494318255844
+R2b core +H2 cap 0.1,mfh6_good,development,3,confirmation,0.2342653861874928
+R2b core +H2 at 60%,mfh6_terrible,development,3,confirmation,0.29852485164421827
+R2b core +H2 at 85%,mfh6_terrible,development,3,confirmation,0.5022575822491684
+R2b core +H2 cap 0.03,mfh6_terrible,development,3,confirmation,0.3577395676364424
+R2b core +H2 cap 0.1,mfh6_terrible,development,3,confirmation,0.38275116060728553
+R2b core +H2 at 60%,iaml_xgboost_40981,development,3,confirmation,0.09352516957478507
+R2b core +H2 at 85%,iaml_xgboost_40981,development,3,confirmation,0.09366277196441185
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,3,confirmation,0.09093981666523204
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,3,confirmation,0.08536569493825877
+R2b core +H2 at 60%,iaml_super_1489,development,3,confirmation,0.037865082134794774
+R2b core +H2 at 85%,iaml_super_1489,development,3,confirmation,0.040257986901100155
+R2b core +H2 cap 0.03,iaml_super_1489,development,3,confirmation,0.04227967142756391
+R2b core +H2 cap 0.1,iaml_super_1489,development,3,confirmation,0.04227967142756391
+R2b core +H2 at 60%,nb301_cifar10,development,3,confirmation,0.2631512260020127
+R2b core +H2 at 85%,nb301_cifar10,development,3,confirmation,0.16778549655335417
+R2b core +H2 cap 0.03,nb301_cifar10,development,3,confirmation,0.19090689792129123
+R2b core +H2 cap 0.1,nb301_cifar10,development,3,confirmation,0.19090689792129123
+R2b core +H2 at 60%,mfh3_good,development,4,confirmation,0.03473756450247317
+R2b core +H2 at 85%,mfh3_good,development,4,confirmation,0.03473756450247317
+R2b core +H2 cap 0.03,mfh3_good,development,4,confirmation,0.028623982722439673
+R2b core +H2 cap 0.1,mfh3_good,development,4,confirmation,0.03473756450247317
+R2b core +H2 at 60%,mfh3_terrible,development,4,confirmation,0.005583959147628778
+R2b core +H2 at 85%,mfh3_terrible,development,4,confirmation,0.017002850922841473
+R2b core +H2 cap 0.03,mfh3_terrible,development,4,confirmation,0.005111233320799957
+R2b core +H2 cap 0.1,mfh3_terrible,development,4,confirmation,0.023383126683918135
+R2b core +H2 at 60%,mfh6_good,development,4,confirmation,0.06903153918723036
+R2b core +H2 at 85%,mfh6_good,development,4,confirmation,0.10282211350690494
+R2b core +H2 cap 0.03,mfh6_good,development,4,confirmation,0.08920151422374259
+R2b core +H2 cap 0.1,mfh6_good,development,4,confirmation,0.10282211350690494
+R2b core +H2 at 60%,mfh6_terrible,development,4,confirmation,0.1066067667950548
+R2b core +H2 at 85%,mfh6_terrible,development,4,confirmation,0.08832578614369731
+R2b core +H2 cap 0.03,mfh6_terrible,development,4,confirmation,0.15965083872463068
+R2b core +H2 cap 0.1,mfh6_terrible,development,4,confirmation,0.15965083872463068
+R2b core +H2 at 60%,iaml_xgboost_40981,development,4,confirmation,0.09347892782218793
+R2b core +H2 at 85%,iaml_xgboost_40981,development,4,confirmation,0.09347892782218793
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,4,confirmation,0.09346657627237723
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,4,confirmation,0.09347892782218793
+R2b core +H2 at 60%,iaml_super_1489,development,4,confirmation,0.03489850359710223
+R2b core +H2 at 85%,iaml_super_1489,development,4,confirmation,0.037035882643470554
+R2b core +H2 cap 0.03,iaml_super_1489,development,4,confirmation,0.030719294448730308
+R2b core +H2 cap 0.1,iaml_super_1489,development,4,confirmation,0.02003515497958048
+R2b core +H2 at 60%,nb301_cifar10,development,4,confirmation,0.2437798337715248
+R2b core +H2 at 85%,nb301_cifar10,development,4,confirmation,0.25847285202936654
+R2b core +H2 cap 0.03,nb301_cifar10,development,4,confirmation,0.1855097112809729
+R2b core +H2 cap 0.1,nb301_cifar10,development,4,confirmation,0.1855097112809729
+R2b core +H2 at 60%,mfh3_good,development,5,confirmation,0.03489874834362983
+R2b core +H2 at 85%,mfh3_good,development,5,confirmation,0.03804137902374545
+R2b core +H2 cap 0.03,mfh3_good,development,5,confirmation,0.03296460618083949
+R2b core +H2 cap 0.1,mfh3_good,development,5,confirmation,0.0356801193079421
+R2b core +H2 at 60%,mfh3_terrible,development,5,confirmation,0.25618377286893
+R2b core +H2 at 85%,mfh3_terrible,development,5,confirmation,0.35934709518888774
+R2b core +H2 cap 0.03,mfh3_terrible,development,5,confirmation,0.30956367315758615
+R2b core +H2 cap 0.1,mfh3_terrible,development,5,confirmation,0.25176179324595743
+R2b core +H2 at 60%,mfh6_good,development,5,confirmation,0.07470303609109903
+R2b core +H2 at 85%,mfh6_good,development,5,confirmation,0.20825134721627478
+R2b core +H2 cap 0.03,mfh6_good,development,5,confirmation,0.15816123348726924
+R2b core +H2 cap 0.1,mfh6_good,development,5,confirmation,0.20825134721627478
+R2b core +H2 at 60%,mfh6_terrible,development,5,confirmation,0.4632606330216983
+R2b core +H2 at 85%,mfh6_terrible,development,5,confirmation,0.2641180880354723
+R2b core +H2 cap 0.03,mfh6_terrible,development,5,confirmation,0.45035199288582145
+R2b core +H2 cap 0.1,mfh6_terrible,development,5,confirmation,0.5146791456045721
+R2b core +H2 at 60%,iaml_xgboost_40981,development,5,confirmation,0.09125605717195591
+R2b core +H2 at 85%,iaml_xgboost_40981,development,5,confirmation,0.09125605717195591
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,5,confirmation,0.09125605717195591
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,5,confirmation,0.09125605717195591
+R2b core +H2 at 60%,iaml_super_1489,development,5,confirmation,0.01020867537851989
+R2b core +H2 at 85%,iaml_super_1489,development,5,confirmation,0.010426855762668458
+R2b core +H2 cap 0.03,iaml_super_1489,development,5,confirmation,0.008390062054549815
+R2b core +H2 cap 0.1,iaml_super_1489,development,5,confirmation,0.006082966036888226
+R2b core +H2 at 60%,nb301_cifar10,development,5,confirmation,0.19102142061749663
+R2b core +H2 at 85%,nb301_cifar10,development,5,confirmation,0.16337028111666937
+R2b core +H2 cap 0.03,nb301_cifar10,development,5,confirmation,0.21538307841880705
+R2b core +H2 cap 0.1,nb301_cifar10,development,5,confirmation,0.21538307841880705
+R2b core +H2 at 60%,mfh3_good,development,6,confirmation,0.06856409478530574
+R2b core +H2 at 85%,mfh3_good,development,6,confirmation,0.06856409478530574
+R2b core +H2 cap 0.03,mfh3_good,development,6,confirmation,0.06856409478530574
+R2b core +H2 cap 0.1,mfh3_good,development,6,confirmation,0.06856409478530574
+R2b core +H2 at 60%,mfh3_terrible,development,6,confirmation,0.012484604911452616
+R2b core +H2 at 85%,mfh3_terrible,development,6,confirmation,0.008308314312495648
+R2b core +H2 cap 0.03,mfh3_terrible,development,6,confirmation,0.06775086807429072
+R2b core +H2 cap 0.1,mfh3_terrible,development,6,confirmation,0.07779802537739718
+R2b core +H2 at 60%,mfh6_good,development,6,confirmation,0.13224681867722482
+R2b core +H2 at 85%,mfh6_good,development,6,confirmation,0.11269159219224321
+R2b core +H2 cap 0.03,mfh6_good,development,6,confirmation,0.09325686418192772
+R2b core +H2 cap 0.1,mfh6_good,development,6,confirmation,0.11178648840986473
+R2b core +H2 at 60%,mfh6_terrible,development,6,confirmation,0.22009117732092304
+R2b core +H2 at 85%,mfh6_terrible,development,6,confirmation,0.2840241198388355
+R2b core +H2 cap 0.03,mfh6_terrible,development,6,confirmation,0.11991213800550388
+R2b core +H2 cap 0.1,mfh6_terrible,development,6,confirmation,0.09703777888078002
+R2b core +H2 at 60%,iaml_xgboost_40981,development,6,confirmation,0.08981113000195066
+R2b core +H2 at 85%,iaml_xgboost_40981,development,6,confirmation,0.0812895814217996
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,6,confirmation,0.08981113000195066
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,6,confirmation,0.08711818590644317
+R2b core +H2 at 60%,iaml_super_1489,development,6,confirmation,0.014049163281553154
+R2b core +H2 at 85%,iaml_super_1489,development,6,confirmation,0.02300087828057557
+R2b core +H2 cap 0.03,iaml_super_1489,development,6,confirmation,0.012762602209694503
+R2b core +H2 cap 0.1,iaml_super_1489,development,6,confirmation,0.01494526128787763
+R2b core +H2 at 60%,nb301_cifar10,development,6,confirmation,0.2422544889241933
+R2b core +H2 at 85%,nb301_cifar10,development,6,confirmation,0.28822194985855226
+R2b core +H2 cap 0.03,nb301_cifar10,development,6,confirmation,0.2019717396972215
+R2b core +H2 cap 0.1,nb301_cifar10,development,6,confirmation,0.2019717396972215
+R2b core +H2 at 60%,mfh3_good,development,7,confirmation,0.01648404396224474
+R2b core +H2 at 85%,mfh3_good,development,7,confirmation,0.01648404396224474
+R2b core +H2 cap 0.03,mfh3_good,development,7,confirmation,0.01648404396224474
+R2b core +H2 cap 0.1,mfh3_good,development,7,confirmation,0.004107985769489028
+R2b core +H2 at 60%,mfh3_terrible,development,7,confirmation,0.05227638330958557
+R2b core +H2 at 85%,mfh3_terrible,development,7,confirmation,0.05787710343724714
+R2b core +H2 cap 0.03,mfh3_terrible,development,7,confirmation,0.012518458679876217
+R2b core +H2 cap 0.1,mfh3_terrible,development,7,confirmation,0.030235964241938147
+R2b core +H2 at 60%,mfh6_good,development,7,confirmation,0.11439765826284859
+R2b core +H2 at 85%,mfh6_good,development,7,confirmation,0.1822689614342393
+R2b core +H2 cap 0.03,mfh6_good,development,7,confirmation,0.12218779663970335
+R2b core +H2 cap 0.1,mfh6_good,development,7,confirmation,0.1822689614342393
+R2b core +H2 at 60%,mfh6_terrible,development,7,confirmation,0.45135968710277014
+R2b core +H2 at 85%,mfh6_terrible,development,7,confirmation,0.6963086982111298
+R2b core +H2 cap 0.03,mfh6_terrible,development,7,confirmation,0.7013999632977286
+R2b core +H2 cap 0.1,mfh6_terrible,development,7,confirmation,0.47135286921060304
+R2b core +H2 at 60%,iaml_xgboost_40981,development,7,confirmation,0.10116873732913499
+R2b core +H2 at 85%,iaml_xgboost_40981,development,7,confirmation,0.07128982794240118
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,7,confirmation,0.09869618163066328
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,7,confirmation,0.10116873732913499
+R2b core +H2 at 60%,iaml_super_1489,development,7,confirmation,0.028879537773073363
+R2b core +H2 at 85%,iaml_super_1489,development,7,confirmation,0.024554748333536103
+R2b core +H2 cap 0.03,iaml_super_1489,development,7,confirmation,0.02341671336813399
+R2b core +H2 cap 0.1,iaml_super_1489,development,7,confirmation,0.024554748333536103
+R2b core +H2 at 60%,nb301_cifar10,development,7,confirmation,0.29111913040723786
+R2b core +H2 at 85%,nb301_cifar10,development,7,confirmation,0.34635318312179125
+R2b core +H2 cap 0.03,nb301_cifar10,development,7,confirmation,0.21600198830893838
+R2b core +H2 cap 0.1,nb301_cifar10,development,7,confirmation,0.21600198830893838
+R2b core +H2 at 60%,mfh3_good,development,8,confirmation,0.009459096343566434
+R2b core +H2 at 85%,mfh3_good,development,8,confirmation,0.015493801864480567
+R2b core +H2 cap 0.03,mfh3_good,development,8,confirmation,0.014553351952449356
+R2b core +H2 cap 0.1,mfh3_good,development,8,confirmation,0.015493801864480567
+R2b core +H2 at 60%,mfh3_terrible,development,8,confirmation,0.017570108131082663
+R2b core +H2 at 85%,mfh3_terrible,development,8,confirmation,0.09393394668244795
+R2b core +H2 cap 0.03,mfh3_terrible,development,8,confirmation,0.04426178497912399
+R2b core +H2 cap 0.1,mfh3_terrible,development,8,confirmation,0.005316445279067364
+R2b core +H2 at 60%,mfh6_good,development,8,confirmation,0.07030703147797243
+R2b core +H2 at 85%,mfh6_good,development,8,confirmation,0.0657828355752823
+R2b core +H2 cap 0.03,mfh6_good,development,8,confirmation,0.05325945359613749
+R2b core +H2 cap 0.1,mfh6_good,development,8,confirmation,0.06433785340264338
+R2b core +H2 at 60%,mfh6_terrible,development,8,confirmation,0.4218960362277437
+R2b core +H2 at 85%,mfh6_terrible,development,8,confirmation,0.6541958641991129
+R2b core +H2 cap 0.03,mfh6_terrible,development,8,confirmation,0.43093583971442684
+R2b core +H2 cap 0.1,mfh6_terrible,development,8,confirmation,0.4503934156271471
+R2b core +H2 at 60%,iaml_xgboost_40981,development,8,confirmation,0.03577840768413438
+R2b core +H2 at 85%,iaml_xgboost_40981,development,8,confirmation,0.0783215346259626
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,8,confirmation,0.049106342403437496
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,8,confirmation,0.029311605766295972
+R2b core +H2 at 60%,iaml_super_1489,development,8,confirmation,0.016904418509128074
+R2b core +H2 at 85%,iaml_super_1489,development,8,confirmation,0.00651148713545877
+R2b core +H2 cap 0.03,iaml_super_1489,development,8,confirmation,0.013647487112652458
+R2b core +H2 cap 0.1,iaml_super_1489,development,8,confirmation,0.01096741286860449
+R2b core +H2 at 60%,nb301_cifar10,development,8,confirmation,0.3766017948386814
+R2b core +H2 at 85%,nb301_cifar10,development,8,confirmation,0.4027592659826169
+R2b core +H2 cap 0.03,nb301_cifar10,development,8,confirmation,0.4517774166116389
+R2b core +H2 cap 0.1,nb301_cifar10,development,8,confirmation,0.4517774166116389
+R2b core +H2 at 60%,mfh3_good,development,9,confirmation,0.01650364799413422
+R2b core +H2 at 85%,mfh3_good,development,9,confirmation,0.012246742879734322
+R2b core +H2 cap 0.03,mfh3_good,development,9,confirmation,0.012246742879734322
+R2b core +H2 cap 0.1,mfh3_good,development,9,confirmation,0.012246742879734322
+R2b core +H2 at 60%,mfh3_terrible,development,9,confirmation,0.24178947067512177
+R2b core +H2 at 85%,mfh3_terrible,development,9,confirmation,0.24219437182644368
+R2b core +H2 cap 0.03,mfh3_terrible,development,9,confirmation,0.24219437182644368
+R2b core +H2 cap 0.1,mfh3_terrible,development,9,confirmation,0.24219437182644368
+R2b core +H2 at 60%,mfh6_good,development,9,confirmation,0.11114302218134145
+R2b core +H2 at 85%,mfh6_good,development,9,confirmation,0.1453648764604088
+R2b core +H2 cap 0.03,mfh6_good,development,9,confirmation,0.11161142310190127
+R2b core +H2 cap 0.1,mfh6_good,development,9,confirmation,0.15928189858367814
+R2b core +H2 at 60%,mfh6_terrible,development,9,confirmation,0.4254777356688645
+R2b core +H2 at 85%,mfh6_terrible,development,9,confirmation,0.5123287257645573
+R2b core +H2 cap 0.03,mfh6_terrible,development,9,confirmation,0.5592381114060964
+R2b core +H2 cap 0.1,mfh6_terrible,development,9,confirmation,0.27524853547389677
+R2b core +H2 at 60%,iaml_xgboost_40981,development,9,confirmation,0.07382036446973642
+R2b core +H2 at 85%,iaml_xgboost_40981,development,9,confirmation,0.07768456213985643
+R2b core +H2 cap 0.03,iaml_xgboost_40981,development,9,confirmation,0.07185422231350391
+R2b core +H2 cap 0.1,iaml_xgboost_40981,development,9,confirmation,0.07318451485179486
+R2b core +H2 at 60%,iaml_super_1489,development,9,confirmation,0.0346402221144734
+R2b core +H2 at 85%,iaml_super_1489,development,9,confirmation,0.03927137634429593
+R2b core +H2 cap 0.03,iaml_super_1489,development,9,confirmation,0.04027200328030831
+R2b core +H2 cap 0.1,iaml_super_1489,development,9,confirmation,0.04537334764112697
+R2b core +H2 at 60%,nb301_cifar10,development,9,confirmation,0.3192113041211114
+R2b core +H2 at 85%,nb301_cifar10,development,9,confirmation,0.3874960708968589
+R2b core +H2 cap 0.03,nb301_cifar10,development,9,confirmation,0.3874960708968589
+R2b core +H2 cap 0.1,nb301_cifar10,development,9,confirmation,0.3874960708968589
+RS,mfh3_bad,fresh,10,confirmation,0.023983333685873645
+RS,mfh6_moderate,fresh,10,confirmation,0.12937045209228965
+RS,iaml_ranger_41146,fresh,10,confirmation,0.1737495251254139
+RS,iaml_xgboost_1067,fresh,10,confirmation,0.5693936559368444
+RS,iaml_super_41146,fresh,10,confirmation,0.023925906730496545
+RS,mfh3_bad,fresh,11,confirmation,0.10685031913583388
+RS,mfh6_moderate,fresh,11,confirmation,0.5442209767523017
+RS,iaml_ranger_41146,fresh,11,confirmation,0.16350217575055614
+RS,iaml_xgboost_1067,fresh,11,confirmation,0.583450918161929
+RS,iaml_super_41146,fresh,11,confirmation,0.04762995564609054
+RS,mfh3_bad,fresh,12,confirmation,0.08092048472305353
+RS,mfh6_moderate,fresh,12,confirmation,0.4606041688770535
+RS,iaml_ranger_41146,fresh,12,confirmation,0.2528143458237693
+RS,iaml_xgboost_1067,fresh,12,confirmation,0.521150587848856
+RS,iaml_super_41146,fresh,12,confirmation,0.058672251439735174
+RS,mfh3_bad,fresh,13,confirmation,0.08146917671812566
+RS,mfh6_moderate,fresh,13,confirmation,0.5818007481505627
+RS,iaml_ranger_41146,fresh,13,confirmation,0.09164127656442135
+RS,iaml_xgboost_1067,fresh,13,confirmation,0.501120134642025
+RS,iaml_super_41146,fresh,13,confirmation,0.044928616088650654
+RS,mfh3_bad,fresh,14,confirmation,0.4011463413710812
+RS,mfh6_moderate,fresh,14,confirmation,0.2622192117544462
+RS,iaml_ranger_41146,fresh,14,confirmation,0.1841017911127173
+RS,iaml_xgboost_1067,fresh,14,confirmation,0.3646556945205866
+RS,iaml_super_41146,fresh,14,confirmation,0.10057309927767763
+RS,mfh3_bad,fresh,15,confirmation,0.17764650863136833
+RS,mfh6_moderate,fresh,15,confirmation,0.433730061309119
+RS,iaml_ranger_41146,fresh,15,confirmation,0.1580822597007681
+RS,iaml_xgboost_1067,fresh,15,confirmation,0.5212306089899252
+RS,iaml_super_41146,fresh,15,confirmation,0.02002797113915631
+RS,mfh3_bad,fresh,16,confirmation,0.14826700369812004
+RS,mfh6_moderate,fresh,16,confirmation,0.32129573649083276
+RS,iaml_ranger_41146,fresh,16,confirmation,0.18362035923786588
+RS,iaml_xgboost_1067,fresh,16,confirmation,0.46452336923852
+RS,iaml_super_41146,fresh,16,confirmation,0.10866105083649731
+RS,mfh3_bad,fresh,17,confirmation,0.20593329973777136
+RS,mfh6_moderate,fresh,17,confirmation,0.47780981776290943
+RS,iaml_ranger_41146,fresh,17,confirmation,0.16153372011463032
+RS,iaml_xgboost_1067,fresh,17,confirmation,0.4826120191108572
+RS,iaml_super_41146,fresh,17,confirmation,0.07661437015703376
+RS,mfh3_bad,fresh,18,confirmation,0.2949814139297729
+RS,mfh6_moderate,fresh,18,confirmation,0.3989102848906131
+RS,iaml_ranger_41146,fresh,18,confirmation,0.24630634297071438
+RS,iaml_xgboost_1067,fresh,18,confirmation,0.5575001911795424
+RS,iaml_super_41146,fresh,18,confirmation,0.04361949041997674
+RS,mfh3_bad,fresh,19,confirmation,0.10523621565427412
+RS,mfh6_moderate,fresh,19,confirmation,0.5021067752566644
+RS,iaml_ranger_41146,fresh,19,confirmation,0.11414737061201119
+RS,iaml_xgboost_1067,fresh,19,confirmation,0.4396742236094006
+RS,iaml_super_41146,fresh,19,confirmation,0.0224481212502782
+RS,mfh3_bad,fresh,20,confirmation,0.020998360295227832
+RS,mfh6_moderate,fresh,20,confirmation,0.7930035336192841
+RS,iaml_ranger_41146,fresh,20,confirmation,0.09399872746302367
+RS,iaml_xgboost_1067,fresh,20,confirmation,0.23271373953312394
+RS,iaml_super_41146,fresh,20,confirmation,0.015285838885987793
+RS,mfh3_bad,fresh,21,confirmation,0.0432379489943926
+RS,mfh6_moderate,fresh,21,confirmation,0.7340790904245182
+RS,iaml_ranger_41146,fresh,21,confirmation,0.21078953135272252
+RS,iaml_xgboost_1067,fresh,21,confirmation,0.4994151680718246
+RS,iaml_super_41146,fresh,21,confirmation,0.08813942735909942
+RS,mfh3_bad,fresh,22,confirmation,0.3015874801607124
+RS,mfh6_moderate,fresh,22,confirmation,0.6742635419187344
+RS,iaml_ranger_41146,fresh,22,confirmation,0.32213419003952193
+RS,iaml_xgboost_1067,fresh,22,confirmation,0.43053438956937523
+RS,iaml_super_41146,fresh,22,confirmation,0.07070882330175535
+RS,mfh3_bad,fresh,23,confirmation,0.06310950614389654
+RS,mfh6_moderate,fresh,23,confirmation,0.662121745862935
+RS,iaml_ranger_41146,fresh,23,confirmation,0.1931548679192925
+RS,iaml_xgboost_1067,fresh,23,confirmation,0.5135866540224677
+RS,iaml_super_41146,fresh,23,confirmation,0.04660219894455584
+RS,mfh3_bad,fresh,24,confirmation,0.04000307991390807
+RS,mfh6_moderate,fresh,24,confirmation,0.6636885986004075
+RS,iaml_ranger_41146,fresh,24,confirmation,0.17139461253195137
+RS,iaml_xgboost_1067,fresh,24,confirmation,0.5513327553311682
+RS,iaml_super_41146,fresh,24,confirmation,0.07809368156423255
+RS,mfh3_bad,fresh,25,confirmation,0.1928779495936564
+RS,mfh6_moderate,fresh,25,confirmation,0.7121637442184147
+RS,iaml_ranger_41146,fresh,25,confirmation,0.35802138268249833
+RS,iaml_xgboost_1067,fresh,25,confirmation,0.5303697976981678
+RS,iaml_super_41146,fresh,25,confirmation,0.047267981830219595
+RS,mfh3_bad,fresh,26,confirmation,0.178634533938123
+RS,mfh6_moderate,fresh,26,confirmation,0.22364759566384143
+RS,iaml_ranger_41146,fresh,26,confirmation,0.12369330166656699
+RS,iaml_xgboost_1067,fresh,26,confirmation,0.5915995225835488
+RS,iaml_super_41146,fresh,26,confirmation,0.06130193226936791
+RS,mfh3_bad,fresh,27,confirmation,0.061401406999293064
+RS,mfh6_moderate,fresh,27,confirmation,0.41717768592376137
+RS,iaml_ranger_41146,fresh,27,confirmation,0.18699186303982393
+RS,iaml_xgboost_1067,fresh,27,confirmation,0.5212602942519348
+RS,iaml_super_41146,fresh,27,confirmation,0.0573099277677038
+RS,mfh3_bad,fresh,28,confirmation,0.12469577266645596
+RS,mfh6_moderate,fresh,28,confirmation,0.706014089373589
+RS,iaml_ranger_41146,fresh,28,confirmation,0.10093274252871078
+RS,iaml_xgboost_1067,fresh,28,confirmation,0.4949378561626461
+RS,iaml_super_41146,fresh,28,confirmation,0.11892018704753145
+RS,mfh3_bad,fresh,29,confirmation,0.23837268113808535
+RS,mfh6_moderate,fresh,29,confirmation,0.5870696612020605
+RS,iaml_ranger_41146,fresh,29,confirmation,0.17514009329117536
+RS,iaml_xgboost_1067,fresh,29,confirmation,0.4642471672354747
+RS,iaml_super_41146,fresh,29,confirmation,0.05736928931925678
+HB,mfh3_bad,fresh,10,confirmation,0.023983333685873645
+HB,mfh6_moderate,fresh,10,confirmation,0.12937045209228965
+HB,iaml_ranger_41146,fresh,10,confirmation,0.1588682881923972
+HB,iaml_xgboost_1067,fresh,10,confirmation,0.5631345829753104
+HB,iaml_super_41146,fresh,10,confirmation,0.023925906730496545
+HB,mfh3_bad,fresh,11,confirmation,0.10685031913583388
+HB,mfh6_moderate,fresh,11,confirmation,0.4315498650009539
+HB,iaml_ranger_41146,fresh,11,confirmation,0.13662067821821178
+HB,iaml_xgboost_1067,fresh,11,confirmation,0.5852797884344301
+HB,iaml_super_41146,fresh,11,confirmation,0.03632074231141559
+HB,mfh3_bad,fresh,12,confirmation,0.08092048472305353
+HB,mfh6_moderate,fresh,12,confirmation,0.2927360819630562
+HB,iaml_ranger_41146,fresh,12,confirmation,0.23638643495889264
+HB,iaml_xgboost_1067,fresh,12,confirmation,0.5734727981360254
+HB,iaml_super_41146,fresh,12,confirmation,0.03643808908822546
+HB,mfh3_bad,fresh,13,confirmation,0.1308819828572771
+HB,mfh6_moderate,fresh,13,confirmation,0.6197862429186956
+HB,iaml_ranger_41146,fresh,13,confirmation,0.1961223581531635
+HB,iaml_xgboost_1067,fresh,13,confirmation,0.5687296095323265
+HB,iaml_super_41146,fresh,13,confirmation,0.04676469520790475
+HB,mfh3_bad,fresh,14,confirmation,0.08405572803939437
+HB,mfh6_moderate,fresh,14,confirmation,0.1705587779309317
+HB,iaml_ranger_41146,fresh,14,confirmation,0.17562131364059846
+HB,iaml_xgboost_1067,fresh,14,confirmation,0.5322773984481725
+HB,iaml_super_41146,fresh,14,confirmation,0.028246942977336115
+HB,mfh3_bad,fresh,15,confirmation,0.16076857456839982
+HB,mfh6_moderate,fresh,15,confirmation,0.3312716045683636
+HB,iaml_ranger_41146,fresh,15,confirmation,0.1580822597007681
+HB,iaml_xgboost_1067,fresh,15,confirmation,0.5212306089899252
+HB,iaml_super_41146,fresh,15,confirmation,0.02002797113915631
+HB,mfh3_bad,fresh,16,confirmation,0.17591973115041065
+HB,mfh6_moderate,fresh,16,confirmation,0.2575803136495192
+HB,iaml_ranger_41146,fresh,16,confirmation,0.23048276025454173
+HB,iaml_xgboost_1067,fresh,16,confirmation,0.5276103589948459
+HB,iaml_super_41146,fresh,16,confirmation,0.06871575322433669
+HB,mfh3_bad,fresh,17,confirmation,0.26427818829073235
+HB,mfh6_moderate,fresh,17,confirmation,0.47780981776290943
+HB,iaml_ranger_41146,fresh,17,confirmation,0.16153372011463032
+HB,iaml_xgboost_1067,fresh,17,confirmation,0.47701312056314416
+HB,iaml_super_41146,fresh,17,confirmation,0.062188196643637464
+HB,mfh3_bad,fresh,18,confirmation,0.019973525881831846
+HB,mfh6_moderate,fresh,18,confirmation,0.19004452116653067
+HB,iaml_ranger_41146,fresh,18,confirmation,0.2104584940574051
+HB,iaml_xgboost_1067,fresh,18,confirmation,0.5575001911795424
+HB,iaml_super_41146,fresh,18,confirmation,0.04361949041997674
+HB,mfh3_bad,fresh,19,confirmation,0.006399873143495578
+HB,mfh6_moderate,fresh,19,confirmation,0.3397257870110664
+HB,iaml_ranger_41146,fresh,19,confirmation,0.11945433208307747
+HB,iaml_xgboost_1067,fresh,19,confirmation,0.5194643359003573
+HB,iaml_super_41146,fresh,19,confirmation,0.0224481212502782
+HB,mfh3_bad,fresh,20,confirmation,0.10639941124735573
+HB,mfh6_moderate,fresh,20,confirmation,0.4633933793359973
+HB,iaml_ranger_41146,fresh,20,confirmation,0.09399872746302367
+HB,iaml_xgboost_1067,fresh,20,confirmation,0.5237628909056959
+HB,iaml_super_41146,fresh,20,confirmation,0.015285838885987793
+HB,mfh3_bad,fresh,21,confirmation,0.03220160223169464
+HB,mfh6_moderate,fresh,21,confirmation,0.5386009610459808
+HB,iaml_ranger_41146,fresh,21,confirmation,0.15562475727457145
+HB,iaml_xgboost_1067,fresh,21,confirmation,0.6347380162694612
+HB,iaml_super_41146,fresh,21,confirmation,0.03550835075508167
+HB,mfh3_bad,fresh,22,confirmation,0.1346892724157305
+HB,mfh6_moderate,fresh,22,confirmation,0.6742635419187344
+HB,iaml_ranger_41146,fresh,22,confirmation,0.12173986433605173
+HB,iaml_xgboost_1067,fresh,22,confirmation,0.43053438956937523
+HB,iaml_super_41146,fresh,22,confirmation,0.021000674788847516
+HB,mfh3_bad,fresh,23,confirmation,0.09887853480975385
+HB,mfh6_moderate,fresh,23,confirmation,0.40399325876678094
+HB,iaml_ranger_41146,fresh,23,confirmation,0.16728721176487557
+HB,iaml_xgboost_1067,fresh,23,confirmation,0.5635869605550645
+HB,iaml_super_41146,fresh,23,confirmation,0.017197376590431714
+HB,mfh3_bad,fresh,24,confirmation,0.04000307991390807
+HB,mfh6_moderate,fresh,24,confirmation,0.4210168650401211
+HB,iaml_ranger_41146,fresh,24,confirmation,0.17139461253195137
+HB,iaml_xgboost_1067,fresh,24,confirmation,0.5291604459371704
+HB,iaml_super_41146,fresh,24,confirmation,0.025068855958986367
+HB,mfh3_bad,fresh,25,confirmation,0.023895724448005203
+HB,mfh6_moderate,fresh,25,confirmation,0.11868310753855414
+HB,iaml_ranger_41146,fresh,25,confirmation,0.18291640261242412
+HB,iaml_xgboost_1067,fresh,25,confirmation,0.5303697976981678
+HB,iaml_super_41146,fresh,25,confirmation,0.042314583490601694
+HB,mfh3_bad,fresh,26,confirmation,0.09292932980400086
+HB,mfh6_moderate,fresh,26,confirmation,0.22364759566384143
+HB,iaml_ranger_41146,fresh,26,confirmation,0.10160116288219516
+HB,iaml_xgboost_1067,fresh,26,confirmation,0.5915995225835488
+HB,iaml_super_41146,fresh,26,confirmation,0.06130193226936791
+HB,mfh3_bad,fresh,27,confirmation,0.02413068358629524
+HB,mfh6_moderate,fresh,27,confirmation,0.41717768592376137
+HB,iaml_ranger_41146,fresh,27,confirmation,0.18699186303982393
+HB,iaml_xgboost_1067,fresh,27,confirmation,0.6411771367984009
+HB,iaml_super_41146,fresh,27,confirmation,0.0573099277677038
+HB,mfh3_bad,fresh,28,confirmation,0.03427440638962955
+HB,mfh6_moderate,fresh,28,confirmation,0.5420255668549117
+HB,iaml_ranger_41146,fresh,28,confirmation,0.24881757285570377
+HB,iaml_xgboost_1067,fresh,28,confirmation,0.5220340470595314
+HB,iaml_super_41146,fresh,28,confirmation,0.017586069088528868
+HB,mfh3_bad,fresh,29,confirmation,0.06176717810427689
+HB,mfh6_moderate,fresh,29,confirmation,0.12502875504145985
+HB,iaml_ranger_41146,fresh,29,confirmation,0.12084257346912745
+HB,iaml_xgboost_1067,fresh,29,confirmation,0.612499883033616
+HB,iaml_super_41146,fresh,29,confirmation,0.043329624133966016
+DEHB,mfh3_bad,fresh,10,confirmation,0.08246480721983758
+DEHB,mfh6_moderate,fresh,10,confirmation,0.33452293560874063
+DEHB,iaml_ranger_41146,fresh,10,confirmation,0.3628206831256018
+DEHB,iaml_xgboost_1067,fresh,10,confirmation,0.6233537182888012
+DEHB,iaml_super_41146,fresh,10,confirmation,0.013127250611396217
+DEHB,mfh3_bad,fresh,11,confirmation,0.10394416153411268
+DEHB,mfh6_moderate,fresh,11,confirmation,0.18510751247951496
+DEHB,iaml_ranger_41146,fresh,11,confirmation,0.12710288004562226
+DEHB,iaml_xgboost_1067,fresh,11,confirmation,0.7684933535666373
+DEHB,iaml_super_41146,fresh,11,confirmation,0.02099235699079725
+DEHB,mfh3_bad,fresh,12,confirmation,0.08237379677700751
+DEHB,mfh6_moderate,fresh,12,confirmation,0.29125303805350333
+DEHB,iaml_ranger_41146,fresh,12,confirmation,0.2053423285226815
+DEHB,iaml_xgboost_1067,fresh,12,confirmation,0.515214826110513
+DEHB,iaml_super_41146,fresh,12,confirmation,0.046678405533167454
+DEHB,mfh3_bad,fresh,13,confirmation,0.031726327377793226
+DEHB,mfh6_moderate,fresh,13,confirmation,0.5508730181644226
+DEHB,iaml_ranger_41146,fresh,13,confirmation,0.2972370125502272
+DEHB,iaml_xgboost_1067,fresh,13,confirmation,0.726540979697541
+DEHB,iaml_super_41146,fresh,13,confirmation,0.02865550244631592
+DEHB,mfh3_bad,fresh,14,confirmation,0.21326813502865494
+DEHB,mfh6_moderate,fresh,14,confirmation,0.7409809977323132
+DEHB,iaml_ranger_41146,fresh,14,confirmation,0.1902831987044495
+DEHB,iaml_xgboost_1067,fresh,14,confirmation,0.8556925200561065
+DEHB,iaml_super_41146,fresh,14,confirmation,0.026492545831741113
+DEHB,mfh3_bad,fresh,15,confirmation,0.07220712542776954
+DEHB,mfh6_moderate,fresh,15,confirmation,0.1829021688167557
+DEHB,iaml_ranger_41146,fresh,15,confirmation,0.1602030136450828
+DEHB,iaml_xgboost_1067,fresh,15,confirmation,0.4610792335136301
+DEHB,iaml_super_41146,fresh,15,confirmation,0.020136401715178484
+DEHB,mfh3_bad,fresh,16,confirmation,0.039429284722628896
+DEHB,mfh6_moderate,fresh,16,confirmation,0.5697454091772423
+DEHB,iaml_ranger_41146,fresh,16,confirmation,0.09219928064432381
+DEHB,iaml_xgboost_1067,fresh,16,confirmation,0.5623124302840026
+DEHB,iaml_super_41146,fresh,16,confirmation,0.028499169731162535
+DEHB,mfh3_bad,fresh,17,confirmation,0.009638632884229458
+DEHB,mfh6_moderate,fresh,17,confirmation,0.25564677797769786
+DEHB,iaml_ranger_41146,fresh,17,confirmation,0.13319735068631586
+DEHB,iaml_xgboost_1067,fresh,17,confirmation,0.5282473014644854
+DEHB,iaml_super_41146,fresh,17,confirmation,0.049123568878713886
+DEHB,mfh3_bad,fresh,18,confirmation,0.10614948591122544
+DEHB,mfh6_moderate,fresh,18,confirmation,0.6991204862282143
+DEHB,iaml_ranger_41146,fresh,18,confirmation,0.15220967923437995
+DEHB,iaml_xgboost_1067,fresh,18,confirmation,0.7443340676133484
+DEHB,iaml_super_41146,fresh,18,confirmation,0.07693092520513382
+DEHB,mfh3_bad,fresh,19,confirmation,0.0325722005442679
+DEHB,mfh6_moderate,fresh,19,confirmation,0.30074979972866145
+DEHB,iaml_ranger_41146,fresh,19,confirmation,0.11748841475229148
+DEHB,iaml_xgboost_1067,fresh,19,confirmation,0.41288327464578733
+DEHB,iaml_super_41146,fresh,19,confirmation,0.038241704858974025
+DEHB,mfh3_bad,fresh,20,confirmation,0.04691673594495131
+DEHB,mfh6_moderate,fresh,20,confirmation,0.5087879449363505
+DEHB,iaml_ranger_41146,fresh,20,confirmation,0.12324444470767654
+DEHB,iaml_xgboost_1067,fresh,20,confirmation,0.6412784538883031
+DEHB,iaml_super_41146,fresh,20,confirmation,0.013919655516299999
+DEHB,mfh3_bad,fresh,21,confirmation,0.03684276720289912
+DEHB,mfh6_moderate,fresh,21,confirmation,0.2656540642370776
+DEHB,iaml_ranger_41146,fresh,21,confirmation,0.11334759296754143
+DEHB,iaml_xgboost_1067,fresh,21,confirmation,0.8300076697682401
+DEHB,iaml_super_41146,fresh,21,confirmation,0.038850489883897645
+DEHB,mfh3_bad,fresh,22,confirmation,0.2649618906017092
+DEHB,mfh6_moderate,fresh,22,confirmation,0.5985693343428028
+DEHB,iaml_ranger_41146,fresh,22,confirmation,0.17464195090748685
+DEHB,iaml_xgboost_1067,fresh,22,confirmation,0.49880081221458367
+DEHB,iaml_super_41146,fresh,22,confirmation,0.02132874908964309
+DEHB,mfh3_bad,fresh,23,confirmation,0.18737433775873436
+DEHB,mfh6_moderate,fresh,23,confirmation,0.2910417426342767
+DEHB,iaml_ranger_41146,fresh,23,confirmation,0.2681046729351527
+DEHB,iaml_xgboost_1067,fresh,23,confirmation,0.4919325460500712
+DEHB,iaml_super_41146,fresh,23,confirmation,0.047426797916733314
+DEHB,mfh3_bad,fresh,24,confirmation,0.24659003932977985
+DEHB,mfh6_moderate,fresh,24,confirmation,0.23640538814550194
+DEHB,iaml_ranger_41146,fresh,24,confirmation,0.09245734166687157
+DEHB,iaml_xgboost_1067,fresh,24,confirmation,0.22979942120192612
+DEHB,iaml_super_41146,fresh,24,confirmation,0.020651327270736333
+DEHB,mfh3_bad,fresh,25,confirmation,0.0028615607392996323
+DEHB,mfh6_moderate,fresh,25,confirmation,0.4835239563478775
+DEHB,iaml_ranger_41146,fresh,25,confirmation,0.18884334511388998
+DEHB,iaml_xgboost_1067,fresh,25,confirmation,0.5182414321719208
+DEHB,iaml_super_41146,fresh,25,confirmation,0.03393320514948359
+DEHB,mfh3_bad,fresh,26,confirmation,0.20662247056150781
+DEHB,mfh6_moderate,fresh,26,confirmation,0.23443418630212842
+DEHB,iaml_ranger_41146,fresh,26,confirmation,0.18754330983144854
+DEHB,iaml_xgboost_1067,fresh,26,confirmation,0.8377019606147573
+DEHB,iaml_super_41146,fresh,26,confirmation,0.019440818373190755
+DEHB,mfh3_bad,fresh,27,confirmation,0.3051348792536633
+DEHB,mfh6_moderate,fresh,27,confirmation,0.5279080855998775
+DEHB,iaml_ranger_41146,fresh,27,confirmation,0.25279530853522075
+DEHB,iaml_xgboost_1067,fresh,27,confirmation,0.5049650214040438
+DEHB,iaml_super_41146,fresh,27,confirmation,0.04238657133991443
+DEHB,mfh3_bad,fresh,28,confirmation,0.09308197083958292
+DEHB,mfh6_moderate,fresh,28,confirmation,0.3456614325564847
+DEHB,iaml_ranger_41146,fresh,28,confirmation,0.17013772843688676
+DEHB,iaml_xgboost_1067,fresh,28,confirmation,0.43814026996164657
+DEHB,iaml_super_41146,fresh,28,confirmation,0.0203442868261614
+DEHB,mfh3_bad,fresh,29,confirmation,0.20732889910721103
+DEHB,mfh6_moderate,fresh,29,confirmation,0.13122031707469373
+DEHB,iaml_ranger_41146,fresh,29,confirmation,0.34169965758263715
+DEHB,iaml_xgboost_1067,fresh,29,confirmation,0.5636405230930382
+DEHB,iaml_super_41146,fresh,29,confirmation,0.02206337821024808
+RS,iaml_ranger_40981,holdout,10,confirmation,0.46087323133068253
+RS,iaml_ranger_1489,holdout,10,confirmation,0.40828971247887447
+RS,iaml_ranger_1067,holdout,10,confirmation,0.19708417322872918
+RS,iaml_xgboost_1489,holdout,10,confirmation,0.2354107155752872
+RS,iaml_xgboost_41146,holdout,10,confirmation,0.12217685555445341
+RS,iaml_super_40981,holdout,10,confirmation,0.3961489652597332
+RS,iaml_super_1067,holdout,10,confirmation,0.43784001054720084
+RS,iaml_ranger_40981,holdout,11,confirmation,0.3897235934854531
+RS,iaml_ranger_1489,holdout,11,confirmation,0.2972881970678887
+RS,iaml_ranger_1067,holdout,11,confirmation,0.5225140304827677
+RS,iaml_xgboost_1489,holdout,11,confirmation,0.3693504051423592
+RS,iaml_xgboost_41146,holdout,11,confirmation,0.08128951659831395
+RS,iaml_super_40981,holdout,11,confirmation,0.5151161321628513
+RS,iaml_super_1067,holdout,11,confirmation,0.17675307010351068
+RS,iaml_ranger_40981,holdout,12,confirmation,0.41611460464120315
+RS,iaml_ranger_1489,holdout,12,confirmation,0.34247605055053437
+RS,iaml_ranger_1067,holdout,12,confirmation,0.30342419511032076
+RS,iaml_xgboost_1489,holdout,12,confirmation,0.29577036180173516
+RS,iaml_xgboost_41146,holdout,12,confirmation,0.03300692288786212
+RS,iaml_super_40981,holdout,12,confirmation,0.3776083767408961
+RS,iaml_super_1067,holdout,12,confirmation,0.38981937919436155
+RS,iaml_ranger_40981,holdout,13,confirmation,0.3481575501518
+RS,iaml_ranger_1489,holdout,13,confirmation,0.20460662363669846
+RS,iaml_ranger_1067,holdout,13,confirmation,0.3148862495629346
+RS,iaml_xgboost_1489,holdout,13,confirmation,0.40813774388597573
+RS,iaml_xgboost_41146,holdout,13,confirmation,0.08409157394133271
+RS,iaml_super_40981,holdout,13,confirmation,0.4987793844320751
+RS,iaml_super_1067,holdout,13,confirmation,0.1667222967171841
+RS,iaml_ranger_40981,holdout,14,confirmation,0.46050204220937907
+RS,iaml_ranger_1489,holdout,14,confirmation,0.22577559173880477
+RS,iaml_ranger_1067,holdout,14,confirmation,0.3157450778504503
+RS,iaml_xgboost_1489,holdout,14,confirmation,0.3074221799946423
+RS,iaml_xgboost_41146,holdout,14,confirmation,0.23675564107634897
+RS,iaml_super_40981,holdout,14,confirmation,0.43382884880166156
+RS,iaml_super_1067,holdout,14,confirmation,0.304698327561314
+RS,iaml_ranger_40981,holdout,15,confirmation,0.27565075208180484
+RS,iaml_ranger_1489,holdout,15,confirmation,0.1906331471163601
+RS,iaml_ranger_1067,holdout,15,confirmation,0.3322561725261984
+RS,iaml_xgboost_1489,holdout,15,confirmation,0.18285445825422872
+RS,iaml_xgboost_41146,holdout,15,confirmation,0.11643658294797381
+RS,iaml_super_40981,holdout,15,confirmation,0.3834516663863583
+RS,iaml_super_1067,holdout,15,confirmation,0.37347121868398
+RS,iaml_ranger_40981,holdout,16,confirmation,0.43510146356479934
+RS,iaml_ranger_1489,holdout,16,confirmation,0.1689412188966093
+RS,iaml_ranger_1067,holdout,16,confirmation,0.3029947809665629
+RS,iaml_xgboost_1489,holdout,16,confirmation,0.32506789092695443
+RS,iaml_xgboost_41146,holdout,16,confirmation,0.29858318364386405
+RS,iaml_super_40981,holdout,16,confirmation,0.22456295364021334
+RS,iaml_super_1067,holdout,16,confirmation,0.28633140718302963
+RS,iaml_ranger_40981,holdout,17,confirmation,0.5093241190392813
+RS,iaml_ranger_1489,holdout,17,confirmation,0.22574232191024687
+RS,iaml_ranger_1067,holdout,17,confirmation,0.2609847038331479
+RS,iaml_xgboost_1489,holdout,17,confirmation,0.1472486790597795
+RS,iaml_xgboost_41146,holdout,17,confirmation,0.13795964355056897
+RS,iaml_super_40981,holdout,17,confirmation,0.3425003560855217
+RS,iaml_super_1067,holdout,17,confirmation,0.3628886466462801
+RS,iaml_ranger_40981,holdout,18,confirmation,0.3963211232040052
+RS,iaml_ranger_1489,holdout,18,confirmation,0.12016126361185292
+RS,iaml_ranger_1067,holdout,18,confirmation,0.38362393311129744
+RS,iaml_xgboost_1489,holdout,18,confirmation,0.23109995140714368
+RS,iaml_xgboost_41146,holdout,18,confirmation,0.10224614761540414
+RS,iaml_super_40981,holdout,18,confirmation,0.323803116760912
+RS,iaml_super_1067,holdout,18,confirmation,0.13492634645623733
+RS,iaml_ranger_40981,holdout,19,confirmation,0.26072020504629867
+RS,iaml_ranger_1489,holdout,19,confirmation,0.3299621392321535
+RS,iaml_ranger_1067,holdout,19,confirmation,0.32826334607879876
+RS,iaml_xgboost_1489,holdout,19,confirmation,0.21696619599310052
+RS,iaml_xgboost_41146,holdout,19,confirmation,0.15351181604338357
+RS,iaml_super_40981,holdout,19,confirmation,0.30745617599825326
+RS,iaml_super_1067,holdout,19,confirmation,0.08799387747883336
+RS,iaml_ranger_40981,holdout,20,confirmation,0.49579266946099587
+RS,iaml_ranger_1489,holdout,20,confirmation,0.22770761821148852
+RS,iaml_ranger_1067,holdout,20,confirmation,0.4120264963834172
+RS,iaml_xgboost_1489,holdout,20,confirmation,0.25710812444447745
+RS,iaml_xgboost_41146,holdout,20,confirmation,0.13822153430705733
+RS,iaml_super_40981,holdout,20,confirmation,0.28517474477855237
+RS,iaml_super_1067,holdout,20,confirmation,0.23770302556731426
+RS,iaml_ranger_40981,holdout,21,confirmation,0.4302340677553996
+RS,iaml_ranger_1489,holdout,21,confirmation,0.183909522701237
+RS,iaml_ranger_1067,holdout,21,confirmation,0.24143306698377473
+RS,iaml_xgboost_1489,holdout,21,confirmation,0.2553442961934864
+RS,iaml_xgboost_41146,holdout,21,confirmation,0.11110115111886432
+RS,iaml_super_40981,holdout,21,confirmation,0.34568380088502343
+RS,iaml_super_1067,holdout,21,confirmation,0.35945115970969516
+RS,iaml_ranger_40981,holdout,22,confirmation,0.19456466698937547
+RS,iaml_ranger_1489,holdout,22,confirmation,0.2859809111388132
+RS,iaml_ranger_1067,holdout,22,confirmation,0.02088660727377765
+RS,iaml_xgboost_1489,holdout,22,confirmation,0.15589245045632671
+RS,iaml_xgboost_41146,holdout,22,confirmation,0.33834682486679596
+RS,iaml_super_40981,holdout,22,confirmation,0.4388379192588486
+RS,iaml_super_1067,holdout,22,confirmation,0.1844647456613386
+RS,iaml_ranger_40981,holdout,23,confirmation,0.2934562302443295
+RS,iaml_ranger_1489,holdout,23,confirmation,0.18013413979001708
+RS,iaml_ranger_1067,holdout,23,confirmation,0.2888329764281468
+RS,iaml_xgboost_1489,holdout,23,confirmation,0.22133545898765883
+RS,iaml_xgboost_41146,holdout,23,confirmation,0.27500843484101123
+RS,iaml_super_40981,holdout,23,confirmation,0.41952105089085756
+RS,iaml_super_1067,holdout,23,confirmation,0.2639501194599065
+RS,iaml_ranger_40981,holdout,24,confirmation,0.389153425580374
+RS,iaml_ranger_1489,holdout,24,confirmation,0.3680323287676934
+RS,iaml_ranger_1067,holdout,24,confirmation,0.34736865002828105
+RS,iaml_xgboost_1489,holdout,24,confirmation,0.20841836098359573
+RS,iaml_xgboost_41146,holdout,24,confirmation,0.16572369672229034
+RS,iaml_super_40981,holdout,24,confirmation,0.30161181340206655
+RS,iaml_super_1067,holdout,24,confirmation,0.41072084326152924
+RS,iaml_ranger_40981,holdout,25,confirmation,0.4798288604003229
+RS,iaml_ranger_1489,holdout,25,confirmation,0.21803887133888955
+RS,iaml_ranger_1067,holdout,25,confirmation,0.4363266641207995
+RS,iaml_xgboost_1489,holdout,25,confirmation,0.3990231540127641
+RS,iaml_xgboost_41146,holdout,25,confirmation,0.10348712754806441
+RS,iaml_super_40981,holdout,25,confirmation,0.30011021886317113
+RS,iaml_super_1067,holdout,25,confirmation,0.34036329960158634
+RS,iaml_ranger_40981,holdout,26,confirmation,0.4734579701933359
+RS,iaml_ranger_1489,holdout,26,confirmation,0.27707395422457787
+RS,iaml_ranger_1067,holdout,26,confirmation,0.4548825113234847
+RS,iaml_xgboost_1489,holdout,26,confirmation,0.10634373344828255
+RS,iaml_xgboost_41146,holdout,26,confirmation,0.1545510074106555
+RS,iaml_super_40981,holdout,26,confirmation,0.19230013006845156
+RS,iaml_super_1067,holdout,26,confirmation,0.10814996318126727
+RS,iaml_ranger_40981,holdout,27,confirmation,0.4482349555755335
+RS,iaml_ranger_1489,holdout,27,confirmation,0.2932873516577809
+RS,iaml_ranger_1067,holdout,27,confirmation,0.2859551765754205
+RS,iaml_xgboost_1489,holdout,27,confirmation,0.22231246536128743
+RS,iaml_xgboost_41146,holdout,27,confirmation,0.3284842211608996
+RS,iaml_super_40981,holdout,27,confirmation,0.3827220598937189
+RS,iaml_super_1067,holdout,27,confirmation,0.3705192888357246
+RS,iaml_ranger_40981,holdout,28,confirmation,0.40611748224917477
+RS,iaml_ranger_1489,holdout,28,confirmation,0.2822741472489939
+RS,iaml_ranger_1067,holdout,28,confirmation,0.32874835042127953
+RS,iaml_xgboost_1489,holdout,28,confirmation,0.11713528967871778
+RS,iaml_xgboost_41146,holdout,28,confirmation,0.18457540842637463
+RS,iaml_super_40981,holdout,28,confirmation,0.41970398898937966
+RS,iaml_super_1067,holdout,28,confirmation,0.4984774087329538
+RS,iaml_ranger_40981,holdout,29,confirmation,0.39051058580513975
+RS,iaml_ranger_1489,holdout,29,confirmation,0.2516102077180955
+RS,iaml_ranger_1067,holdout,29,confirmation,0.3916974024069777
+RS,iaml_xgboost_1489,holdout,29,confirmation,0.37022535512185295
+RS,iaml_xgboost_41146,holdout,29,confirmation,0.07319933519552722
+RS,iaml_super_40981,holdout,29,confirmation,0.316994171463427
+RS,iaml_super_1067,holdout,29,confirmation,0.2587459764681674
+HB,iaml_ranger_40981,holdout,10,confirmation,0.3712569347006067
+HB,iaml_ranger_1489,holdout,10,confirmation,0.3050586328744229
+HB,iaml_ranger_1067,holdout,10,confirmation,0.19708417322872918
+HB,iaml_xgboost_1489,holdout,10,confirmation,0.2354107155752872
+HB,iaml_xgboost_41146,holdout,10,confirmation,0.12217685555445341
+HB,iaml_super_40981,holdout,10,confirmation,0.2538622873109897
+HB,iaml_super_1067,holdout,10,confirmation,0.4201702343858029
+HB,iaml_ranger_40981,holdout,11,confirmation,0.3579342790030544
+HB,iaml_ranger_1489,holdout,11,confirmation,0.10963893770031531
+HB,iaml_ranger_1067,holdout,11,confirmation,0.47119944313122963
+HB,iaml_xgboost_1489,holdout,11,confirmation,0.35502224453750325
+HB,iaml_xgboost_41146,holdout,11,confirmation,0.06971964736678166
+HB,iaml_super_40981,holdout,11,confirmation,0.42749951247801454
+HB,iaml_super_1067,holdout,11,confirmation,0.49637375676483986
+HB,iaml_ranger_40981,holdout,12,confirmation,0.2583065834762847
+HB,iaml_ranger_1489,holdout,12,confirmation,0.21217981688821078
+HB,iaml_ranger_1067,holdout,12,confirmation,0.4088288514742709
+HB,iaml_xgboost_1489,holdout,12,confirmation,0.1511534546194932
+HB,iaml_xgboost_41146,holdout,12,confirmation,0.03300692288786212
+HB,iaml_super_40981,holdout,12,confirmation,0.3776083767408961
+HB,iaml_super_1067,holdout,12,confirmation,0.41128679059627105
+HB,iaml_ranger_40981,holdout,13,confirmation,0.3481575501518
+HB,iaml_ranger_1489,holdout,13,confirmation,0.20460662363669846
+HB,iaml_ranger_1067,holdout,13,confirmation,0.5495163652711141
+HB,iaml_xgboost_1489,holdout,13,confirmation,0.2007421838118384
+HB,iaml_xgboost_41146,holdout,13,confirmation,0.08409157394133271
+HB,iaml_super_40981,holdout,13,confirmation,0.2846983546568878
+HB,iaml_super_1067,holdout,13,confirmation,0.09620397256441682
+HB,iaml_ranger_40981,holdout,14,confirmation,0.3732931211785261
+HB,iaml_ranger_1489,holdout,14,confirmation,0.15823531482392184
+HB,iaml_ranger_1067,holdout,14,confirmation,0.4079780797372947
+HB,iaml_xgboost_1489,holdout,14,confirmation,0.3074221799946423
+HB,iaml_xgboost_41146,holdout,14,confirmation,0.11265606825207984
+HB,iaml_super_40981,holdout,14,confirmation,0.30823352879813154
+HB,iaml_super_1067,holdout,14,confirmation,0.3387452047218019
+HB,iaml_ranger_40981,holdout,15,confirmation,0.40652793175830837
+HB,iaml_ranger_1489,holdout,15,confirmation,0.1906331471163601
+HB,iaml_ranger_1067,holdout,15,confirmation,0.4758295427263074
+HB,iaml_xgboost_1489,holdout,15,confirmation,0.1369963165576623
+HB,iaml_xgboost_41146,holdout,15,confirmation,0.11643658294797381
+HB,iaml_super_40981,holdout,15,confirmation,0.3467959143109363
+HB,iaml_super_1067,holdout,15,confirmation,0.4448352482290034
+HB,iaml_ranger_40981,holdout,16,confirmation,0.3778348342252437
+HB,iaml_ranger_1489,holdout,16,confirmation,0.1689412188966093
+HB,iaml_ranger_1067,holdout,16,confirmation,0.3029947809665629
+HB,iaml_xgboost_1489,holdout,16,confirmation,0.23262750517742048
+HB,iaml_xgboost_41146,holdout,16,confirmation,0.1561454134999157
+HB,iaml_super_40981,holdout,16,confirmation,0.22456295364021334
+HB,iaml_super_1067,holdout,16,confirmation,0.4330629005444033
+HB,iaml_ranger_40981,holdout,17,confirmation,0.3524271173283312
+HB,iaml_ranger_1489,holdout,17,confirmation,0.22574232191024687
+HB,iaml_ranger_1067,holdout,17,confirmation,0.5070116159345709
+HB,iaml_xgboost_1489,holdout,17,confirmation,0.1472486790597795
+HB,iaml_xgboost_41146,holdout,17,confirmation,0.13795964355056897
+HB,iaml_super_40981,holdout,17,confirmation,0.4613173098872141
+HB,iaml_super_1067,holdout,17,confirmation,0.2743899184199783
+HB,iaml_ranger_40981,holdout,18,confirmation,0.3963211232040052
+HB,iaml_ranger_1489,holdout,18,confirmation,0.12016126361185292
+HB,iaml_ranger_1067,holdout,18,confirmation,0.24155955482724562
+HB,iaml_xgboost_1489,holdout,18,confirmation,0.23109995140714368
+HB,iaml_xgboost_41146,holdout,18,confirmation,0.10224614761540414
+HB,iaml_super_40981,holdout,18,confirmation,0.323803116760912
+HB,iaml_super_1067,holdout,18,confirmation,0.36685092111144385
+HB,iaml_ranger_40981,holdout,19,confirmation,0.26072020504629867
+HB,iaml_ranger_1489,holdout,19,confirmation,0.2977462513146413
+HB,iaml_ranger_1067,holdout,19,confirmation,0.48260832435028245
+HB,iaml_xgboost_1489,holdout,19,confirmation,0.21696619599310052
+HB,iaml_xgboost_41146,holdout,19,confirmation,0.15351181604338357
+HB,iaml_super_40981,holdout,19,confirmation,0.30745617599825326
+HB,iaml_super_1067,holdout,19,confirmation,0.15380647816761706
+HB,iaml_ranger_40981,holdout,20,confirmation,0.3461811465371675
+HB,iaml_ranger_1489,holdout,20,confirmation,0.22770761821148852
+HB,iaml_ranger_1067,holdout,20,confirmation,0.35084182896587984
+HB,iaml_xgboost_1489,holdout,20,confirmation,0.2571079556166956
+HB,iaml_xgboost_41146,holdout,20,confirmation,0.11157185947491696
+HB,iaml_super_40981,holdout,20,confirmation,0.31321953081474246
+HB,iaml_super_1067,holdout,20,confirmation,0.289540585819804
+HB,iaml_ranger_40981,holdout,21,confirmation,0.4608072024966045
+HB,iaml_ranger_1489,holdout,21,confirmation,0.183909522701237
+HB,iaml_ranger_1067,holdout,21,confirmation,0.50834578070392
+HB,iaml_xgboost_1489,holdout,21,confirmation,0.1754888397872044
+HB,iaml_xgboost_41146,holdout,21,confirmation,0.09581623988056015
+HB,iaml_super_40981,holdout,21,confirmation,0.34568380088502343
+HB,iaml_super_1067,holdout,21,confirmation,0.4426061874764864
+HB,iaml_ranger_40981,holdout,22,confirmation,0.19456466698937547
+HB,iaml_ranger_1489,holdout,22,confirmation,0.2859809111388132
+HB,iaml_ranger_1067,holdout,22,confirmation,0.39478225560857033
+HB,iaml_xgboost_1489,holdout,22,confirmation,0.15589245045632671
+HB,iaml_xgboost_41146,holdout,22,confirmation,0.1497466230624349
+HB,iaml_super_40981,holdout,22,confirmation,0.29623954912464656
+HB,iaml_super_1067,holdout,22,confirmation,0.36513957354582127
+HB,iaml_ranger_40981,holdout,23,confirmation,0.36295336267452527
+HB,iaml_ranger_1489,holdout,23,confirmation,0.18013413979001708
+HB,iaml_ranger_1067,holdout,23,confirmation,0.5526382786051887
+HB,iaml_xgboost_1489,holdout,23,confirmation,0.19065725626238167
+HB,iaml_xgboost_41146,holdout,23,confirmation,0.11540671097432842
+HB,iaml_super_40981,holdout,23,confirmation,0.3573762814049324
+HB,iaml_super_1067,holdout,23,confirmation,0.3006730271429632
+HB,iaml_ranger_40981,holdout,24,confirmation,0.2364938689104577
+HB,iaml_ranger_1489,holdout,24,confirmation,0.14470949572891165
+HB,iaml_ranger_1067,holdout,24,confirmation,0.4872762897328961
+HB,iaml_xgboost_1489,holdout,24,confirmation,0.1566499385065908
+HB,iaml_xgboost_41146,holdout,24,confirmation,0.14802648413712843
+HB,iaml_super_40981,holdout,24,confirmation,0.2027265287334863
+HB,iaml_super_1067,holdout,24,confirmation,0.41072084326152924
+HB,iaml_ranger_40981,holdout,25,confirmation,0.4973300705571637
+HB,iaml_ranger_1489,holdout,25,confirmation,0.20105937669273272
+HB,iaml_ranger_1067,holdout,25,confirmation,0.5758830382218904
+HB,iaml_xgboost_1489,holdout,25,confirmation,0.2163719222009504
+HB,iaml_xgboost_41146,holdout,25,confirmation,0.10348712754806441
+HB,iaml_super_40981,holdout,25,confirmation,0.30011021886317113
+HB,iaml_super_1067,holdout,25,confirmation,0.16589974371589464
+HB,iaml_ranger_40981,holdout,26,confirmation,0.3583830966184766
+HB,iaml_ranger_1489,holdout,26,confirmation,0.17831454751473658
+HB,iaml_ranger_1067,holdout,26,confirmation,0.348721344863871
+HB,iaml_xgboost_1489,holdout,26,confirmation,0.10634373344828255
+HB,iaml_xgboost_41146,holdout,26,confirmation,0.1545510074106555
+HB,iaml_super_40981,holdout,26,confirmation,0.19230013006845156
+HB,iaml_super_1067,holdout,26,confirmation,0.4092062910191237
+HB,iaml_ranger_40981,holdout,27,confirmation,0.29416470178835574
+HB,iaml_ranger_1489,holdout,27,confirmation,0.29185051093693665
+HB,iaml_ranger_1067,holdout,27,confirmation,0.38525538459555575
+HB,iaml_xgboost_1489,holdout,27,confirmation,0.22231246536128743
+HB,iaml_xgboost_41146,holdout,27,confirmation,0.25787370294574985
+HB,iaml_super_40981,holdout,27,confirmation,0.3708133798028292
+HB,iaml_super_1067,holdout,27,confirmation,0.5419807513593997
+HB,iaml_ranger_40981,holdout,28,confirmation,0.11542866320610161
+HB,iaml_ranger_1489,holdout,28,confirmation,0.25171922581703077
+HB,iaml_ranger_1067,holdout,28,confirmation,0.43113985688343903
+HB,iaml_xgboost_1489,holdout,28,confirmation,0.11713528967871778
+HB,iaml_xgboost_41146,holdout,28,confirmation,0.037619153975969245
+HB,iaml_super_40981,holdout,28,confirmation,0.2811372312023727
+HB,iaml_super_1067,holdout,28,confirmation,0.48313509098568147
+HB,iaml_ranger_40981,holdout,29,confirmation,0.3078540851995035
+HB,iaml_ranger_1489,holdout,29,confirmation,0.2516102077180955
+HB,iaml_ranger_1067,holdout,29,confirmation,0.2364742601266834
+HB,iaml_xgboost_1489,holdout,29,confirmation,0.14034459354141723
+HB,iaml_xgboost_41146,holdout,29,confirmation,0.07319933519552722
+HB,iaml_super_40981,holdout,29,confirmation,0.316994171463427
+HB,iaml_super_1067,holdout,29,confirmation,0.2587459764681674
+DEHB,iaml_ranger_40981,holdout,10,confirmation,0.32523305278514586
+DEHB,iaml_ranger_1489,holdout,10,confirmation,0.24614058849276862
+DEHB,iaml_ranger_1067,holdout,10,confirmation,0.34016609384592583
+DEHB,iaml_xgboost_1489,holdout,10,confirmation,0.13529149361643164
+DEHB,iaml_xgboost_41146,holdout,10,confirmation,0.10902371611926552
+DEHB,iaml_super_40981,holdout,10,confirmation,0.21897019798891482
+DEHB,iaml_super_1067,holdout,10,confirmation,0.4091914992137839
+DEHB,iaml_ranger_40981,holdout,11,confirmation,0.16831062105026026
+DEHB,iaml_ranger_1489,holdout,11,confirmation,0.18839114683921054
+DEHB,iaml_ranger_1067,holdout,11,confirmation,0.7481739828202154
+DEHB,iaml_xgboost_1489,holdout,11,confirmation,0.20948585904830175
+DEHB,iaml_xgboost_41146,holdout,11,confirmation,0.046498008808880414
+DEHB,iaml_super_40981,holdout,11,confirmation,0.25837136273057376
+DEHB,iaml_super_1067,holdout,11,confirmation,0.8141454677586888
+DEHB,iaml_ranger_40981,holdout,12,confirmation,0.36330849072808
+DEHB,iaml_ranger_1489,holdout,12,confirmation,0.11584405777840436
+DEHB,iaml_ranger_1067,holdout,12,confirmation,0.594481585142435
+DEHB,iaml_xgboost_1489,holdout,12,confirmation,0.049352243676903634
+DEHB,iaml_xgboost_41146,holdout,12,confirmation,0.03703124239837597
+DEHB,iaml_super_40981,holdout,12,confirmation,0.2379611575743481
+DEHB,iaml_super_1067,holdout,12,confirmation,0.6236578848361494
+DEHB,iaml_ranger_40981,holdout,13,confirmation,0.1462708208320974
+DEHB,iaml_ranger_1489,holdout,13,confirmation,0.12383490619913462
+DEHB,iaml_ranger_1067,holdout,13,confirmation,0.6642215035779175
+DEHB,iaml_xgboost_1489,holdout,13,confirmation,0.1582262412988799
+DEHB,iaml_xgboost_41146,holdout,13,confirmation,0.11711847824095344
+DEHB,iaml_super_40981,holdout,13,confirmation,0.5199261702606492
+DEHB,iaml_super_1067,holdout,13,confirmation,0.3635755009116258
+DEHB,iaml_ranger_40981,holdout,14,confirmation,0.2375494379741644
+DEHB,iaml_ranger_1489,holdout,14,confirmation,0.14285455426078839
+DEHB,iaml_ranger_1067,holdout,14,confirmation,0.6370056702002731
+DEHB,iaml_xgboost_1489,holdout,14,confirmation,0.14604324869729318
+DEHB,iaml_xgboost_41146,holdout,14,confirmation,0.20509876661774254
+DEHB,iaml_super_40981,holdout,14,confirmation,0.5373814691216853
+DEHB,iaml_super_1067,holdout,14,confirmation,0.40571864056877754
+DEHB,iaml_ranger_40981,holdout,15,confirmation,0.22636825797643967
+DEHB,iaml_ranger_1489,holdout,15,confirmation,0.16173533049341698
+DEHB,iaml_ranger_1067,holdout,15,confirmation,0.7422661143095654
+DEHB,iaml_xgboost_1489,holdout,15,confirmation,0.1616171472975547
+DEHB,iaml_xgboost_41146,holdout,15,confirmation,0.05380954697637804
+DEHB,iaml_super_40981,holdout,15,confirmation,0.49709377884393313
+DEHB,iaml_super_1067,holdout,15,confirmation,0.441919976333112
+DEHB,iaml_ranger_40981,holdout,16,confirmation,0.3771094093319271
+DEHB,iaml_ranger_1489,holdout,16,confirmation,0.13390229691034702
+DEHB,iaml_ranger_1067,holdout,16,confirmation,0.4917114208049168
+DEHB,iaml_xgboost_1489,holdout,16,confirmation,0.10357601299940154
+DEHB,iaml_xgboost_41146,holdout,16,confirmation,0.04019012194821451
+DEHB,iaml_super_40981,holdout,16,confirmation,0.3473018105775238
+DEHB,iaml_super_1067,holdout,16,confirmation,0.43682709344240733
+DEHB,iaml_ranger_40981,holdout,17,confirmation,0.4059675789501868
+DEHB,iaml_ranger_1489,holdout,17,confirmation,0.2864273803559786
+DEHB,iaml_ranger_1067,holdout,17,confirmation,0.47966526643818586
+DEHB,iaml_xgboost_1489,holdout,17,confirmation,0.04002087893178273
+DEHB,iaml_xgboost_41146,holdout,17,confirmation,0.027162162503688275
+DEHB,iaml_super_40981,holdout,17,confirmation,0.35556675000811416
+DEHB,iaml_super_1067,holdout,17,confirmation,0.27314483428354636
+DEHB,iaml_ranger_40981,holdout,18,confirmation,0.38728855715844085
+DEHB,iaml_ranger_1489,holdout,18,confirmation,0.216297849328373
+DEHB,iaml_ranger_1067,holdout,18,confirmation,0.23605531949862696
+DEHB,iaml_xgboost_1489,holdout,18,confirmation,0.1234048781859016
+DEHB,iaml_xgboost_41146,holdout,18,confirmation,0.05048102287137153
+DEHB,iaml_super_40981,holdout,18,confirmation,0.518125758944989
+DEHB,iaml_super_1067,holdout,18,confirmation,0.40506136991411157
+DEHB,iaml_ranger_40981,holdout,19,confirmation,0.2559768363711806
+DEHB,iaml_ranger_1489,holdout,19,confirmation,0.14612450312476485
+DEHB,iaml_ranger_1067,holdout,19,confirmation,1.0324558138485704
+DEHB,iaml_xgboost_1489,holdout,19,confirmation,0.1708066967059125
+DEHB,iaml_xgboost_41146,holdout,19,confirmation,0.2318449524584561
+DEHB,iaml_super_40981,holdout,19,confirmation,0.3834049930298439
+DEHB,iaml_super_1067,holdout,19,confirmation,0.2314184376637954
+DEHB,iaml_ranger_40981,holdout,20,confirmation,0.22267153554961233
+DEHB,iaml_ranger_1489,holdout,20,confirmation,0.2674623898698128
+DEHB,iaml_ranger_1067,holdout,20,confirmation,0.7510880371503696
+DEHB,iaml_xgboost_1489,holdout,20,confirmation,0.314044871807588
+DEHB,iaml_xgboost_41146,holdout,20,confirmation,0.14479802504673916
+DEHB,iaml_super_40981,holdout,20,confirmation,0.5346980193597864
+DEHB,iaml_super_1067,holdout,20,confirmation,0.27282005768804113
+DEHB,iaml_ranger_40981,holdout,21,confirmation,0.2795678680494061
+DEHB,iaml_ranger_1489,holdout,21,confirmation,0.0795991045069182
+DEHB,iaml_ranger_1067,holdout,21,confirmation,0.2986659963616642
+DEHB,iaml_xgboost_1489,holdout,21,confirmation,0.1268169720711999
+DEHB,iaml_xgboost_41146,holdout,21,confirmation,0.280931778247714
+DEHB,iaml_super_40981,holdout,21,confirmation,0.40290372654563245
+DEHB,iaml_super_1067,holdout,21,confirmation,0.38040857538836576
+DEHB,iaml_ranger_40981,holdout,22,confirmation,0.41608337478724733
+DEHB,iaml_ranger_1489,holdout,22,confirmation,0.12374207743641726
+DEHB,iaml_ranger_1067,holdout,22,confirmation,0.46977665630594556
+DEHB,iaml_xgboost_1489,holdout,22,confirmation,0.12824825179887056
+DEHB,iaml_xgboost_41146,holdout,22,confirmation,0.03779543267575272
+DEHB,iaml_super_40981,holdout,22,confirmation,0.2626154193212138
+DEHB,iaml_super_1067,holdout,22,confirmation,0.4336256322692886
+DEHB,iaml_ranger_40981,holdout,23,confirmation,0.4210658749155128
+DEHB,iaml_ranger_1489,holdout,23,confirmation,0.18753444875384462
+DEHB,iaml_ranger_1067,holdout,23,confirmation,0.45882538715753907
+DEHB,iaml_xgboost_1489,holdout,23,confirmation,0.21882963263538943
+DEHB,iaml_xgboost_41146,holdout,23,confirmation,0.07760180094912499
+DEHB,iaml_super_40981,holdout,23,confirmation,0.2406684804898664
+DEHB,iaml_super_1067,holdout,23,confirmation,0.7109809860989195
+DEHB,iaml_ranger_40981,holdout,24,confirmation,0.5266897024017997
+DEHB,iaml_ranger_1489,holdout,24,confirmation,0.19678554045722568
+DEHB,iaml_ranger_1067,holdout,24,confirmation,0.7251765593050779
+DEHB,iaml_xgboost_1489,holdout,24,confirmation,0.18483468151461988
+DEHB,iaml_xgboost_41146,holdout,24,confirmation,0.21965771288812122
+DEHB,iaml_super_40981,holdout,24,confirmation,0.3563956044427671
+DEHB,iaml_super_1067,holdout,24,confirmation,0.46581260068878416
+DEHB,iaml_ranger_40981,holdout,25,confirmation,0.3009478260675596
+DEHB,iaml_ranger_1489,holdout,25,confirmation,0.2166345578165014
+DEHB,iaml_ranger_1067,holdout,25,confirmation,0.9134952055467782
+DEHB,iaml_xgboost_1489,holdout,25,confirmation,0.21210133904488976
+DEHB,iaml_xgboost_41146,holdout,25,confirmation,0.14887818194110022
+DEHB,iaml_super_40981,holdout,25,confirmation,0.2747665862758336
+DEHB,iaml_super_1067,holdout,25,confirmation,0.5018840258149165
+DEHB,iaml_ranger_40981,holdout,26,confirmation,0.23543829984675105
+DEHB,iaml_ranger_1489,holdout,26,confirmation,0.2125315265043943
+DEHB,iaml_ranger_1067,holdout,26,confirmation,0.519323636469107
+DEHB,iaml_xgboost_1489,holdout,26,confirmation,0.16532886828871055
+DEHB,iaml_xgboost_41146,holdout,26,confirmation,0.03341515971545207
+DEHB,iaml_super_40981,holdout,26,confirmation,0.23004921893210825
+DEHB,iaml_super_1067,holdout,26,confirmation,0.44273609811468845
+DEHB,iaml_ranger_40981,holdout,27,confirmation,0.23600400634412216
+DEHB,iaml_ranger_1489,holdout,27,confirmation,0.19938043855872153
+DEHB,iaml_ranger_1067,holdout,27,confirmation,0.3329248662209808
+DEHB,iaml_xgboost_1489,holdout,27,confirmation,0.11176162800292393
+DEHB,iaml_xgboost_41146,holdout,27,confirmation,0.05443386737144451
+DEHB,iaml_super_40981,holdout,27,confirmation,0.520640755443146
+DEHB,iaml_super_1067,holdout,27,confirmation,0.4814436802011691
+DEHB,iaml_ranger_40981,holdout,28,confirmation,0.3779240623794032
+DEHB,iaml_ranger_1489,holdout,28,confirmation,0.12090062614114411
+DEHB,iaml_ranger_1067,holdout,28,confirmation,0.44514939261665765
+DEHB,iaml_xgboost_1489,holdout,28,confirmation,0.05737886511685858
+DEHB,iaml_xgboost_41146,holdout,28,confirmation,0.04204191705297397
+DEHB,iaml_super_40981,holdout,28,confirmation,0.36079577536381746
+DEHB,iaml_super_1067,holdout,28,confirmation,0.506520292106
+DEHB,iaml_ranger_40981,holdout,29,confirmation,0.2961045218597829
+DEHB,iaml_ranger_1489,holdout,29,confirmation,0.20583047804436405
+DEHB,iaml_ranger_1067,holdout,29,confirmation,0.6958909980938237
+DEHB,iaml_xgboost_1489,holdout,29,confirmation,0.1770262277757746
+DEHB,iaml_xgboost_41146,holdout,29,confirmation,0.046635035486355475
+DEHB,iaml_super_40981,holdout,29,confirmation,0.5019832152953417
+DEHB,iaml_super_1067,holdout,29,confirmation,0.5290726502734883
+TPE,mfh3_bad,fresh,10,confirmation,0.028768539407683983
+TPE,mfh6_moderate,fresh,10,confirmation,0.8809869811785112
+TPE,iaml_ranger_41146,fresh,10,confirmation,0.41523245375419615
+TPE,iaml_xgboost_1067,fresh,10,confirmation,0.8386570516533253
+TPE,iaml_super_41146,fresh,10,confirmation,0.07450679571580802
+TPE,mfh3_bad,fresh,11,confirmation,0.017411742878358526
+TPE,mfh6_moderate,fresh,11,confirmation,1.0218755061942202
+TPE,iaml_ranger_41146,fresh,11,confirmation,0.6609302380676397
+TPE,iaml_xgboost_1067,fresh,11,confirmation,0.6047810695793518
+TPE,iaml_super_41146,fresh,11,confirmation,0.1122727105582514
+TPE,mfh3_bad,fresh,12,confirmation,0.016359213034190107
+TPE,mfh6_moderate,fresh,12,confirmation,0.7028976239201651
+TPE,iaml_ranger_41146,fresh,12,confirmation,0.058207990415360206
+TPE,iaml_xgboost_1067,fresh,12,confirmation,0.5460165121043287
+TPE,iaml_super_41146,fresh,12,confirmation,0.08906461783143875
+TPE,mfh3_bad,fresh,13,confirmation,0.02616289796237264
+TPE,mfh6_moderate,fresh,13,confirmation,0.8101923215907101
+TPE,iaml_ranger_41146,fresh,13,confirmation,0.1677830273688526
+TPE,iaml_xgboost_1067,fresh,13,confirmation,0.843130491571807
+TPE,iaml_super_41146,fresh,13,confirmation,0.06210148808698397
+TPE,mfh3_bad,fresh,14,confirmation,0.36269594549095663
+TPE,mfh6_moderate,fresh,14,confirmation,0.9143535293614762
+TPE,iaml_ranger_41146,fresh,14,confirmation,0.582952658070838
+TPE,iaml_xgboost_1067,fresh,14,confirmation,0.799189850479854
+TPE,iaml_super_41146,fresh,14,confirmation,0.022451083343828476
+TPE,mfh3_bad,fresh,15,confirmation,0.2104754856196704
+TPE,mfh6_moderate,fresh,15,confirmation,1.0232714149088107
+TPE,iaml_ranger_41146,fresh,15,confirmation,0.36612576794306806
+TPE,iaml_xgboost_1067,fresh,15,confirmation,0.8932624457880982
+TPE,iaml_super_41146,fresh,15,confirmation,0.023575212806226147
+TPE,mfh3_bad,fresh,16,confirmation,0.1661329139055127
+TPE,mfh6_moderate,fresh,16,confirmation,0.11387166147632288
+TPE,iaml_ranger_41146,fresh,16,confirmation,0.5218983814920333
+TPE,iaml_xgboost_1067,fresh,16,confirmation,0.5923881180221501
+TPE,iaml_super_41146,fresh,16,confirmation,0.05389520238683766
+TPE,mfh3_bad,fresh,17,confirmation,0.7699995025252495
+TPE,mfh6_moderate,fresh,17,confirmation,1.0094879098211824
+TPE,iaml_ranger_41146,fresh,17,confirmation,0.5273011639821276
+TPE,iaml_xgboost_1067,fresh,17,confirmation,0.8086529957430704
+TPE,iaml_super_41146,fresh,17,confirmation,0.022800999344540215
+TPE,mfh3_bad,fresh,18,confirmation,0.43982261372714393
+TPE,mfh6_moderate,fresh,18,confirmation,1.0286532842364147
+TPE,iaml_ranger_41146,fresh,18,confirmation,0.17589248923970194
+TPE,iaml_xgboost_1067,fresh,18,confirmation,0.5772260477848842
+TPE,iaml_super_41146,fresh,18,confirmation,0.026073155273213838
+TPE,mfh3_bad,fresh,19,confirmation,0.30337864587462393
+TPE,mfh6_moderate,fresh,19,confirmation,0.9675910624448295
+TPE,iaml_ranger_41146,fresh,19,confirmation,0.3869172368687135
+TPE,iaml_xgboost_1067,fresh,19,confirmation,0.5869595870651005
+TPE,iaml_super_41146,fresh,19,confirmation,0.01944892673028292
+TPE,mfh3_bad,fresh,20,confirmation,0.08623800775006395
+TPE,mfh6_moderate,fresh,20,confirmation,1.0229903344717777
+TPE,iaml_ranger_41146,fresh,20,confirmation,0.5040350590705917
+TPE,iaml_xgboost_1067,fresh,20,confirmation,0.8789302722235339
+TPE,iaml_super_41146,fresh,20,confirmation,0.01497272465362795
+TPE,mfh3_bad,fresh,21,confirmation,0.002182446421349972
+TPE,mfh6_moderate,fresh,21,confirmation,0.9344861139536673
+TPE,iaml_ranger_41146,fresh,21,confirmation,0.47174316413273365
+TPE,iaml_xgboost_1067,fresh,21,confirmation,0.871860017211
+TPE,iaml_super_41146,fresh,21,confirmation,0.027472430314281468
+TPE,mfh3_bad,fresh,22,confirmation,0.24394866239346805
+TPE,mfh6_moderate,fresh,22,confirmation,0.893240270516042
+TPE,iaml_ranger_41146,fresh,22,confirmation,0.29262618126375495
+TPE,iaml_xgboost_1067,fresh,22,confirmation,0.7648194797270649
+TPE,iaml_super_41146,fresh,22,confirmation,0.01972966737454784
+TPE,mfh3_bad,fresh,23,confirmation,0.03552011201200915
+TPE,mfh6_moderate,fresh,23,confirmation,0.48719632781684374
+TPE,iaml_ranger_41146,fresh,23,confirmation,0.18999700479993548
+TPE,iaml_xgboost_1067,fresh,23,confirmation,0.8805539269890994
+TPE,iaml_super_41146,fresh,23,confirmation,0.022926334797894767
+TPE,mfh3_bad,fresh,24,confirmation,0.03021476048901562
+TPE,mfh6_moderate,fresh,24,confirmation,0.7893041426132719
+TPE,iaml_ranger_41146,fresh,24,confirmation,0.5804731570000963
+TPE,iaml_xgboost_1067,fresh,24,confirmation,0.9063891395823619
+TPE,iaml_super_41146,fresh,24,confirmation,0.009717970695440687
+TPE,mfh3_bad,fresh,25,confirmation,0.2823235115221961
+TPE,mfh6_moderate,fresh,25,confirmation,0.7767526863249447
+TPE,iaml_ranger_41146,fresh,25,confirmation,0.5160302430596397
+TPE,iaml_xgboost_1067,fresh,25,confirmation,0.868335215013258
+TPE,iaml_super_41146,fresh,25,confirmation,0.043681484943574406
+TPE,mfh3_bad,fresh,26,confirmation,0.1568226619799511
+TPE,mfh6_moderate,fresh,26,confirmation,0.16941829785798224
+TPE,iaml_ranger_41146,fresh,26,confirmation,0.07140717714239342
+TPE,iaml_xgboost_1067,fresh,26,confirmation,0.45910193693108137
+TPE,iaml_super_41146,fresh,26,confirmation,0.014779769690943896
+TPE,mfh3_bad,fresh,27,confirmation,0.8381577770562298
+TPE,mfh6_moderate,fresh,27,confirmation,1.0149076893574154
+TPE,iaml_ranger_41146,fresh,27,confirmation,0.5856149171116463
+TPE,iaml_xgboost_1067,fresh,27,confirmation,0.5683824210331715
+TPE,iaml_super_41146,fresh,27,confirmation,0.015644491566666
+TPE,mfh3_bad,fresh,28,confirmation,0.09227499567049056
+TPE,mfh6_moderate,fresh,28,confirmation,0.7114005356788663
+TPE,iaml_ranger_41146,fresh,28,confirmation,0.6037066869956711
+TPE,iaml_xgboost_1067,fresh,28,confirmation,0.8435802878244298
+TPE,iaml_super_41146,fresh,28,confirmation,0.014287254317902771
+TPE,mfh3_bad,fresh,29,confirmation,0.19105885643266882
+TPE,mfh6_moderate,fresh,29,confirmation,0.9926014324066441
+TPE,iaml_ranger_41146,fresh,29,confirmation,0.1025253174785158
+TPE,iaml_xgboost_1067,fresh,29,confirmation,0.5845066809586162
+TPE,iaml_super_41146,fresh,29,confirmation,0.021038763123084888
+TPE,iaml_ranger_40981,holdout,10,confirmation,0.20869840660823744
+TPE,iaml_ranger_1489,holdout,10,confirmation,0.08681390447133137
+TPE,iaml_ranger_1067,holdout,10,confirmation,0.6820369537860184
+TPE,iaml_xgboost_1489,holdout,10,confirmation,0.1449362449316317
+TPE,iaml_xgboost_41146,holdout,10,confirmation,0.17427100228025033
+TPE,iaml_super_40981,holdout,10,confirmation,0.25695882310180934
+TPE,iaml_super_1067,holdout,10,confirmation,0.539136222880351
+TPE,iaml_ranger_40981,holdout,11,confirmation,0.32940179214747684
+TPE,iaml_ranger_1489,holdout,11,confirmation,0.0893804341029408
+TPE,iaml_ranger_1067,holdout,11,confirmation,1.1489487007200994
+TPE,iaml_xgboost_1489,holdout,11,confirmation,0.06775181286216989
+TPE,iaml_xgboost_41146,holdout,11,confirmation,0.6383561126692577
+TPE,iaml_super_40981,holdout,11,confirmation,0.5515975297455471
+TPE,iaml_super_1067,holdout,11,confirmation,0.9389008402388567
+TPE,iaml_ranger_40981,holdout,12,confirmation,0.2852856081679457
+TPE,iaml_ranger_1489,holdout,12,confirmation,0.1000777236664481
+TPE,iaml_ranger_1067,holdout,12,confirmation,1.0373276099598348
+TPE,iaml_xgboost_1489,holdout,12,confirmation,0.12472392964558025
+TPE,iaml_xgboost_41146,holdout,12,confirmation,0.6475384006404162
+TPE,iaml_super_40981,holdout,12,confirmation,0.5398020459560889
+TPE,iaml_super_1067,holdout,12,confirmation,0.6294839267741331
+TPE,iaml_ranger_40981,holdout,13,confirmation,0.460830401816686
+TPE,iaml_ranger_1489,holdout,13,confirmation,0.05658232418566531
+TPE,iaml_ranger_1067,holdout,13,confirmation,1.0827778341736363
+TPE,iaml_xgboost_1489,holdout,13,confirmation,0.09551765193645677
+TPE,iaml_xgboost_41146,holdout,13,confirmation,0.14797941330152317
+TPE,iaml_super_40981,holdout,13,confirmation,0.6213768801114367
+TPE,iaml_super_1067,holdout,13,confirmation,0.7837277278822324
+TPE,iaml_ranger_40981,holdout,14,confirmation,0.34012077030665544
+TPE,iaml_ranger_1489,holdout,14,confirmation,0.10578780651871804
+TPE,iaml_ranger_1067,holdout,14,confirmation,0.8095213925586516
+TPE,iaml_xgboost_1489,holdout,14,confirmation,0.10392244760777997
+TPE,iaml_xgboost_41146,holdout,14,confirmation,0.07224125414397106
+TPE,iaml_super_40981,holdout,14,confirmation,0.6582874579839202
+TPE,iaml_super_1067,holdout,14,confirmation,0.8068267397253236
+TPE,iaml_ranger_40981,holdout,15,confirmation,0.157262837143004
+TPE,iaml_ranger_1489,holdout,15,confirmation,0.17382341771146076
+TPE,iaml_ranger_1067,holdout,15,confirmation,0.8093054770041918
+TPE,iaml_xgboost_1489,holdout,15,confirmation,0.11062296902816356
+TPE,iaml_xgboost_41146,holdout,15,confirmation,0.09495538063878602
+TPE,iaml_super_40981,holdout,15,confirmation,0.3864811427568986
+TPE,iaml_super_1067,holdout,15,confirmation,0.3856474469665549
+TPE,iaml_ranger_40981,holdout,16,confirmation,0.9861745436537607
+TPE,iaml_ranger_1489,holdout,16,confirmation,0.09469722005332985
+TPE,iaml_ranger_1067,holdout,16,confirmation,0.5334741618367678
+TPE,iaml_xgboost_1489,holdout,16,confirmation,0.11461236951353498
+TPE,iaml_xgboost_41146,holdout,16,confirmation,0.6437026014060597
+TPE,iaml_super_40981,holdout,16,confirmation,0.33865865601655776
+TPE,iaml_super_1067,holdout,16,confirmation,0.5830865352768486
+TPE,iaml_ranger_40981,holdout,17,confirmation,0.534121515361743
+TPE,iaml_ranger_1489,holdout,17,confirmation,0.11161715576532723
+TPE,iaml_ranger_1067,holdout,17,confirmation,0.9056102595337233
+TPE,iaml_xgboost_1489,holdout,17,confirmation,0.015721116426044165
+TPE,iaml_xgboost_41146,holdout,17,confirmation,0.0747100246979727
+TPE,iaml_super_40981,holdout,17,confirmation,0.538356244854866
+TPE,iaml_super_1067,holdout,17,confirmation,0.6878993385490534
+TPE,iaml_ranger_40981,holdout,18,confirmation,0.3404348534092968
+TPE,iaml_ranger_1489,holdout,18,confirmation,0.08033430830763966
+TPE,iaml_ranger_1067,holdout,18,confirmation,1.040153847889108
+TPE,iaml_xgboost_1489,holdout,18,confirmation,0.08910569940221881
+TPE,iaml_xgboost_41146,holdout,18,confirmation,0.15707371987861415
+TPE,iaml_super_40981,holdout,18,confirmation,0.2210257033393177
+TPE,iaml_super_1067,holdout,18,confirmation,0.5573783775962037
+TPE,iaml_ranger_40981,holdout,19,confirmation,0.196131513376416
+TPE,iaml_ranger_1489,holdout,19,confirmation,0.1348856876910696
+TPE,iaml_ranger_1067,holdout,19,confirmation,1.2012961378508074
+TPE,iaml_xgboost_1489,holdout,19,confirmation,0.09394843991100581
+TPE,iaml_xgboost_41146,holdout,19,confirmation,0.09498539224537998
+TPE,iaml_super_40981,holdout,19,confirmation,0.30785638661848047
+TPE,iaml_super_1067,holdout,19,confirmation,0.8695787229527027
+TPE,iaml_ranger_40981,holdout,20,confirmation,0.3738963035006442
+TPE,iaml_ranger_1489,holdout,20,confirmation,0.16973108027281872
+TPE,iaml_ranger_1067,holdout,20,confirmation,1.1283029843074557
+TPE,iaml_xgboost_1489,holdout,20,confirmation,0.19371476959882677
+TPE,iaml_xgboost_41146,holdout,20,confirmation,0.18659124065454372
+TPE,iaml_super_40981,holdout,20,confirmation,0.5248413575294452
+TPE,iaml_super_1067,holdout,20,confirmation,0.6828103143901765
+TPE,iaml_ranger_40981,holdout,21,confirmation,0.8108287287887961
+TPE,iaml_ranger_1489,holdout,21,confirmation,0.16023714852616905
+TPE,iaml_ranger_1067,holdout,21,confirmation,1.0258212444792534
+TPE,iaml_xgboost_1489,holdout,21,confirmation,0.17041261045610387
+TPE,iaml_xgboost_41146,holdout,21,confirmation,0.01325051920079408
+TPE,iaml_super_40981,holdout,21,confirmation,0.5226745335413785
+TPE,iaml_super_1067,holdout,21,confirmation,0.800769816999644
+TPE,iaml_ranger_40981,holdout,22,confirmation,0.20185014577649718
+TPE,iaml_ranger_1489,holdout,22,confirmation,0.09322829771209043
+TPE,iaml_ranger_1067,holdout,22,confirmation,0.9220891280073131
+TPE,iaml_xgboost_1489,holdout,22,confirmation,0.16194429333185553
+TPE,iaml_xgboost_41146,holdout,22,confirmation,0.6564008280676129
+TPE,iaml_super_40981,holdout,22,confirmation,0.5370252494811613
+TPE,iaml_super_1067,holdout,22,confirmation,0.9509342954438035
+TPE,iaml_ranger_40981,holdout,23,confirmation,0.29127014046742217
+TPE,iaml_ranger_1489,holdout,23,confirmation,0.17337902785858025
+TPE,iaml_ranger_1067,holdout,23,confirmation,0.4467897063065095
+TPE,iaml_xgboost_1489,holdout,23,confirmation,0.21998559645779053
+TPE,iaml_xgboost_41146,holdout,23,confirmation,0.027414733866550082
+TPE,iaml_super_40981,holdout,23,confirmation,0.3043478377494644
+TPE,iaml_super_1067,holdout,23,confirmation,0.6091644880909897
+TPE,iaml_ranger_40981,holdout,24,confirmation,0.27072268112757664
+TPE,iaml_ranger_1489,holdout,24,confirmation,0.19815168279238446
+TPE,iaml_ranger_1067,holdout,24,confirmation,1.200699147455827
+TPE,iaml_xgboost_1489,holdout,24,confirmation,0.19796399604048204
+TPE,iaml_xgboost_41146,holdout,24,confirmation,0.05334128693560016
+TPE,iaml_super_40981,holdout,24,confirmation,0.5672835328619324
+TPE,iaml_super_1067,holdout,24,confirmation,0.5802600142129962
+TPE,iaml_ranger_40981,holdout,25,confirmation,0.21908188690777639
+TPE,iaml_ranger_1489,holdout,25,confirmation,0.10416055543978789
+TPE,iaml_ranger_1067,holdout,25,confirmation,1.2248865234856556
+TPE,iaml_xgboost_1489,holdout,25,confirmation,0.8619870869538627
+TPE,iaml_xgboost_41146,holdout,25,confirmation,0.04904946923683961
+TPE,iaml_super_40981,holdout,25,confirmation,0.5225629466660336
+TPE,iaml_super_1067,holdout,25,confirmation,0.3767845830801045
+TPE,iaml_ranger_40981,holdout,26,confirmation,0.32731206877706176
+TPE,iaml_ranger_1489,holdout,26,confirmation,0.15883847899255413
+TPE,iaml_ranger_1067,holdout,26,confirmation,0.88260961339837
+TPE,iaml_xgboost_1489,holdout,26,confirmation,0.0819313628120428
+TPE,iaml_xgboost_41146,holdout,26,confirmation,0.1446781365761875
+TPE,iaml_super_40981,holdout,26,confirmation,0.5918498126493916
+TPE,iaml_super_1067,holdout,26,confirmation,0.4317830878215213
+TPE,iaml_ranger_40981,holdout,27,confirmation,0.05321254815531953
+TPE,iaml_ranger_1489,holdout,27,confirmation,0.19108689410852253
+TPE,iaml_ranger_1067,holdout,27,confirmation,0.5089774142662205
+TPE,iaml_xgboost_1489,holdout,27,confirmation,0.11048102707056406
+TPE,iaml_xgboost_41146,holdout,27,confirmation,0.7410337166184061
+TPE,iaml_super_40981,holdout,27,confirmation,0.5626510681090343
+TPE,iaml_super_1067,holdout,27,confirmation,0.7396410736278197
+TPE,iaml_ranger_40981,holdout,28,confirmation,0.3769443372467321
+TPE,iaml_ranger_1489,holdout,28,confirmation,0.06555715749119953
+TPE,iaml_ranger_1067,holdout,28,confirmation,1.0252685651122404
+TPE,iaml_xgboost_1489,holdout,28,confirmation,0.4311848464572524
+TPE,iaml_xgboost_41146,holdout,28,confirmation,0.22122115963584238
+TPE,iaml_super_40981,holdout,28,confirmation,0.5233794621673551
+TPE,iaml_super_1067,holdout,28,confirmation,0.7583469192849779
+TPE,iaml_ranger_40981,holdout,29,confirmation,0.33498390547169404
+TPE,iaml_ranger_1489,holdout,29,confirmation,0.119410910157056
+TPE,iaml_ranger_1067,holdout,29,confirmation,0.9929738822744654
+TPE,iaml_xgboost_1489,holdout,29,confirmation,0.06929228195775904
+TPE,iaml_xgboost_41146,holdout,29,confirmation,0.04195464646011522
+TPE,iaml_super_40981,holdout,29,confirmation,0.28027457881989903
+TPE,iaml_super_1067,holdout,29,confirmation,0.7792181566194946
+RS,mfh3_good,development,0,proto_raw.pkl,0.1466187211626302
+HB,mfh3_good,development,0,proto_raw.pkl,0.08391330074146422
+DEHB,mfh3_good,development,0,proto_raw.pkl,0.06174666935876224
+RS,mfh3_terrible,development,0,proto_raw.pkl,0.07428726046157097
+HB,mfh3_terrible,development,0,proto_raw.pkl,0.06881218018930332
+DEHB,mfh3_terrible,development,0,proto_raw.pkl,0.027811541359929425
+RS,mfh6_good,development,0,proto_raw.pkl,0.332726504870432
+HB,mfh6_good,development,0,proto_raw.pkl,0.332726504870432
+DEHB,mfh6_good,development,0,proto_raw.pkl,0.49586175790725884
+RS,mfh6_terrible,development,0,proto_raw.pkl,0.6003323610226865
+HB,mfh6_terrible,development,0,proto_raw.pkl,0.3036276832662619
+DEHB,mfh6_terrible,development,0,proto_raw.pkl,0.4203193686334431
+RS,iaml_xgboost_40981,development,0,proto_raw.pkl,0.06063278827100958
+HB,iaml_xgboost_40981,development,0,proto_raw.pkl,0.08191971461999405
+DEHB,iaml_xgboost_40981,development,0,proto_raw.pkl,0.09496019508915694
+RS,iaml_super_1489,development,0,proto_raw.pkl,0.08275536358131362
+HB,iaml_super_1489,development,0,proto_raw.pkl,0.0813174731271568
+DEHB,iaml_super_1489,development,0,proto_raw.pkl,0.06490771402120224
+RS,nb301_cifar10,development,0,proto_raw.pkl,0.7340368763081782
+HB,nb301_cifar10,development,0,proto_raw.pkl,0.5974356662662433
+DEHB,nb301_cifar10,development,0,proto_raw.pkl,0.5670847151187015
+RS,mfh3_good,development,1,proto_raw.pkl,0.3069752373448098
+HB,mfh3_good,development,1,proto_raw.pkl,0.11566258848454959
+DEHB,mfh3_good,development,1,proto_raw.pkl,0.04846822966071445
+RS,mfh3_terrible,development,1,proto_raw.pkl,0.19718478654360827
+HB,mfh3_terrible,development,1,proto_raw.pkl,0.1446526348598762
+DEHB,mfh3_terrible,development,1,proto_raw.pkl,0.3969609616810762
+RS,mfh6_good,development,1,proto_raw.pkl,0.4614439636263993
+HB,mfh6_good,development,1,proto_raw.pkl,0.4614439636263993
+DEHB,mfh6_good,development,1,proto_raw.pkl,0.5363025117994967
+RS,mfh6_terrible,development,1,proto_raw.pkl,0.49641801876445574
+HB,mfh6_terrible,development,1,proto_raw.pkl,0.4969029839093719
+DEHB,mfh6_terrible,development,1,proto_raw.pkl,0.9070950873008444
+RS,iaml_xgboost_40981,development,1,proto_raw.pkl,0.1007837977065218
+HB,iaml_xgboost_40981,development,1,proto_raw.pkl,0.0613890910193366
+DEHB,iaml_xgboost_40981,development,1,proto_raw.pkl,0.08196309816271762
+RS,iaml_super_1489,development,1,proto_raw.pkl,0.19902208434962027
+HB,iaml_super_1489,development,1,proto_raw.pkl,0.0379058009042232
+DEHB,iaml_super_1489,development,1,proto_raw.pkl,0.1358656100058897
+RS,nb301_cifar10,development,1,proto_raw.pkl,0.5791364014044869
+HB,nb301_cifar10,development,1,proto_raw.pkl,0.5155056420702779
+DEHB,nb301_cifar10,development,1,proto_raw.pkl,0.5394676887614248
+RS,mfh3_good,development,2,proto_raw.pkl,0.08794216767965606
+HB,mfh3_good,development,2,proto_raw.pkl,0.08794216767965606
+DEHB,mfh3_good,development,2,proto_raw.pkl,0.017235230783738016
+RS,mfh3_terrible,development,2,proto_raw.pkl,0.08980516213895345
+HB,mfh3_terrible,development,2,proto_raw.pkl,0.08980516213895345
+DEHB,mfh3_terrible,development,2,proto_raw.pkl,0.02640207903855482
+RS,mfh6_good,development,2,proto_raw.pkl,0.6870961110454742
+HB,mfh6_good,development,2,proto_raw.pkl,0.2515903130581568
+DEHB,mfh6_good,development,2,proto_raw.pkl,0.10006049714153546
+RS,mfh6_terrible,development,2,proto_raw.pkl,0.5857578003062976
+HB,mfh6_terrible,development,2,proto_raw.pkl,0.5857578003062976
+DEHB,mfh6_terrible,development,2,proto_raw.pkl,0.3772715795540027
+RS,iaml_xgboost_40981,development,2,proto_raw.pkl,0.04707772794568304
+HB,iaml_xgboost_40981,development,2,proto_raw.pkl,0.0617125791296684
+DEHB,iaml_xgboost_40981,development,2,proto_raw.pkl,0.0934240093610461
+RS,iaml_super_1489,development,2,proto_raw.pkl,0.22990710466505532
+HB,iaml_super_1489,development,2,proto_raw.pkl,0.03032821371224798
+DEHB,iaml_super_1489,development,2,proto_raw.pkl,0.061980571397891954
+RS,nb301_cifar10,development,2,proto_raw.pkl,0.5036318314615776
+HB,nb301_cifar10,development,2,proto_raw.pkl,0.5036318314615776
+DEHB,nb301_cifar10,development,2,proto_raw.pkl,0.3805516095312123
+RS,mfh3_good,development,3,proto_raw.pkl,0.1531060513786975
+HB,mfh3_good,development,3,proto_raw.pkl,0.07018939343807384
+DEHB,mfh3_good,development,3,proto_raw.pkl,0.04283541780834437
+RS,mfh3_terrible,development,3,proto_raw.pkl,0.2476515505763983
+HB,mfh3_terrible,development,3,proto_raw.pkl,0.25137838411018976
+DEHB,mfh3_terrible,development,3,proto_raw.pkl,0.1046355592400865
+RS,mfh6_good,development,3,proto_raw.pkl,0.46257305112338365
+HB,mfh6_good,development,3,proto_raw.pkl,0.32623409492276667
+DEHB,mfh6_good,development,3,proto_raw.pkl,0.44328368086780173
+RS,mfh6_terrible,development,3,proto_raw.pkl,0.4259428713117717
+HB,mfh6_terrible,development,3,proto_raw.pkl,0.428517044493782
+DEHB,mfh6_terrible,development,3,proto_raw.pkl,0.5949576642606451
+RS,iaml_xgboost_40981,development,3,proto_raw.pkl,0.0799614325409138
+HB,iaml_xgboost_40981,development,3,proto_raw.pkl,0.0799614325409138
+DEHB,iaml_xgboost_40981,development,3,proto_raw.pkl,0.06771226789102895
+RS,iaml_super_1489,development,3,proto_raw.pkl,0.15501996621339958
+HB,iaml_super_1489,development,3,proto_raw.pkl,0.11978445184435402
+DEHB,iaml_super_1489,development,3,proto_raw.pkl,0.259287098445584
+RS,nb301_cifar10,development,3,proto_raw.pkl,0.6484080126900894
+HB,nb301_cifar10,development,3,proto_raw.pkl,0.5962685094261926
+DEHB,nb301_cifar10,development,3,proto_raw.pkl,0.6321823396255839
+RS,mfh3_good,development,4,proto_raw.pkl,0.12362781029978331
+HB,mfh3_good,development,4,proto_raw.pkl,0.0712476402097052
+DEHB,mfh3_good,development,4,proto_raw.pkl,0.03353695574096387
+RS,mfh3_terrible,development,4,proto_raw.pkl,0.02812389362712233
+HB,mfh3_terrible,development,4,proto_raw.pkl,0.11637350648829342
+DEHB,mfh3_terrible,development,4,proto_raw.pkl,0.08521039397199916
+RS,mfh6_good,development,4,proto_raw.pkl,0.6578175991034698
+HB,mfh6_good,development,4,proto_raw.pkl,0.4851343048015961
+DEHB,mfh6_good,development,4,proto_raw.pkl,0.5851605089137548
+RS,mfh6_terrible,development,4,proto_raw.pkl,0.5653408568472156
+HB,mfh6_terrible,development,4,proto_raw.pkl,0.44022450359236137
+DEHB,mfh6_terrible,development,4,proto_raw.pkl,0.5464262986328634
+RS,iaml_xgboost_40981,development,4,proto_raw.pkl,0.09393062706113342
+HB,iaml_xgboost_40981,development,4,proto_raw.pkl,0.06894538129361909
+DEHB,iaml_xgboost_40981,development,4,proto_raw.pkl,0.07312408412875403
+RS,iaml_super_1489,development,4,proto_raw.pkl,0.060577413056281434
+HB,iaml_super_1489,development,4,proto_raw.pkl,0.060577413056281434
+DEHB,iaml_super_1489,development,4,proto_raw.pkl,0.21670263016168057
+RS,nb301_cifar10,development,4,proto_raw.pkl,0.6057787665174623
+HB,nb301_cifar10,development,4,proto_raw.pkl,0.526178182695377
+DEHB,nb301_cifar10,development,4,proto_raw.pkl,0.5316655255007932
+RS,mfh3_good,development,5,proto_raw.pkl,0.3537672220902465
+HB,mfh3_good,development,5,proto_raw.pkl,0.17308003693259108
+DEHB,mfh3_good,development,5,proto_raw.pkl,0.04038415522018781
+RS,mfh3_terrible,development,5,proto_raw.pkl,0.03746794749317483
+HB,mfh3_terrible,development,5,proto_raw.pkl,0.07988756375961013
+DEHB,mfh3_terrible,development,5,proto_raw.pkl,0.3688156468603094
+RS,mfh6_good,development,5,proto_raw.pkl,0.10881313291683835
+HB,mfh6_good,development,5,proto_raw.pkl,0.10881313291683835
+DEHB,mfh6_good,development,5,proto_raw.pkl,0.48247708596592276
+RS,mfh6_terrible,development,5,proto_raw.pkl,0.24283061875038603
+HB,mfh6_terrible,development,5,proto_raw.pkl,0.35487233527874784
+DEHB,mfh6_terrible,development,5,proto_raw.pkl,0.5381572085137167
+RS,iaml_xgboost_40981,development,5,proto_raw.pkl,0.08493492187874467
+HB,iaml_xgboost_40981,development,5,proto_raw.pkl,0.08489551941405925
+DEHB,iaml_xgboost_40981,development,5,proto_raw.pkl,0.08351061465139863
+RS,iaml_super_1489,development,5,proto_raw.pkl,0.13248690240632768
+HB,iaml_super_1489,development,5,proto_raw.pkl,0.11128325653228646
+DEHB,iaml_super_1489,development,5,proto_raw.pkl,0.07994942700329144
+RS,nb301_cifar10,development,5,proto_raw.pkl,0.4512998326019313
+HB,nb301_cifar10,development,5,proto_raw.pkl,0.4512998326019313
+DEHB,nb301_cifar10,development,5,proto_raw.pkl,0.5612586775308906
+RS,mfh3_good,development,6,proto_raw.pkl,0.15945020389632714
+HB,mfh3_good,development,6,proto_raw.pkl,0.019623506353190934
+DEHB,mfh3_good,development,6,proto_raw.pkl,0.10616509040435669
+RS,mfh3_terrible,development,6,proto_raw.pkl,0.23418997474086906
+HB,mfh3_terrible,development,6,proto_raw.pkl,0.12123853102823315
+DEHB,mfh3_terrible,development,6,proto_raw.pkl,0.08040350385552984
+RS,mfh6_good,development,6,proto_raw.pkl,0.5258192985594332
+HB,mfh6_good,development,6,proto_raw.pkl,0.41411594034918237
+DEHB,mfh6_good,development,6,proto_raw.pkl,0.19483438695276253
+RS,mfh6_terrible,development,6,proto_raw.pkl,0.42818227074780624
+HB,mfh6_terrible,development,6,proto_raw.pkl,0.42818227074780624
+DEHB,mfh6_terrible,development,6,proto_raw.pkl,0.5928966283681308
+RS,iaml_xgboost_40981,development,6,proto_raw.pkl,0.06699659255447601
+HB,iaml_xgboost_40981,development,6,proto_raw.pkl,0.04948444273813898
+DEHB,iaml_xgboost_40981,development,6,proto_raw.pkl,0.07691641823633898
+RS,iaml_super_1489,development,6,proto_raw.pkl,0.14681696342984168
+HB,iaml_super_1489,development,6,proto_raw.pkl,0.14681696342984168
+DEHB,iaml_super_1489,development,6,proto_raw.pkl,0.030186909604569878
+RS,nb301_cifar10,development,6,proto_raw.pkl,0.7363224569260647
+HB,nb301_cifar10,development,6,proto_raw.pkl,0.47325407712981754
+DEHB,nb301_cifar10,development,6,proto_raw.pkl,0.5407152551541305
+RS,mfh3_good,development,7,proto_raw.pkl,0.09721626495149903
+HB,mfh3_good,development,7,proto_raw.pkl,0.09721626495149903
+DEHB,mfh3_good,development,7,proto_raw.pkl,0.047954931999943134
+RS,mfh3_terrible,development,7,proto_raw.pkl,0.014689173634582754
+HB,mfh3_terrible,development,7,proto_raw.pkl,0.09393694969359362
+DEHB,mfh3_terrible,development,7,proto_raw.pkl,0.1426571930327923
+RS,mfh6_good,development,7,proto_raw.pkl,0.3776770272598239
+HB,mfh6_good,development,7,proto_raw.pkl,0.2878135084535943
+DEHB,mfh6_good,development,7,proto_raw.pkl,0.5156512649272897
+RS,mfh6_terrible,development,7,proto_raw.pkl,0.5251339527550832
+HB,mfh6_terrible,development,7,proto_raw.pkl,0.7638430629732321
+DEHB,mfh6_terrible,development,7,proto_raw.pkl,0.6229838134165108
+RS,iaml_xgboost_40981,development,7,proto_raw.pkl,0.07228121845282796
+HB,iaml_xgboost_40981,development,7,proto_raw.pkl,0.07228121845282796
+DEHB,iaml_xgboost_40981,development,7,proto_raw.pkl,0.08832863778789299
+RS,iaml_super_1489,development,7,proto_raw.pkl,0.18370460504575442
+HB,iaml_super_1489,development,7,proto_raw.pkl,0.12431701628822091
+DEHB,iaml_super_1489,development,7,proto_raw.pkl,0.03132945831920851
+RS,nb301_cifar10,development,7,proto_raw.pkl,0.6583056976259689
+HB,nb301_cifar10,development,7,proto_raw.pkl,0.6880231189647148
+DEHB,nb301_cifar10,development,7,proto_raw.pkl,0.49312498324800985
+RS,mfh3_good,development,8,proto_raw.pkl,0.06076980506849494
+HB,mfh3_good,development,8,proto_raw.pkl,0.04753976808578705
+DEHB,mfh3_good,development,8,proto_raw.pkl,0.13466986086989333
+RS,mfh3_terrible,development,8,proto_raw.pkl,0.10952415395086036
+HB,mfh3_terrible,development,8,proto_raw.pkl,0.2217932661033584
+DEHB,mfh3_terrible,development,8,proto_raw.pkl,0.24161716029063285
+RS,mfh6_good,development,8,proto_raw.pkl,0.6451726982724653
+HB,mfh6_good,development,8,proto_raw.pkl,0.3294439876405796
+DEHB,mfh6_good,development,8,proto_raw.pkl,0.6662194401052502
+RS,mfh6_terrible,development,8,proto_raw.pkl,0.4638455580871282
+HB,mfh6_terrible,development,8,proto_raw.pkl,0.5858311956316394
+DEHB,mfh6_terrible,development,8,proto_raw.pkl,0.5313489268304725
+RS,iaml_xgboost_40981,development,8,proto_raw.pkl,0.08239581072178878
+HB,iaml_xgboost_40981,development,8,proto_raw.pkl,0.06365197660779837
+DEHB,iaml_xgboost_40981,development,8,proto_raw.pkl,0.09997533262800243
+RS,iaml_super_1489,development,8,proto_raw.pkl,0.1408536355042967
+HB,iaml_super_1489,development,8,proto_raw.pkl,0.13949266883976022
+DEHB,iaml_super_1489,development,8,proto_raw.pkl,0.1390652405436364
+RS,nb301_cifar10,development,8,proto_raw.pkl,0.6848579065738464
+HB,nb301_cifar10,development,8,proto_raw.pkl,0.6334104127934035
+DEHB,nb301_cifar10,development,8,proto_raw.pkl,0.49897538736692826
+RS,mfh3_good,development,9,proto_raw.pkl,0.23068868805739162
+HB,mfh3_good,development,9,proto_raw.pkl,0.019321829127784008
+DEHB,mfh3_good,development,9,proto_raw.pkl,0.0034464495165963216
+RS,mfh3_terrible,development,9,proto_raw.pkl,0.08550923826858896
+HB,mfh3_terrible,development,9,proto_raw.pkl,0.13912011354010392
+DEHB,mfh3_terrible,development,9,proto_raw.pkl,0.40005322831032
+RS,mfh6_good,development,9,proto_raw.pkl,0.6871781298667902
+HB,mfh6_good,development,9,proto_raw.pkl,0.580312120410924
+DEHB,mfh6_good,development,9,proto_raw.pkl,0.08879669773454342
+RS,mfh6_terrible,development,9,proto_raw.pkl,0.30822634812076305
+HB,mfh6_terrible,development,9,proto_raw.pkl,0.30822634812076305
+DEHB,mfh6_terrible,development,9,proto_raw.pkl,0.4040406401191764
+RS,iaml_xgboost_40981,development,9,proto_raw.pkl,0.05571891302482712
+HB,iaml_xgboost_40981,development,9,proto_raw.pkl,0.09345095819699674
+DEHB,iaml_xgboost_40981,development,9,proto_raw.pkl,0.08314905110239412
+RS,iaml_super_1489,development,9,proto_raw.pkl,0.07702803347111399
+HB,iaml_super_1489,development,9,proto_raw.pkl,0.07702803347111399
+DEHB,iaml_super_1489,development,9,proto_raw.pkl,0.06902648644295462
+RS,nb301_cifar10,development,9,proto_raw.pkl,0.6493412508315078
+HB,nb301_cifar10,development,9,proto_raw.pkl,0.6493412508315078
+DEHB,nb301_cifar10,development,9,proto_raw.pkl,0.5417410861137576
+TPE,mfh3_good,development,0,round2_raw.pkl,0.050175793079189984
+TPE,mfh3_terrible,development,0,round2_raw.pkl,1.1138291945017513
+TPE,mfh6_good,development,0,round2_raw.pkl,0.84782435726026
+TPE,mfh6_terrible,development,0,round2_raw.pkl,0.6914749865879658
+TPE,iaml_xgboost_40981,development,0,round2_raw.pkl,0.12772038418628057
+TPE,iaml_super_1489,development,0,round2_raw.pkl,0.03793098287364801
+TPE,nb301_cifar10,development,0,round2_raw.pkl,0.48080282846693095
+TPE,mfh3_good,development,1,round2_raw.pkl,0.06945156713210514
+TPE,mfh3_terrible,development,1,round2_raw.pkl,1.0057017923008365
+TPE,mfh6_good,development,1,round2_raw.pkl,0.6355307076557569
+TPE,mfh6_terrible,development,1,round2_raw.pkl,1.0184889124671779
+TPE,iaml_xgboost_40981,development,1,round2_raw.pkl,0.11105906220194592
+TPE,iaml_super_1489,development,1,round2_raw.pkl,0.068737986597016
+TPE,nb301_cifar10,development,1,round2_raw.pkl,0.34558076408568245
+TPE,mfh3_good,development,2,round2_raw.pkl,0.030663594996454928
+TPE,mfh3_terrible,development,2,round2_raw.pkl,0.052074623697924635
+TPE,mfh6_good,development,2,round2_raw.pkl,1.0155245596269507
+TPE,mfh6_terrible,development,2,round2_raw.pkl,0.7843451437125785
+TPE,iaml_xgboost_40981,development,2,round2_raw.pkl,0.18592068273650975
+TPE,iaml_super_1489,development,2,round2_raw.pkl,0.03589875042791575
+TPE,nb301_cifar10,development,2,round2_raw.pkl,0.44586122285873014
+TPE,mfh3_good,development,3,round2_raw.pkl,0.004613350332222375
+TPE,mfh3_terrible,development,3,round2_raw.pkl,0.23649665663930133
+TPE,mfh6_good,development,3,round2_raw.pkl,0.5059244393526622
+TPE,mfh6_terrible,development,3,round2_raw.pkl,0.7089732751149661
+TPE,iaml_xgboost_40981,development,3,round2_raw.pkl,0.07731146367243368
+TPE,iaml_super_1489,development,3,round2_raw.pkl,0.2006613830460257
+TPE,nb301_cifar10,development,3,round2_raw.pkl,0.5445334905786807
+TPE,mfh3_good,development,4,round2_raw.pkl,0.005609664599694195
+TPE,mfh3_terrible,development,4,round2_raw.pkl,0.054274383107825674
+TPE,mfh6_good,development,4,round2_raw.pkl,0.7595965927415665
+TPE,mfh6_terrible,development,4,round2_raw.pkl,0.545777325918456
+TPE,iaml_xgboost_40981,development,4,round2_raw.pkl,0.1009720312424801
+TPE,iaml_super_1489,development,4,round2_raw.pkl,0.03659405786293973
+TPE,nb301_cifar10,development,4,round2_raw.pkl,0.42454538144586124
+TPE,mfh3_good,development,5,round2_raw.pkl,0.018654882629875295
+TPE,mfh3_terrible,development,5,round2_raw.pkl,0.41648379927350865
+TPE,mfh6_good,development,5,round2_raw.pkl,0.8823176163266648
+TPE,mfh6_terrible,development,5,round2_raw.pkl,0.8116546645173004
+TPE,iaml_xgboost_40981,development,5,round2_raw.pkl,0.09221906974149527
+TPE,iaml_super_1489,development,5,round2_raw.pkl,0.026152282971216263
+TPE,nb301_cifar10,development,5,round2_raw.pkl,0.3932855586880085
+TPE,mfh3_good,development,6,round2_raw.pkl,0.00802111915390889
+TPE,mfh3_terrible,development,6,round2_raw.pkl,0.3596758402785129
+TPE,mfh6_good,development,6,round2_raw.pkl,0.9025971202239037
+TPE,mfh6_terrible,development,6,round2_raw.pkl,0.9773182872878067
+TPE,iaml_xgboost_40981,development,6,round2_raw.pkl,0.03402510008455754
+TPE,iaml_super_1489,development,6,round2_raw.pkl,0.022760794334342402
+TPE,nb301_cifar10,development,6,round2_raw.pkl,0.4275546480376414
+TPE,mfh3_good,development,7,round2_raw.pkl,0.004548653039027406
+TPE,mfh3_terrible,development,7,round2_raw.pkl,0.0007040019236426142
+TPE,mfh6_good,development,7,round2_raw.pkl,0.6650451945117867
+TPE,mfh6_terrible,development,7,round2_raw.pkl,0.5812280962743229
+TPE,iaml_xgboost_40981,development,7,round2_raw.pkl,0.13905880067574247
+TPE,iaml_super_1489,development,7,round2_raw.pkl,0.06103035591387906
+TPE,nb301_cifar10,development,7,round2_raw.pkl,0.43297376455595654
+TPE,mfh3_good,development,8,round2_raw.pkl,0.00606175738457898
+TPE,mfh3_terrible,development,8,round2_raw.pkl,0.23933796456910345
+TPE,mfh6_good,development,8,round2_raw.pkl,0.9136655008694332
+TPE,mfh6_terrible,development,8,round2_raw.pkl,0.09668073586769287
+TPE,iaml_xgboost_40981,development,8,round2_raw.pkl,0.10202895642215049
+TPE,iaml_super_1489,development,8,round2_raw.pkl,0.051099917540928866
+TPE,nb301_cifar10,development,8,round2_raw.pkl,0.31997397654477716
+TPE,mfh3_good,development,9,round2_raw.pkl,0.0014644383392512677
+TPE,mfh3_terrible,development,9,round2_raw.pkl,0.040625172958564985
+TPE,mfh6_good,development,9,round2_raw.pkl,1.0149649023996081
+TPE,mfh6_terrible,development,9,round2_raw.pkl,0.1587399576056276
+TPE,iaml_xgboost_40981,development,9,round2_raw.pkl,0.10480968839234568
+TPE,iaml_super_1489,development,9,round2_raw.pkl,0.07428871032919293
+TPE,nb301_cifar10,development,9,round2_raw.pkl,0.5536514465191192
+R2b core,mfh3_good,development,0,round2b_raw.pkl,0.0021862189810051124
+R2b core,mfh3_terrible,development,0,round2b_raw.pkl,0.12888780380146536
+R2b core,mfh6_good,development,0,round2b_raw.pkl,0.0517767917978692
+R2b core,mfh6_terrible,development,0,round2b_raw.pkl,0.3841427920149484
+R2b core,iaml_xgboost_40981,development,0,round2b_raw.pkl,0.087386551397785
+R2b core,iaml_super_1489,development,0,round2b_raw.pkl,0.013710917167713072
+R2b core,nb301_cifar10,development,0,round2b_raw.pkl,0.19837280305263902
+R2b core,mfh3_good,development,1,round2b_raw.pkl,0.07833447470266444
+R2b core,mfh3_terrible,development,1,round2b_raw.pkl,0.040479768619378846
+R2b core,mfh6_good,development,1,round2b_raw.pkl,0.04597311624970092
+R2b core,mfh6_terrible,development,1,round2b_raw.pkl,0.18397347585843765
+R2b core,iaml_xgboost_40981,development,1,round2b_raw.pkl,0.10611640069917981
+R2b core,iaml_super_1489,development,1,round2b_raw.pkl,0.020101530849932298
+R2b core,mfh3_good,development,2,round2b_raw.pkl,0.23707571168510821
+R2b core,mfh3_terrible,development,2,round2b_raw.pkl,0.02014998155176195
+R2b core,mfh6_good,development,2,round2b_raw.pkl,0.2835880488228212
+R2b core,mfh6_terrible,development,2,round2b_raw.pkl,0.27091402883163207
+R2b core,nb301_cifar10,development,1,round2b_raw.pkl,0.19412084337437469
+R2b core,iaml_xgboost_40981,development,2,round2b_raw.pkl,0.10172557785985761
+R2b core,iaml_super_1489,development,2,round2b_raw.pkl,0.07868947329535335
+R2b core,nb301_cifar10,development,2,round2b_raw.pkl,0.38419927923800984
+R2b core,mfh3_good,development,3,round2b_raw.pkl,0.005000536659998552
+R2b core,mfh3_terrible,development,3,round2b_raw.pkl,0.3909483200178563
+R2b core,mfh6_good,development,3,round2b_raw.pkl,0.2342653861874928
+R2b core,mfh6_terrible,development,3,round2b_raw.pkl,0.5022575822491684
+R2b core,iaml_xgboost_40981,development,3,round2b_raw.pkl,0.09366277196441185
+R2b core,iaml_super_1489,development,3,round2b_raw.pkl,0.03748606973837641
+R2b core,mfh3_good,development,4,round2b_raw.pkl,0.03473756450247317
+R2b core,mfh3_terrible,development,4,round2b_raw.pkl,0.023383126683918135
+R2b core,mfh6_good,development,4,round2b_raw.pkl,0.10282211350690494
+R2b core,mfh6_terrible,development,4,round2b_raw.pkl,0.15965083872463068
+R2b core,nb301_cifar10,development,3,round2b_raw.pkl,0.16778549655335417
+R2b core,iaml_xgboost_40981,development,4,round2b_raw.pkl,0.0931463546876152
+R2b core,iaml_super_1489,development,4,round2b_raw.pkl,0.02950523844355518
+R2b core,mfh3_good,development,5,round2b_raw.pkl,0.03804137902374545
+R2b core,mfh3_terrible,development,5,round2b_raw.pkl,0.2935541780525833
+R2b core,mfh6_good,development,5,round2b_raw.pkl,0.09223523517075898
+R2b core,mfh6_terrible,development,5,round2b_raw.pkl,0.3114853347507014
+R2b core,nb301_cifar10,development,4,round2b_raw.pkl,0.25847285202936654
+R2b core,iaml_xgboost_40981,development,5,round2b_raw.pkl,0.09125605717195591
+R2b core,iaml_super_1489,development,5,round2b_raw.pkl,0.013569565546885112
+R2b core,nb301_cifar10,development,5,round2b_raw.pkl,0.27385544311755144
+R2b core,mfh3_good,development,6,round2b_raw.pkl,0.06856409478530574
+R2b core,mfh3_terrible,development,6,round2b_raw.pkl,0.14381899348563235
+R2b core,mfh6_good,development,6,round2b_raw.pkl,0.13224681867722482
+R2b core,mfh6_terrible,development,6,round2b_raw.pkl,0.19243274907532668
+R2b core,iaml_xgboost_40981,development,6,round2b_raw.pkl,0.0812895814217996
+R2b core,iaml_super_1489,development,6,round2b_raw.pkl,0.029818492640569877
+R2b core,nb301_cifar10,development,6,round2b_raw.pkl,0.28822194985855226
+R2b core,mfh3_good,development,7,round2b_raw.pkl,0.01648404396224474
+R2b core,mfh3_terrible,development,7,round2b_raw.pkl,0.05787710343724714
+R2b core,mfh6_good,development,7,round2b_raw.pkl,0.1822689614342393
+R2b core,mfh6_terrible,development,7,round2b_raw.pkl,0.7395557835915275
+R2b core,iaml_xgboost_40981,development,7,round2b_raw.pkl,0.0754802698538025
+R2b core,iaml_super_1489,development,7,round2b_raw.pkl,0.016079732767040382
+R2b core,mfh3_good,development,8,round2b_raw.pkl,0.01319015360753823
+R2b core,mfh3_terrible,development,8,round2b_raw.pkl,0.09393394668244795
+R2b core,mfh6_good,development,8,round2b_raw.pkl,0.0657828355752823
+R2b core,mfh6_terrible,development,8,round2b_raw.pkl,0.6541958641991129
+R2b core,nb301_cifar10,development,7,round2b_raw.pkl,0.42476224357271825
+R2b core,iaml_xgboost_40981,development,8,round2b_raw.pkl,0.0783215346259626
+R2b core,nb301_cifar10,development,8,round2b_raw.pkl,0.4027592659826169
+R2b core,iaml_super_1489,development,8,round2b_raw.pkl,0.017474101175927143
+R2b core,mfh3_good,development,9,round2b_raw.pkl,0.012246742879734322
+R2b core,mfh3_terrible,development,9,round2b_raw.pkl,0.24219437182644368
+R2b core,mfh6_good,development,9,round2b_raw.pkl,0.1453648764604088
+R2b core,mfh6_terrible,development,9,round2b_raw.pkl,0.5123287257645573
+R2b core,iaml_xgboost_40981,development,9,round2b_raw.pkl,0.07768456213985643
+R2b core,iaml_super_1489,development,9,round2b_raw.pkl,0.03927137634429593
+R2b core,nb301_cifar10,development,9,round2b_raw.pkl,0.3874960708968589
+TPE,mfh3_bad,fresh,0,fresh_raw.pkl,0.627025531166299
+R2b core,mfh3_bad,fresh,0,fresh_raw.pkl,0.010553618779130724
+RS,mfh6_moderate,fresh,0,fresh_raw.pkl,0.4927645451718647
+HB,mfh6_moderate,fresh,0,fresh_raw.pkl,0.31507542670748784
+RS,mfh3_bad,fresh,0,fresh_raw.pkl,0.0388367280073399
+HB,mfh3_bad,fresh,0,fresh_raw.pkl,0.0388367280073399
+DEHB,mfh3_bad,fresh,0,fresh_raw.pkl,0.08527028354258452
+R2b core,mfh6_moderate,fresh,0,fresh_raw.pkl,0.07470530946370489
+RS,iaml_ranger_41146,fresh,0,fresh_raw.pkl,0.1941306347201227
+HB,iaml_ranger_41146,fresh,0,fresh_raw.pkl,0.11281877939674684
+DEHB,iaml_ranger_41146,fresh,0,fresh_raw.pkl,0.06987530999051562
+TPE,iaml_ranger_41146,fresh,0,fresh_raw.pkl,0.07836594068319372
+DEHB,mfh6_moderate,fresh,0,fresh_raw.pkl,0.3493742359088634
+TPE,mfh6_moderate,fresh,0,fresh_raw.pkl,0.9090029506606453
+R2b core,iaml_ranger_41146,fresh,0,fresh_raw.pkl,0.052615681141493155
+RS,iaml_xgboost_1067,fresh,0,fresh_raw.pkl,0.4397574714093839
+HB,iaml_xgboost_1067,fresh,0,fresh_raw.pkl,0.5289952410007694
+DEHB,iaml_xgboost_1067,fresh,0,fresh_raw.pkl,0.5012337130358007
+TPE,iaml_xgboost_1067,fresh,0,fresh_raw.pkl,0.7357995547856045
+R2b core,iaml_xgboost_1067,fresh,0,fresh_raw.pkl,0.8384092442487239
+RS,iaml_super_41146,fresh,0,fresh_raw.pkl,0.052722422781887
+HB,iaml_super_41146,fresh,0,fresh_raw.pkl,0.03594446667012009
+DEHB,iaml_super_41146,fresh,0,fresh_raw.pkl,0.008178759174225232
+TPE,iaml_super_41146,fresh,0,fresh_raw.pkl,0.04070859022388914
+R2b core,iaml_super_41146,fresh,0,fresh_raw.pkl,0.022523370394509926
+RS,mfh3_bad,fresh,1,fresh_raw.pkl,0.06478080801756476
+R2b core,mfh3_bad,fresh,1,fresh_raw.pkl,0.0025113604960389233
+HB,mfh3_bad,fresh,1,fresh_raw.pkl,0.04745304971431096
+DEHB,mfh3_bad,fresh,1,fresh_raw.pkl,0.2496187103115487
+TPE,mfh3_bad,fresh,1,fresh_raw.pkl,0.026944716542565552
+RS,mfh6_moderate,fresh,1,fresh_raw.pkl,0.3879588764293343
+HB,mfh6_moderate,fresh,1,fresh_raw.pkl,0.4673676171025414
+DEHB,mfh6_moderate,fresh,1,fresh_raw.pkl,0.30901890443149643
+R2b core,mfh6_moderate,fresh,1,fresh_raw.pkl,0.30605807193445567
+RS,iaml_ranger_41146,fresh,1,fresh_raw.pkl,0.16485847679693014
+HB,iaml_ranger_41146,fresh,1,fresh_raw.pkl,0.18468475519316127
+TPE,mfh6_moderate,fresh,1,fresh_raw.pkl,0.6451721521607311
+DEHB,iaml_ranger_41146,fresh,1,fresh_raw.pkl,0.005288135707946391
+TPE,iaml_ranger_41146,fresh,1,fresh_raw.pkl,0.519582178051953
+RS,iaml_xgboost_1067,fresh,1,fresh_raw.pkl,0.48761721241837946
+R2b core,iaml_ranger_41146,fresh,1,fresh_raw.pkl,0.11880262223843022
+HB,iaml_xgboost_1067,fresh,1,fresh_raw.pkl,0.48761721241837946
+DEHB,iaml_xgboost_1067,fresh,1,fresh_raw.pkl,0.4884212958197684
+TPE,iaml_xgboost_1067,fresh,1,fresh_raw.pkl,0.8034212909797797
+R2b core,iaml_xgboost_1067,fresh,1,fresh_raw.pkl,0.5816439891700437
+RS,iaml_super_41146,fresh,1,fresh_raw.pkl,0.0855773660387962
+HB,iaml_super_41146,fresh,1,fresh_raw.pkl,0.03025494320305363
+DEHB,iaml_super_41146,fresh,1,fresh_raw.pkl,0.04426316232449248
+TPE,iaml_super_41146,fresh,1,fresh_raw.pkl,0.022892435282819402
+RS,mfh3_bad,fresh,2,fresh_raw.pkl,0.17163614151015613
+HB,mfh3_bad,fresh,2,fresh_raw.pkl,0.09836846860463966
+DEHB,mfh3_bad,fresh,2,fresh_raw.pkl,0.10514637391847448
+TPE,mfh3_bad,fresh,2,fresh_raw.pkl,0.09044847247438374
+R2b core,mfh3_bad,fresh,2,fresh_raw.pkl,0.07960595284853905
+RS,mfh6_moderate,fresh,2,fresh_raw.pkl,0.5836812928557887
+R2b core,iaml_super_41146,fresh,1,fresh_raw.pkl,0.017153573510051895
+R2b core,mfh6_moderate,fresh,2,fresh_raw.pkl,0.18058495714433465
+HB,mfh6_moderate,fresh,2,fresh_raw.pkl,0.357487750931631
+DEHB,mfh6_moderate,fresh,2,fresh_raw.pkl,0.17680570924263747
+TPE,mfh6_moderate,fresh,2,fresh_raw.pkl,1.020298370005485
+RS,iaml_ranger_41146,fresh,2,fresh_raw.pkl,0.17061873726088153
+HB,iaml_ranger_41146,fresh,2,fresh_raw.pkl,0.1371712789081231
+DEHB,iaml_ranger_41146,fresh,2,fresh_raw.pkl,0.14899216594423728
+TPE,iaml_ranger_41146,fresh,2,fresh_raw.pkl,0.21967190713864523
+R2b core,iaml_ranger_41146,fresh,2,fresh_raw.pkl,0.1294440434862441
+RS,iaml_xgboost_1067,fresh,2,fresh_raw.pkl,0.4864188312976898
+HB,iaml_xgboost_1067,fresh,2,fresh_raw.pkl,0.742938214967117
+R2b core,iaml_xgboost_1067,fresh,2,fresh_raw.pkl,0.6130297004273081
+DEHB,iaml_xgboost_1067,fresh,2,fresh_raw.pkl,0.7739193031965557
+TPE,iaml_xgboost_1067,fresh,2,fresh_raw.pkl,0.8624420451725808
+RS,iaml_super_41146,fresh,2,fresh_raw.pkl,0.03352494488187251
+HB,iaml_super_41146,fresh,2,fresh_raw.pkl,0.03352494488187251
+DEHB,iaml_super_41146,fresh,2,fresh_raw.pkl,0.02847248096907319
+TPE,iaml_super_41146,fresh,2,fresh_raw.pkl,0.02584507406984269
+R2b core,iaml_super_41146,fresh,2,fresh_raw.pkl,0.011362919980359886
+RS,mfh3_bad,fresh,3,fresh_raw.pkl,0.07800169768342267
+HB,mfh3_bad,fresh,3,fresh_raw.pkl,0.10423843262963597
+DEHB,mfh3_bad,fresh,3,fresh_raw.pkl,0.009262100003563761
+TPE,mfh3_bad,fresh,3,fresh_raw.pkl,0.08602891644998258
+R2b core,mfh3_bad,fresh,3,fresh_raw.pkl,0.06631343507040167
+RS,mfh6_moderate,fresh,3,fresh_raw.pkl,0.17664670138571462
+HB,mfh6_moderate,fresh,3,fresh_raw.pkl,0.17664670138571462
+R2b core,mfh6_moderate,fresh,3,fresh_raw.pkl,0.12291714171005237
+RS,iaml_ranger_41146,fresh,3,fresh_raw.pkl,0.10060297438596327
+DEHB,mfh6_moderate,fresh,3,fresh_raw.pkl,0.4608342153413077
+TPE,mfh6_moderate,fresh,3,fresh_raw.pkl,0.8565817592328259
+HB,iaml_ranger_41146,fresh,3,fresh_raw.pkl,0.10060297438596327
+DEHB,iaml_ranger_41146,fresh,3,fresh_raw.pkl,0.06938943608166954
+TPE,iaml_ranger_41146,fresh,3,fresh_raw.pkl,0.11785245001442647
+R2b core,iaml_ranger_41146,fresh,3,fresh_raw.pkl,0.07104166120226019
+RS,iaml_xgboost_1067,fresh,3,fresh_raw.pkl,0.2817634723496325
+HB,iaml_xgboost_1067,fresh,3,fresh_raw.pkl,0.5974004099792833
+DEHB,iaml_xgboost_1067,fresh,3,fresh_raw.pkl,0.49487267765258164
+TPE,iaml_xgboost_1067,fresh,3,fresh_raw.pkl,0.8881953006294256
+R2b core,iaml_xgboost_1067,fresh,3,fresh_raw.pkl,0.5900094250706898
+RS,iaml_super_41146,fresh,3,fresh_raw.pkl,0.03193887842631634
+HB,iaml_super_41146,fresh,3,fresh_raw.pkl,0.03208862871135801
+DEHB,iaml_super_41146,fresh,3,fresh_raw.pkl,0.0849579593652832
+TPE,iaml_super_41146,fresh,3,fresh_raw.pkl,0.033245909685409254
+RS,mfh3_bad,fresh,4,fresh_raw.pkl,0.040749119737358085
+HB,mfh3_bad,fresh,4,fresh_raw.pkl,0.1918222267532135
+DEHB,mfh3_bad,fresh,4,fresh_raw.pkl,0.07458445967500334
+TPE,mfh3_bad,fresh,4,fresh_raw.pkl,0.031956828810128346
+R2b core,mfh3_bad,fresh,4,fresh_raw.pkl,0.020660448130981834
+R2b core,iaml_super_41146,fresh,3,fresh_raw.pkl,0.018522240251100018
+RS,mfh6_moderate,fresh,4,fresh_raw.pkl,0.5623398448321903
+HB,mfh6_moderate,fresh,4,fresh_raw.pkl,0.0579439103454121
+DEHB,mfh6_moderate,fresh,4,fresh_raw.pkl,0.4403587877264267
+R2b core,mfh6_moderate,fresh,4,fresh_raw.pkl,0.3440549982059009
+RS,iaml_ranger_41146,fresh,4,fresh_raw.pkl,0.09938268418999766
+HB,iaml_ranger_41146,fresh,4,fresh_raw.pkl,0.21661747995373565
+TPE,mfh6_moderate,fresh,4,fresh_raw.pkl,0.7954236247161579
+DEHB,iaml_ranger_41146,fresh,4,fresh_raw.pkl,0.35005977708604313
+TPE,iaml_ranger_41146,fresh,4,fresh_raw.pkl,0.12814654650894247
+R2b core,iaml_ranger_41146,fresh,4,fresh_raw.pkl,0.13017655604450878
+RS,iaml_xgboost_1067,fresh,4,fresh_raw.pkl,0.4434978144225864
+R2b core,iaml_xgboost_1067,fresh,4,fresh_raw.pkl,0.8696587904998141
+HB,iaml_xgboost_1067,fresh,4,fresh_raw.pkl,0.7144758566860099
+DEHB,iaml_xgboost_1067,fresh,4,fresh_raw.pkl,0.5708598497474027
+TPE,iaml_xgboost_1067,fresh,4,fresh_raw.pkl,0.889110381097459
+RS,iaml_super_41146,fresh,4,fresh_raw.pkl,0.012114154776928537
+HB,iaml_super_41146,fresh,4,fresh_raw.pkl,0.012114154776928537
+DEHB,iaml_super_41146,fresh,4,fresh_raw.pkl,0.032514302498628286
+TPE,iaml_super_41146,fresh,4,fresh_raw.pkl,0.021626993013977816
+RS,mfh3_bad,fresh,5,fresh_raw.pkl,0.2712329084546104
+HB,mfh3_bad,fresh,5,fresh_raw.pkl,0.0766959276642015
+R2b core,iaml_super_41146,fresh,4,fresh_raw.pkl,0.029815895114601806
+R2b core,mfh3_bad,fresh,5,fresh_raw.pkl,0.056370940378340305
+RS,mfh6_moderate,fresh,5,fresh_raw.pkl,0.628124861454311
+DEHB,mfh3_bad,fresh,5,fresh_raw.pkl,0.12242657462980386
+TPE,mfh3_bad,fresh,5,fresh_raw.pkl,0.9496983252251036
+R2b core,mfh6_moderate,fresh,5,fresh_raw.pkl,0.1543348514880467
+HB,mfh6_moderate,fresh,5,fresh_raw.pkl,0.34409606795191194
+DEHB,mfh6_moderate,fresh,5,fresh_raw.pkl,0.5027972310354945
+TPE,mfh6_moderate,fresh,5,fresh_raw.pkl,0.863567773408231
+RS,iaml_ranger_41146,fresh,5,fresh_raw.pkl,0.1984556951529376
+HB,iaml_ranger_41146,fresh,5,fresh_raw.pkl,0.10512708024682522
+DEHB,iaml_ranger_41146,fresh,5,fresh_raw.pkl,0.07798773321736141
+R2b core,iaml_ranger_41146,fresh,5,fresh_raw.pkl,0.09468808883391151
+TPE,iaml_ranger_41146,fresh,5,fresh_raw.pkl,0.664722465946522
+RS,iaml_xgboost_1067,fresh,5,fresh_raw.pkl,0.5510346120475071
+HB,iaml_xgboost_1067,fresh,5,fresh_raw.pkl,0.5252071434356385
+R2b core,iaml_xgboost_1067,fresh,5,fresh_raw.pkl,0.5877146252509954
+DEHB,iaml_xgboost_1067,fresh,5,fresh_raw.pkl,0.5303394671043755
+TPE,iaml_xgboost_1067,fresh,5,fresh_raw.pkl,0.5886245430647662
+RS,iaml_super_41146,fresh,5,fresh_raw.pkl,0.061697805600314216
+HB,iaml_super_41146,fresh,5,fresh_raw.pkl,0.01955804546945314
+DEHB,iaml_super_41146,fresh,5,fresh_raw.pkl,0.07823601165533009
+TPE,iaml_super_41146,fresh,5,fresh_raw.pkl,0.06275802565035445
+RS,mfh3_bad,fresh,6,fresh_raw.pkl,0.10335334134855688
+HB,mfh3_bad,fresh,6,fresh_raw.pkl,0.1234108290528816
+DEHB,mfh3_bad,fresh,6,fresh_raw.pkl,0.06679863868956287
+R2b core,iaml_super_41146,fresh,5,fresh_raw.pkl,0.012423349471358218
+R2b core,mfh3_bad,fresh,6,fresh_raw.pkl,0.07164781853554987
+RS,mfh6_moderate,fresh,6,fresh_raw.pkl,0.6874565404499079
+HB,mfh6_moderate,fresh,6,fresh_raw.pkl,0.45864378614904444
+TPE,mfh3_bad,fresh,6,fresh_raw.pkl,0.5537627569726262
+DEHB,mfh6_moderate,fresh,6,fresh_raw.pkl,0.4027869313698623
+TPE,mfh6_moderate,fresh,6,fresh_raw.pkl,1.0216219030508569
+R2b core,mfh6_moderate,fresh,6,fresh_raw.pkl,0.15018046215663652
+RS,iaml_ranger_41146,fresh,6,fresh_raw.pkl,0.07612588639730779
+R2b core,iaml_ranger_41146,fresh,6,fresh_raw.pkl,0.0821492844940866
+HB,iaml_ranger_41146,fresh,6,fresh_raw.pkl,0.23020671957058694
+DEHB,iaml_ranger_41146,fresh,6,fresh_raw.pkl,0.16219917911211823
+TPE,iaml_ranger_41146,fresh,6,fresh_raw.pkl,0.5804452356435583
+RS,iaml_xgboost_1067,fresh,6,fresh_raw.pkl,0.46114828401439145
+HB,iaml_xgboost_1067,fresh,6,fresh_raw.pkl,0.46114828401439145
+DEHB,iaml_xgboost_1067,fresh,6,fresh_raw.pkl,0.49647955379179387
+TPE,iaml_xgboost_1067,fresh,6,fresh_raw.pkl,0.8568883198496648
+R2b core,iaml_xgboost_1067,fresh,6,fresh_raw.pkl,0.6039576262244783
+RS,iaml_super_41146,fresh,6,fresh_raw.pkl,0.042443210159012104
+HB,iaml_super_41146,fresh,6,fresh_raw.pkl,0.042443210159012104
+DEHB,iaml_super_41146,fresh,6,fresh_raw.pkl,0.03387934890311496
+TPE,iaml_super_41146,fresh,6,fresh_raw.pkl,0.015502161475568458
+R2b core,iaml_super_41146,fresh,6,fresh_raw.pkl,0.015947851834405745
+RS,mfh3_bad,fresh,7,fresh_raw.pkl,0.13130689877555046
+R2b core,mfh3_bad,fresh,7,fresh_raw.pkl,0.02169111778501719
+RS,mfh6_moderate,fresh,7,fresh_raw.pkl,0.28882494426124866
+HB,mfh6_moderate,fresh,7,fresh_raw.pkl,0.6843362498355862
+DEHB,mfh6_moderate,fresh,7,fresh_raw.pkl,0.6903231698973586
+HB,mfh3_bad,fresh,7,fresh_raw.pkl,0.15136813351049433
+DEHB,mfh3_bad,fresh,7,fresh_raw.pkl,0.18194142233918478
+TPE,mfh3_bad,fresh,7,fresh_raw.pkl,0.9832255975178404
+R2b core,mfh6_moderate,fresh,7,fresh_raw.pkl,0.1779483249878013
+RS,iaml_ranger_41146,fresh,7,fresh_raw.pkl,0.1657379995278757
+HB,iaml_ranger_41146,fresh,7,fresh_raw.pkl,0.1657379995278757
+TPE,mfh6_moderate,fresh,7,fresh_raw.pkl,0.8965949757642365
+R2b core,iaml_ranger_41146,fresh,7,fresh_raw.pkl,0.04392050535963171
+DEHB,iaml_ranger_41146,fresh,7,fresh_raw.pkl,0.188310935610814
+TPE,iaml_ranger_41146,fresh,7,fresh_raw.pkl,0.18041659510056388
+RS,iaml_xgboost_1067,fresh,7,fresh_raw.pkl,0.5490805474091398
+R2b core,iaml_xgboost_1067,fresh,7,fresh_raw.pkl,0.6590870297668981
+HB,iaml_xgboost_1067,fresh,7,fresh_raw.pkl,0.5800061371052563
+DEHB,iaml_xgboost_1067,fresh,7,fresh_raw.pkl,0.551217886273827
+TPE,iaml_xgboost_1067,fresh,7,fresh_raw.pkl,0.8614888901293614
+RS,iaml_super_41146,fresh,7,fresh_raw.pkl,0.05690477919432734
+HB,iaml_super_41146,fresh,7,fresh_raw.pkl,0.044226540076961814
+DEHB,iaml_super_41146,fresh,7,fresh_raw.pkl,0.06176506606800126
+TPE,iaml_super_41146,fresh,7,fresh_raw.pkl,0.011638723802041017
+RS,mfh3_bad,fresh,8,fresh_raw.pkl,0.09845342775390538
+HB,mfh3_bad,fresh,8,fresh_raw.pkl,0.09845342775390538
+R2b core,iaml_super_41146,fresh,7,fresh_raw.pkl,0.005613795600645468
+R2b core,mfh3_bad,fresh,8,fresh_raw.pkl,0.0015339983749002653
+RS,mfh6_moderate,fresh,8,fresh_raw.pkl,0.5731488160199433
+DEHB,mfh3_bad,fresh,8,fresh_raw.pkl,0.2904709517164289
+TPE,mfh3_bad,fresh,8,fresh_raw.pkl,0.7125489713963923
+R2b core,mfh6_moderate,fresh,8,fresh_raw.pkl,0.2646709902093944
+HB,mfh6_moderate,fresh,8,fresh_raw.pkl,0.46462936871754
+DEHB,mfh6_moderate,fresh,8,fresh_raw.pkl,0.32566547363182463
+TPE,mfh6_moderate,fresh,8,fresh_raw.pkl,0.8616865320272443
+RS,iaml_ranger_41146,fresh,8,fresh_raw.pkl,0.22764176222680482
+HB,iaml_ranger_41146,fresh,8,fresh_raw.pkl,0.20566067429229984
+DEHB,iaml_ranger_41146,fresh,8,fresh_raw.pkl,0.09989647945538169
+R2b core,iaml_ranger_41146,fresh,8,fresh_raw.pkl,0.15320955993403837
+TPE,iaml_ranger_41146,fresh,8,fresh_raw.pkl,0.6285258116019166
+RS,iaml_xgboost_1067,fresh,8,fresh_raw.pkl,0.46787586785025004
+HB,iaml_xgboost_1067,fresh,8,fresh_raw.pkl,0.44119075329901863
+DEHB,iaml_xgboost_1067,fresh,8,fresh_raw.pkl,0.49992175352133533
+TPE,iaml_xgboost_1067,fresh,8,fresh_raw.pkl,0.6062143514689865
+R2b core,iaml_xgboost_1067,fresh,8,fresh_raw.pkl,0.5865052734899979
+RS,iaml_super_41146,fresh,8,fresh_raw.pkl,0.03629345514658882
+HB,iaml_super_41146,fresh,8,fresh_raw.pkl,0.03629345514658882
+DEHB,iaml_super_41146,fresh,8,fresh_raw.pkl,0.036208990600200684
+TPE,iaml_super_41146,fresh,8,fresh_raw.pkl,0.0370947762522803
+RS,mfh3_bad,fresh,9,fresh_raw.pkl,0.26882169144510576
+HB,mfh3_bad,fresh,9,fresh_raw.pkl,0.07479441621892535
+DEHB,mfh3_bad,fresh,9,fresh_raw.pkl,0.3744759709266001
+R2b core,iaml_super_41146,fresh,8,fresh_raw.pkl,0.012053716100448185
+R2b core,mfh3_bad,fresh,9,fresh_raw.pkl,0.05007842897391589
+RS,mfh6_moderate,fresh,9,fresh_raw.pkl,0.3359792384166399
+HB,mfh6_moderate,fresh,9,fresh_raw.pkl,0.3359792384166399
+TPE,mfh3_bad,fresh,9,fresh_raw.pkl,0.004501562558475737
+R2b core,mfh6_moderate,fresh,9,fresh_raw.pkl,0.24336385050661327
+RS,iaml_ranger_41146,fresh,9,fresh_raw.pkl,0.3004373922806761
+DEHB,mfh6_moderate,fresh,9,fresh_raw.pkl,0.5406090132613918
+TPE,mfh6_moderate,fresh,9,fresh_raw.pkl,0.809282239137155
+HB,iaml_ranger_41146,fresh,9,fresh_raw.pkl,0.19891385923067403
+DEHB,iaml_ranger_41146,fresh,9,fresh_raw.pkl,0.27651598159221163
+TPE,iaml_ranger_41146,fresh,9,fresh_raw.pkl,0.4455565276324134
+R2b core,iaml_ranger_41146,fresh,9,fresh_raw.pkl,0.047311257975566685
+RS,iaml_xgboost_1067,fresh,9,fresh_raw.pkl,0.4941163488031211
+HB,iaml_xgboost_1067,fresh,9,fresh_raw.pkl,0.716578347634425
+DEHB,iaml_xgboost_1067,fresh,9,fresh_raw.pkl,0.24183937627392738
+TPE,iaml_xgboost_1067,fresh,9,fresh_raw.pkl,0.5078644971042368
+R2b core,iaml_xgboost_1067,fresh,9,fresh_raw.pkl,0.5760638052440323
+RS,iaml_super_41146,fresh,9,fresh_raw.pkl,0.03988390149130105
+HB,iaml_super_41146,fresh,9,fresh_raw.pkl,0.0695229087567181
+DEHB,iaml_super_41146,fresh,9,fresh_raw.pkl,0.04548414326994307
+TPE,iaml_super_41146,fresh,9,fresh_raw.pkl,0.035247626682383765
+R2b core,iaml_super_41146,fresh,9,fresh_raw.pkl,0.017928594815433355
+R2b core +H2,mfh3_good,development,0,round3_b50_raw.pkl,0.0021862189810051124
+R2b core +H2,mfh3_terrible,development,0,round3_b50_raw.pkl,0.12888780380146536
+R2b core +H2,mfh6_good,development,0,round3_b50_raw.pkl,0.12939679879998278
+R2b core +H2,mfh6_terrible,development,0,round3_b50_raw.pkl,0.37201522215505484
+R2b core +H2,iaml_xgboost_40981,development,0,round3_b50_raw.pkl,0.087386551397785
+R2b core +H2,iaml_super_1489,development,0,round3_b50_raw.pkl,0.013353998385978743
+R2b core +H2,nb301_cifar10,development,0,round3_b50_raw.pkl,0.19837280305263902
+R2b core +H2,mfh3_bad,fresh,0,round3_b50_raw.pkl,0.02452306331735312
+R2b core +H2,mfh6_moderate,fresh,0,round3_b50_raw.pkl,0.116190850802341
+R2b core +H2,iaml_ranger_41146,fresh,0,round3_b50_raw.pkl,0.0683645953814696
+R2b core +H2,iaml_xgboost_1067,fresh,0,round3_b50_raw.pkl,0.8499587471657849
+R2b core +H2,iaml_super_41146,fresh,0,round3_b50_raw.pkl,0.021926673104882374
+R2b core +H2,mfh3_good,development,1,round3_b50_raw.pkl,0.026386044875853183
+R2b core +H2,mfh3_terrible,development,1,round3_b50_raw.pkl,0.006373575890534892
+R2b core +H2,mfh6_good,development,1,round3_b50_raw.pkl,0.3050013080293374
+R2b core +H2,mfh6_terrible,development,1,round3_b50_raw.pkl,0.06889234122955197
+R2b core +H2,iaml_xgboost_40981,development,1,round3_b50_raw.pkl,0.10611640069917981
+R2b core +H2,iaml_super_1489,development,1,round3_b50_raw.pkl,0.020101530849932298
+R2b core +H2,nb301_cifar10,development,1,round3_b50_raw.pkl,0.19412084337437469
+R2b core +H2,mfh3_bad,fresh,1,round3_b50_raw.pkl,0.007726311323939441
+R2b core +H2,mfh6_moderate,fresh,1,round3_b50_raw.pkl,0.30605807193445567
+R2b core +H2,iaml_ranger_41146,fresh,1,round3_b50_raw.pkl,0.09730169702620674
+R2b core +H2,iaml_xgboost_1067,fresh,1,round3_b50_raw.pkl,0.583801978651781
+R2b core +H2,iaml_super_41146,fresh,1,round3_b50_raw.pkl,0.01555320522907117
+R2b core +H2,mfh3_good,development,2,round3_b50_raw.pkl,0.23707571168510821
+R2b core +H2,mfh3_terrible,development,2,round3_b50_raw.pkl,0.02014998155176195
+R2b core +H2,mfh6_good,development,2,round3_b50_raw.pkl,0.13044563739145734
+R2b core +H2,mfh6_terrible,development,2,round3_b50_raw.pkl,0.5375828988497595
+R2b core +H2,iaml_xgboost_40981,development,2,round3_b50_raw.pkl,0.10172557785985761
+R2b core +H2,iaml_super_1489,development,2,round3_b50_raw.pkl,0.07241070556790018
+R2b core +H2,nb301_cifar10,development,2,round3_b50_raw.pkl,0.2600932263480174
+R2b core +H2,mfh3_bad,fresh,2,round3_b50_raw.pkl,0.07960595284853905
+R2b core +H2,mfh6_moderate,fresh,2,round3_b50_raw.pkl,0.14968989064338517
+R2b core +H2,iaml_ranger_41146,fresh,2,round3_b50_raw.pkl,0.029213353854120626
+R2b core +H2,iaml_xgboost_1067,fresh,2,round3_b50_raw.pkl,0.6130297004273081
+R2b core +H2,iaml_super_41146,fresh,2,round3_b50_raw.pkl,0.016246514640656674
+R2b core +H2,mfh3_good,development,3,round3_b50_raw.pkl,0.005000536659998552
+R2b core +H2,mfh3_terrible,development,3,round3_b50_raw.pkl,0.3909483200178563
+R2b core +H2,mfh6_good,development,3,round3_b50_raw.pkl,0.2342653861874928
+R2b core +H2,mfh6_terrible,development,3,round3_b50_raw.pkl,0.36772185358886944
+R2b core +H2,iaml_xgboost_40981,development,3,round3_b50_raw.pkl,0.0908065015904156
+R2b core +H2,iaml_super_1489,development,3,round3_b50_raw.pkl,0.04227967142756391
+R2b core +H2,nb301_cifar10,development,3,round3_b50_raw.pkl,0.19090689792129123
+R2b core +H2,mfh3_bad,fresh,3,round3_b50_raw.pkl,0.05961101426213544
+R2b core +H2,mfh6_moderate,fresh,3,round3_b50_raw.pkl,0.07487510609346935
+R2b core +H2,iaml_ranger_41146,fresh,3,round3_b50_raw.pkl,0.04257372295753203
+R2b core +H2,iaml_xgboost_1067,fresh,3,round3_b50_raw.pkl,0.5900094250706898
+R2b core +H2,iaml_super_41146,fresh,3,round3_b50_raw.pkl,0.014972425452259236
+R2b core +H2,mfh3_good,development,4,round3_b50_raw.pkl,0.029575353482154766
+R2b core +H2,mfh3_terrible,development,4,round3_b50_raw.pkl,0.022448371758018837
+R2b core +H2,mfh6_good,development,4,round3_b50_raw.pkl,0.10282211350690494
+R2b core +H2,mfh6_terrible,development,4,round3_b50_raw.pkl,0.15282589893112083
+R2b core +H2,iaml_xgboost_40981,development,4,round3_b50_raw.pkl,0.09347892782218793
+R2b core +H2,iaml_super_1489,development,4,round3_b50_raw.pkl,0.028663352941218835
+R2b core +H2,nb301_cifar10,development,4,round3_b50_raw.pkl,0.1855097112809729
+R2b core +H2,mfh3_bad,fresh,4,round3_b50_raw.pkl,0.014546297592592582
+R2b core +H2,mfh6_moderate,fresh,4,round3_b50_raw.pkl,0.21378953833119216
+R2b core +H2,iaml_ranger_41146,fresh,4,round3_b50_raw.pkl,0.13039231198139298
+R2b core +H2,iaml_xgboost_1067,fresh,4,round3_b50_raw.pkl,0.8445127922505992
+R2b core +H2,iaml_super_41146,fresh,4,round3_b50_raw.pkl,0.029296302017692007
+R2b core +H2,mfh3_good,development,5,round3_b50_raw.pkl,0.03804137902374545
+R2b core +H2,mfh3_terrible,development,5,round3_b50_raw.pkl,0.08591457943848914
+R2b core +H2,mfh6_good,development,5,round3_b50_raw.pkl,0.16760918446758535
+R2b core +H2,mfh6_terrible,development,5,round3_b50_raw.pkl,0.4539580738749037
+R2b core +H2,iaml_xgboost_40981,development,5,round3_b50_raw.pkl,0.09125605717195591
+R2b core +H2,iaml_super_1489,development,5,round3_b50_raw.pkl,0.009527241783254481
+R2b core +H2,nb301_cifar10,development,5,round3_b50_raw.pkl,0.21538307841880705
+R2b core +H2,mfh3_bad,fresh,5,round3_b50_raw.pkl,0.056370940378340305
+R2b core +H2,mfh6_moderate,fresh,5,round3_b50_raw.pkl,0.1025801688807942
+R2b core +H2,iaml_ranger_41146,fresh,5,round3_b50_raw.pkl,0.03882041575746028
+R2b core +H2,iaml_xgboost_1067,fresh,5,round3_b50_raw.pkl,0.6410887263441551
+R2b core +H2,iaml_super_41146,fresh,5,round3_b50_raw.pkl,0.011912762335646731
+R2b core +H2,mfh3_good,development,6,round3_b50_raw.pkl,0.06856409478530574
+R2b core +H2,mfh3_terrible,development,6,round3_b50_raw.pkl,0.06957289073505353
+R2b core +H2,mfh6_good,development,6,round3_b50_raw.pkl,0.08000599097653019
+R2b core +H2,mfh6_terrible,development,6,round3_b50_raw.pkl,0.1829912290792614
+R2b core +H2,iaml_xgboost_40981,development,6,round3_b50_raw.pkl,0.08503689872387608
+R2b core +H2,iaml_super_1489,development,6,round3_b50_raw.pkl,0.018993809274139677
+R2b core +H2,nb301_cifar10,development,6,round3_b50_raw.pkl,0.2019717396972215
+R2b core +H2,mfh3_bad,fresh,6,round3_b50_raw.pkl,0.03419349500409106
+R2b core +H2,mfh6_moderate,fresh,6,round3_b50_raw.pkl,0.1051537043650215
+R2b core +H2,iaml_ranger_41146,fresh,6,round3_b50_raw.pkl,0.04909970547199402
+R2b core +H2,iaml_xgboost_1067,fresh,6,round3_b50_raw.pkl,0.6098417614201962
+R2b core +H2,iaml_super_41146,fresh,6,round3_b50_raw.pkl,0.013954332954934022
+R2b core +H2,mfh3_good,development,7,round3_b50_raw.pkl,0.008109618847330042
+R2b core +H2,mfh3_terrible,development,7,round3_b50_raw.pkl,0.05787710343724714
+R2b core +H2,mfh6_good,development,7,round3_b50_raw.pkl,0.1822689614342393
+R2b core +H2,mfh6_terrible,development,7,round3_b50_raw.pkl,0.6683974893232479
+R2b core +H2,iaml_xgboost_40981,development,7,round3_b50_raw.pkl,0.09914073534492486
+R2b core +H2,iaml_super_1489,development,7,round3_b50_raw.pkl,0.024554748333536103
+R2b core +H2,nb301_cifar10,development,7,round3_b50_raw.pkl,0.21600198830893838
+R2b core +H2,mfh3_bad,fresh,7,round3_b50_raw.pkl,0.007993988917296174
+R2b core +H2,mfh6_moderate,fresh,7,round3_b50_raw.pkl,0.15273914824100865
+R2b core +H2,iaml_ranger_41146,fresh,7,round3_b50_raw.pkl,0.04392050535963171
+R2b core +H2,iaml_xgboost_1067,fresh,7,round3_b50_raw.pkl,0.6590870297668981
+R2b core +H2,iaml_super_41146,fresh,7,round3_b50_raw.pkl,0.0035128335096683266
+R2b core +H2,mfh3_good,development,8,round3_b50_raw.pkl,0.015493801864480567
+R2b core +H2,mfh3_terrible,development,8,round3_b50_raw.pkl,0.06552816732385135
+R2b core +H2,mfh6_good,development,8,round3_b50_raw.pkl,0.0657828355752823
+R2b core +H2,mfh6_terrible,development,8,round3_b50_raw.pkl,0.5081620441071195
+R2b core +H2,iaml_xgboost_40981,development,8,round3_b50_raw.pkl,0.03909275722982958
+R2b core +H2,iaml_super_1489,development,8,round3_b50_raw.pkl,0.01245856556375228
+R2b core +H2,nb301_cifar10,development,8,round3_b50_raw.pkl,0.4517774166116389
+R2b core +H2,mfh3_bad,fresh,8,round3_b50_raw.pkl,0.00253254277322831
+R2b core +H2,mfh6_moderate,fresh,8,round3_b50_raw.pkl,0.12814025031295745
+R2b core +H2,iaml_ranger_41146,fresh,8,round3_b50_raw.pkl,0.21143045340052558
+R2b core +H2,iaml_xgboost_1067,fresh,8,round3_b50_raw.pkl,0.6567909392836382
+R2b core +H2,iaml_super_41146,fresh,8,round3_b50_raw.pkl,0.013979555630316663
+R2b core +H2,mfh3_good,development,9,round3_b50_raw.pkl,0.012246742879734322
+R2b core +H2,mfh3_terrible,development,9,round3_b50_raw.pkl,0.24219437182644368
+R2b core +H2,mfh6_good,development,9,round3_b50_raw.pkl,0.1174125963305506
+R2b core +H2,mfh6_terrible,development,9,round3_b50_raw.pkl,0.48672219252191756
+R2b core +H2,iaml_xgboost_40981,development,9,round3_b50_raw.pkl,0.0681305873218083
+R2b core +H2,iaml_super_1489,development,9,round3_b50_raw.pkl,0.038974324131382854
+R2b core +H2,nb301_cifar10,development,9,round3_b50_raw.pkl,0.3874960708968589
+R2b core +H2,mfh3_bad,fresh,9,round3_b50_raw.pkl,0.05007842897391589
+R2b core +H2,mfh6_moderate,fresh,9,round3_b50_raw.pkl,0.05885163070956756
+R2b core +H2,iaml_ranger_41146,fresh,9,round3_b50_raw.pkl,0.04580392777337376
+R2b core +H2,iaml_xgboost_1067,fresh,9,round3_b50_raw.pkl,0.6219436683433478
+R2b core +H2,iaml_super_41146,fresh,9,round3_b50_raw.pkl,0.017902205254712728

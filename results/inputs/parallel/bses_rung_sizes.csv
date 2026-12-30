@@ -1,0 +1,11 @@
+start_level,kind,steps,size,rungs_seed_0,rungs_seed_1,rungs_seed_2,rungs_seed_3
+0,race,48,27,12,8,8,10
+0,race,144,9,12,8,8,10
+0,probes,144,3,12,8,8,10
+0,race,432,3,11,8,8,10
+0,race,1296,1,11,8,8,10
+1,race,144,12,0,4,4,2
+1,down probes,48,4,0,4,4,2
+1,race,432,4,0,4,4,2
+1,probes,432,1,0,4,4,1
+1,race,1296,1,0,3,3,1

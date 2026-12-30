@@ -1,0 +1,234 @@
+{
+ "meta": {
+  "data_root": "/[removed]/carps_task_data",
+  "config_seed": 2026,
+  "python": "3.12.16",
+  "packages": {
+   "carps": "1.1.0",
+   "yahpo-gym": "1.0.2",
+   "configspace": "1.2.2",
+   "onnxruntime": "1.32.0",
+   "numpy": "1.26.4",
+   "mf-prior-bench": "1.10.0",
+   "xgboost-cpu": "3.4.1"
+  },
+  "argv": [
+   "--phase",
+   "test",
+   "--benchmark",
+   "jahs_bench_201",
+   "--data-root",
+   "/data/carps_task_data",
+   "--out",
+   "/tmp/load_check.json"
+  ],
+  "time": 9549,
+  "modal_container_id": "container-0813",
+  "exit_code": 0,
+  "python_full": "3.12.16 (main, Oct 26 2026, 22:51:49) [GCC 14.2.0]",
+  "modal": "1.7.1"
+ },
+ "results": [
+  {
+   "phase": "test",
+   "task_id": "jahs_bench_201/cifar10",
+   "config": {
+    "Activation": "Hardswish",
+    "LearningRate": 0.773762588104,
+    "N": 5,
+    "Op1": 3,
+    "Op2": 1,
+    "Op3": 0,
+    "Op4": 4,
+    "Op5": 0,
+    "Op6": 0,
+    "Optimizer": "SGD",
+    "Resolution": 1.0,
+    "TrivialAugment": true,
+    "W": 16,
+    "WeightDecay": 0.0002517773601
+   },
+   "server_info": {
+    "task": "cifar10",
+    "metrics": [
+     "valid-acc"
+    ],
+    "save_dir": "/[removed]/carps_task_data/jahs_bench_201",
+    "python": "3.10.22",
+    "packages": {
+     "jahs-bench": "1.1.0",
+     "xgboost": "1.5.2",
+     "pandas": "1.3.5",
+     "scikit-learn": "1.0.2",
+     "numpy": "1.26.4",
+     "configspace": "0.4.21"
+    }
+   },
+   "server_start_s": 7.336863801000001,
+   "lowest": {
+    "fidelity": 1,
+    "value": -32.695247650146484,
+    "eval_time_s": 0.01032829000000035
+   },
+   "highest": {
+    "fidelity": 200,
+    "value": -87.79288482666016,
+    "eval_time_s": 0.007309612000000243
+   },
+   "determinism": {
+    "1": {
+     "same_server": [
+      -32.695247650146484,
+      -32.695247650146484
+     ],
+     "fresh_server": -32.695247650146484,
+     "identical": true
+    },
+    "200": {
+     "same_server": [
+      -87.79288482666016,
+      -87.79288482666016
+     ],
+     "fresh_server": -87.79288482666016,
+     "identical": true
+    },
+    "identical": true
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "jahs_bench_201/fashion_mnist",
+   "config": {
+    "Activation": "Hardswish",
+    "LearningRate": 0.773762588104,
+    "N": 5,
+    "Op1": 3,
+    "Op2": 1,
+    "Op3": 0,
+    "Op4": 4,
+    "Op5": 0,
+    "Op6": 0,
+    "Optimizer": "SGD",
+    "Resolution": 1.0,
+    "TrivialAugment": true,
+    "W": 16,
+    "WeightDecay": 0.0002517773601
+   },
+   "server_info": {
+    "task": "fashion_mnist",
+    "metrics": [
+     "valid-acc"
+    ],
+    "save_dir": "/[removed]/carps_task_data/jahs_bench_201",
+    "python": "3.10.22",
+    "packages": {
+     "jahs-bench": "1.1.0",
+     "xgboost": "1.5.2",
+     "pandas": "1.3.5",
+     "scikit-learn": "1.0.2",
+     "numpy": "1.26.4",
+     "configspace": "0.4.21"
+    }
+   },
+   "server_start_s": 13.680713187000002,
+   "lowest": {
+    "fidelity": 1,
+    "value": -39.785037994384766,
+    "eval_time_s": 0.020084477000004597
+   },
+   "highest": {
+    "fidelity": 200,
+    "value": -94.29374694824219,
+    "eval_time_s": 0.009239927000002979
+   },
+   "determinism": {
+    "1": {
+     "same_server": [
+      -39.785037994384766,
+      -39.785037994384766
+     ],
+     "fresh_server": -39.785037994384766,
+     "identical": true
+    },
+    "200": {
+     "same_server": [
+      -94.29374694824219,
+      -94.29374694824219
+     ],
+     "fresh_server": -94.29374694824219,
+     "identical": true
+    },
+    "identical": true
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "jahs_bench_201/colorectal_histology",
+   "config": {
+    "Activation": "Hardswish",
+    "LearningRate": 0.773762588104,
+    "N": 5,
+    "Op1": 3,
+    "Op2": 1,
+    "Op3": 0,
+    "Op4": 4,
+    "Op5": 0,
+    "Op6": 0,
+    "Optimizer": "SGD",
+    "Resolution": 1.0,
+    "TrivialAugment": true,
+    "W": 16,
+    "WeightDecay": 0.0002517773601
+   },
+   "server_info": {
+    "task": "colorectal_histology",
+    "metrics": [
+     "valid-acc"
+    ],
+    "save_dir": "/[removed]/carps_task_data/jahs_bench_201",
+    "python": "3.10.22",
+    "packages": {
+     "jahs-bench": "1.1.0",
+     "xgboost": "1.5.2",
+     "pandas": "1.3.5",
+     "scikit-learn": "1.0.2",
+     "numpy": "1.26.4",
+     "configspace": "0.4.21"
+    }
+   },
+   "server_start_s": 12.925934245999997,
+   "lowest": {
+    "fidelity": 1,
+    "value": -19.9300479888916,
+    "eval_time_s": 0.009623197000010464
+   },
+   "highest": {
+    "fidelity": 200,
+    "value": -90.17289733886719,
+    "eval_time_s": 0.006390550000006101
+   },
+   "determinism": {
+    "1": {
+     "same_server": [
+      -19.9300479888916,
+      -19.9300479888916
+     ],
+     "fresh_server": -19.9300479888916,
+     "identical": true
+    },
+    "200": {
+     "same_server": [
+      -90.17289733886719,
+      -90.17289733886719
+     ],
+     "fresh_server": -90.17289733886719,
+     "identical": true
+    },
+    "identical": true
+   },
+   "status": "ok"
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+# Frozen development task list. How the tasks were chosen: docs/task_selection.md.
+# 31 tasks: 23 classical tabular ML, 5 LCBench, 3 HPO-RL-Bench.
+# PD1 UniRef50 removed: no published mfpbench surrogate exists for it,
+# so it cannot be evaluated; dev has no PD1 task. It is
+# listed in the excluded section below, with every other removal.
+# Fidelity ranges, metric and carps override come from the carps 1.1.0 task configs.
+# No MFPBench Hartmann task: carps 1.1.0's multifidelity/dev subset has none.
+# Pick rule and draw: docs/task_selection.md. Never change without asking (study rule 1).
+tasks:
+- id: yahpo/iaml_glmnet/41146/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: iaml_glmnet
+  instance: '41146'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: f1
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_iaml_glmnet_41146_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/iaml_ranger/1067/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: iaml_ranger
+  instance: '1067'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: f1
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_iaml_ranger_1067_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/iaml_ranger/1489/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: iaml_ranger
+  instance: '1489'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: f1
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_iaml_ranger_1489_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/lcbench/167168/epoch
+  domain: tabular_deep_learning
+  benchmark: yahpo
+  scenario: lcbench
+  instance: '167168'
+  fidelity: epoch
+  fidelity_min: 1
+  fidelity_max: 52
+  fidelity_integer: true
+  metric: val_accuracy
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_lcbench_167168_epoch
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_aknn/18/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_aknn
+  instance: '18'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_aknn_18_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_aknn/1479/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_aknn
+  instance: '1479'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_aknn_1479_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_glmnet/312/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_glmnet
+  instance: '312'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_glmnet_312_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_ranger/41161/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_ranger
+  instance: '41161'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_ranger_41161_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_ranger/41161/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_ranger
+  instance: '41161'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_ranger_41161_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_rpart/1468/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_rpart
+  instance: '1468'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_rpart_1468_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_rpart/1493/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_rpart
+  instance: '1493'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_rpart_1493_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_rpart/23381/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_rpart
+  instance: '23381'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_rpart_23381_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_rpart/40900/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_rpart
+  instance: '40900'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_rpart_40900_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_super/29/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_super
+  instance: '29'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_super_29_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_super/1515/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_super
+  instance: '1515'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_super_1515_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_svm/24/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_svm
+  instance: '24'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_svm_24_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_svm/24/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_svm
+  instance: '24'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_svm_24_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_svm/1050/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_svm
+  instance: '1050'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_svm_1050_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_svm/1111/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_svm
+  instance: '1111'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_svm_1111_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_svm/40982/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_svm
+  instance: '40982'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_svm_40982_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_xgboost/24/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_xgboost
+  instance: '24'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_xgboost_24_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_xgboost/300/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_xgboost
+  instance: '300'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_xgboost_300_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_xgboost/458/trainsize
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_xgboost
+  instance: '458'
+  fidelity: trainsize
+  fidelity_min: 0.03
+  fidelity_max: 1.0
+  fidelity_integer: false
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_xgboost_458_trainsize
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/rbv2_xgboost/41163/repl
+  domain: classical_tabular_ml
+  benchmark: yahpo
+  scenario: rbv2_xgboost
+  instance: '41163'
+  fidelity: repl
+  fidelity_min: 1
+  fidelity_max: 10
+  fidelity_integer: true
+  metric: acc
+  carps_override: +task/subselection/multifidelity/dev=subset_yahpo_rbv2_xgboost_41163_repl
+  source: carps 1.1.0 multifidelity/dev subset
+  status: ready
+- id: yahpo/lcbench/189905/epoch
+  domain: tabular_deep_learning
+  benchmark: yahpo
+  scenario: lcbench
+  instance: '189905'
+  fidelity: epoch
+  fidelity_min: 1
+  fidelity_max: 52
+  fidelity_integer: true
+  metric: val_accuracy
+  carps_override: +task/YAHPO/multifidelity/all=cfg_lcbench_189905_epoch
+  source: LCBench draw, seed 2026 (docs/task_selection.md)
+  status: ready
+- id: yahpo/lcbench/189866/epoch
+  domain: tabular_deep_learning
+  benchmark: yahpo
+  scenario: lcbench
+  instance: '189866'
+  fidelity: epoch
+  fidelity_min: 1
+  fidelity_max: 52
+  fidelity_integer: true
+  metric: val_accuracy
+  carps_override: +task/YAHPO/multifidelity/all=cfg_lcbench_189866_epoch
+  source: LCBench draw, seed 2026 (docs/task_selection.md)
+  status: ready
+- id: yahpo/lcbench/189908/epoch
+  domain: tabular_deep_learning
+  benchmark: yahpo
+  scenario: lcbench
+  instance: '189908'
+  fidelity: epoch
+  fidelity_min: 1
+  fidelity_max: 52
+  fidelity_integer: true
+  metric: val_accuracy
+  carps_override: +task/YAHPO/multifidelity/all=cfg_lcbench_189908_epoch
+  source: LCBench draw, seed 2026 (docs/task_selection.md)
+  status: ready
+- id: yahpo/lcbench/168908/epoch
+  domain: tabular_deep_learning
+  benchmark: yahpo
+  scenario: lcbench
+  instance: '168908'
+  fidelity: epoch
+  fidelity_min: 1
+  fidelity_max: 52
+  fidelity_integer: true
+  metric: val_accuracy
+  carps_override: +task/YAHPO/multifidelity/all=cfg_lcbench_168908_epoch
+  source: LCBench draw, seed 2026 (docs/task_selection.md)
+  status: ready
+- id: hpo_rl_bench/DQN/Asteroids-v0
+  domain: reinforcement_learning
+  benchmark: hpo_rl_bench
+  algorithm: DQN
+  environment: Asteroids-v0
+  env_type: Atari
+  description: HPO-RL-Bench DQN on Asteroids-v0, static grid (108 points)
+  grid:
+    lr_log10: [-6, -5, -4, -3, -2, -1]
+    gamma: [0.8, 0.9, 0.95, 0.98, 0.99, 1.0]
+    epsilon: [0.1, 0.2, 0.3]
+  fidelity: eval_index
+  fidelity_min: 1
+  fidelity_max: 100
+  fidelity_integer: true
+  metric: neg_mean_return_search_seeds
+  search_seeds: [0, 1, 2]
+  score_seeds: [6, 7, 8, 9]
+  test_metric: neg_mean_return_score_seeds_at_100
+  carps_override: null
+  hf_revision: 82be25c97b2fe7f4af4557cb13f7cceee4b96413
+  source: pick rule, draw seed 2026 (docs/task_selection.md)
+  status: ready
+- id: hpo_rl_bench/PPO/Acrobot-v1
+  domain: reinforcement_learning
+  benchmark: hpo_rl_bench
+  algorithm: PPO
+  environment: Acrobot-v1
+  env_type: classic
+  description: HPO-RL-Bench PPO on Acrobot-v1, static grid (108 points)
+  grid:
+    lr_log10: [-6, -5, -4, -3, -2, -1]
+    gamma: [0.8, 0.9, 0.95, 0.98, 0.99, 1.0]
+    clip: [0.1, 0.2, 0.3]
+  fidelity: eval_index
+  fidelity_min: 1
+  fidelity_max: 100
+  fidelity_integer: true
+  metric: neg_mean_return_search_seeds
+  search_seeds: [0, 1, 2]
+  score_seeds: [6, 7, 8, 9]
+  test_metric: neg_mean_return_score_seeds_at_100
+  carps_override: null
+  hf_revision: 82be25c97b2fe7f4af4557cb13f7cceee4b96413
+  source: pick rule, draw seed 2026 (docs/task_selection.md)
+  status: ready
+- id: hpo_rl_bench/SAC/Humanoid-v2
+  domain: reinforcement_learning
+  benchmark: hpo_rl_bench
+  algorithm: SAC
+  environment: Humanoid-v2
+  env_type: MuJoCo
+  description: HPO-RL-Bench SAC on Humanoid-v2, static grid (90 points)
+  grid:
+    lr_log10: [-6, -5, -4, -3, -2]
+    gamma: [0.8, 0.9, 0.95, 0.98, 0.99, 1.0]
+    tau: [0.001, 0.005, 0.01]
+  fidelity: eval_index
+  fidelity_min: 1
+  fidelity_max: 100
+  fidelity_integer: true
+  metric: neg_mean_return_search_seeds
+  search_seeds: [0, 1, 2]
+  score_seeds: [6, 7, 8, 9]
+  test_metric: neg_mean_return_score_seeds_at_100
+  carps_override: null
+  hf_revision: 82be25c97b2fe7f4af4557cb13f7cceee4b96413
+  source: pick rule, draw seed 2026 (docs/task_selection.md)
+  status: ready
+excluded:
+- id: hpobench/multifidelity/real/ml/nn/146821/iter
+  carps_subset: multifidelity/dev
+  reason: 'HPOBench task: needs containers (docs/task_selection.md)'
+- id: hpobench/multifidelity/real/ml/nn/146821/subsample
+  carps_subset: multifidelity/dev
+  reason: 'HPOBench task: needs containers (docs/task_selection.md)'
+- id: hpobench/multifidelity/real/ml/rf/146212/n_estimators
+  carps_subset: multifidelity/dev
+  reason: 'HPOBench task: needs containers (docs/task_selection.md)'
+- id: hpobench/multifidelity/real/ml/svm/3/subsample
+  carps_subset: multifidelity/dev
+  reason: 'HPOBench task: needs containers (docs/task_selection.md)'
+- id: yahpo/rbv2_ranger/40923/repl
+  carps_subset: multifidelity/dev
+  reason: 'Rule (b): same learner and dataset as test task yahpo/rbv2_ranger/40923/trainsize; kept in test'
+- id: yahpo/rbv2_xgboost/375/trainsize
+  carps_subset: multifidelity/dev
+  reason: 'Rule (b): same learner and dataset as test task yahpo/rbv2_xgboost/375/repl; kept in test'
+- id: pd1/uniref50_transformer_128
+  source: PD1 Transformer on UniRef50 (the PD1 development task)
+  reason: 'No published surrogate: the mfpbench PD1 surrogates (vPaper-Arxiv) cover only the 4 carps PD1
+    benchmarks, so the task cannot be evaluated (load check on Modal failed with FileNotFoundError;
+    removed)'

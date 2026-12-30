@@ -1,0 +1,17 @@
+method,seed,training that made the incumbent,test loss,validation loss,diverged,incumbent changed after the budget
+BSES,0,429,2.063407829,2.05685322,False,False
+BSES,1,387,2.017623452,2.013031205,False,False
+BSES,2,42,2.021183167,2.014799187,False,False
+BSES,3,451,2.021735353,2.015659472,False,False
+Random search,0,18,2.003853776,1.999019941,False,False
+Random search,1,46,2.021525795,2.017169993,False,False
+Random search,2,14,2.028206788,2.021687541,False,False
+Random search,3,31,2.060400117,2.05446565,False,False
+DEHB,0,189,2.084054137,2.077238761,False,False
+DEHB,1,192,2.029352481,2.022679992,False,False
+DEHB,2,62,2.024471292,2.018820308,False,False
+DEHB,3,125,2.01123469,2.006681144,False,False
+SMAC with Hyperband,0,190,2.017291538,2.011337597,False,False
+SMAC with Hyperband,1,196,2.006191486,2.000280583,False,False
+SMAC with Hyperband,2,197,2.012392418,2.006780691,False,False
+SMAC with Hyperband,3,199,1.989949917,1.985428954,False,True

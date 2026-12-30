@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the thesis."
+type: software
+title: "Bio-Swarm-Evolution Strategy Optimizer: A Hybrid Approach for Hyperparameter Optimization in Deep Learning"
+authors:
+  - family-names: Laabidi
+    given-names: Mouhamed Aziz
+    affiliation: "University of Debrecen, Faculty of Informatics"
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "Bio-Swarm-Evolution Strategy Optimizer: A Hybrid Approach for Hyperparameter Optimization in Deep Learning"
+  authors:
+    - family-names: Laabidi
+      given-names: Mouhamed Aziz
+  institution:
+    name: "University of Debrecen, Faculty of Informatics"
+  year: 2025

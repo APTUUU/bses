@@ -1,0 +1,30 @@
+# environments, caches, editors
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# downloaded benchmark data
+/data/
+
+# written by results/unpack.py, results/rebuild_tables.py, the runner and the analysis
+/results/*
+!/results/README.md
+!/results/unpack.py
+!/results/rebuild_tables.py
+!/results/tables/
+!/results/inputs/
+!/results/raw/
+/paper_assets/*
+!/paper_assets/README.md
+!/paper_assets/.gitkeep
+/post_hoc/*/work/
+
+# logs of the optimizers
+/smac3_output/
+/outputs/
+/multirun/

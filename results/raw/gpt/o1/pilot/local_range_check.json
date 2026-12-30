@@ -1,0 +1,99 @@
+{
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "cuda_available": true,
+  "cuda_build": "12.8",
+  "gpu": "NVIDIA A10",
+  "gpu_memory_mb": 22609,
+  "gpu_capability": "8.6",
+  "cudnn": 91002,
+  "driver_gpu_count": 1
+ },
+ "code_check": {
+  "steps": 1296,
+  "seed": 2026,
+  "loss": 2.33229866,
+  "diverged": false,
+  "diverged_step": null,
+  "raw_loss": 2.33229866,
+  "final_train_loss": 2.47959876,
+  "wall_s": 59.72884499,
+  "train_s": 59.26529679,
+  "eval_s": 0.46353018,
+  "expected": 2.332299,
+  "equal_to_6_digits": true,
+  "loss_repr": "2.332298655062914"
+ },
+ "extra_tested": false,
+ "rates": [
+  {
+   "learning_rate": 0.02,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 3.79612987,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 3.79612987,
+   "final_train_loss": 3.87666106,
+   "wall_s": 58.15673934,
+   "train_s": 57.69068526,
+   "eval_s": 0.46600782,
+   "diverged_reason": null
+  },
+  {
+   "learning_rate": 0.03,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 4.03063609,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 4.03063609,
+   "final_train_loss": 4.21401405,
+   "wall_s": 58.43652852,
+   "train_s": 57.96994207,
+   "eval_s": 0.46657898,
+   "diverged_reason": null
+  },
+  {
+   "learning_rate": 0.05,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 5.43978561,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 5.43978561,
+   "final_train_loss": 5.56363583,
+   "wall_s": 58.53138413,
+   "train_s": 58.06280682,
+   "eval_s": 0.4685677,
+   "diverged_reason": null
+  },
+  {
+   "learning_rate": 0.1,
+   "steps": 1296,
+   "seed": 2026,
+   "loss": 6.03765817,
+   "diverged": false,
+   "diverged_step": null,
+   "raw_loss": 6.03765817,
+   "final_train_loss": 6.02772951,
+   "wall_s": 58.47156774,
+   "train_s": 58.00718672,
+   "eval_s": 0.4637333,
+   "diverged_reason": null
+  }
+ ],
+ "rule": {
+  "lr_star": 0.01,
+  "upper": 0.03,
+  "limits": {
+   "3 x LR*": 0.03,
+   "cap": 0.3
+  },
+  "diverged_rates": []
+ },
+ "code_commit": "84daafb18b48fa9c100a233c397af32ee34296e9",
+ "code_dirty": false,
+ "function_s": 297.91547179,
+ "finished": 5790
+}

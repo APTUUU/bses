@@ -1,0 +1,26 @@
+% Figure 4.1: phases of the study. Compile with pdflatex; the thesis includes the PDF.
+\documentclass[border=1pt]{standalone}
+\input{figure_style}
+\begin{document}
+\fontsize{8.5}{10.5}\selectfont
+\begin{tikzpicture}[x=1cm,y=1cm,text=ink,
+    box/.style={draw=edge,line width=0.6pt,rounded corners=2.5pt,fill=white},
+    title/.style={anchor=north west,font=\bfseries\fontsize{9.5}{11}\selectfont},
+    txt/.style={anchor=north west,align=left},
+    flow/.style={-{Stealth[length=5.5pt,width=5pt]},line width=1.3pt,draw=edge}]
+  \draw[box] (0,0) rectangle (4.45,-2.05);
+  \node[title] at (0.08,-0.06) {Prototype rounds};
+  \node[txt]   at (0.08,-0.52) {31 prototype tasks\\5 rounds, 9,520 runs\\design of BSES};
+  \draw[box] (5.10,0) rectangle (9.55,-2.05);
+  \node[title] at (5.18,-0.06) {Development};
+  \node[txt]   at (5.18,-0.52) {31 development tasks\\25 methods, 7,750 runs\\choice of the setting};
+  \fill[ink] (10.30,0) rectangle (10.86,-2.05);
+  \node[rotate=90,text=white,font=\bfseries\fontsize{9}{11}\selectfont] at (10.58,-1.025) {BSES frozen};
+  \draw[box] (11.55,0) rectangle (16.0,-2.05);
+  \node[title] at (11.63,-0.06) {Test};
+  \node[txt]   at (11.63,-0.52) {47 test tasks\\14 methods, 13,160 runs\\comparison of the methods};
+  \draw[flow] (4.51,-1.025) -- (5.04,-1.025);
+  \draw[flow] (9.61,-1.025) -- (10.24,-1.025);
+  \draw[flow] (10.92,-1.025) -- (11.49,-1.025);
+\end{tikzpicture}
+\end{document}

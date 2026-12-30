@@ -1,0 +1,15 @@
+method,id,fidelity,version,settings
+BSES,bses,multi,this study,"cat_handling=mixed, b1=new, b3=gated, split=adaptive, h2=on, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=on, es=on"
+Random search,random_search,full,carps 1.1.0,package defaults (carps config randomsearch/config.yaml)
+Hyperband,hyperband,multi,smac 2.4.1,package defaults (carps config smac20/hyperband.yaml)
+DEHB,dehb,multi,dehb 0.1.2,package defaults (carps config dehb/multifidelity.yaml)
+SMAC with Hyperband,smac_mf,multi,smac 2.4.1,package defaults (carps config smac20/multifidelity.yaml)
+TPE,tpe,full,optuna 5.1.0,package defaults (carps config optuna/SO_TPE.yaml)
+CMA-ES,cmaes,full,nevergrad 1.0.12,package defaults (carps config nevergrad/cmaes.yaml)
+PSO,pso,full,nevergrad 1.0.12,package defaults (carps config nevergrad/base.yaml)
+DE,de,full,nevergrad 1.0.12,package defaults (carps config nevergrad/DE.yaml)
+BSES without the swarm (A1),bses_A1,multi,this study,"cat_handling=mixed, b1=new, b3=gated, split=adaptive, h2=on, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=off, es=on"
+BSES without the ES (A2),bses_A2,multi,this study,"cat_handling=mixed, b1=new, b3=gated, split=adaptive, h2=on, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=on, es=off"
+BSES without B1 (A3),bses_A3,multi,this study,"cat_handling=mixed, b1=off, b3=gated, split=adaptive, h2=on, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=on, es=on"
+BSES without B3 (A4),bses_A4,multi,this study,"cat_handling=mixed, b1=new, b3=off, split=adaptive, h2=on, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=on, es=on"
+BSES without H2 (A5),bses_A5,multi,this study,"cat_handling=mixed, b1=new, b3=gated, split=adaptive, h2=off, h2_at=0.75, h2_cap=0.05, b1_raise=0.3, swarm=on, es=on"

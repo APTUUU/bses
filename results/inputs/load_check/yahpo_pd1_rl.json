@@ -1,0 +1,1804 @@
+{
+ "meta": {
+  "data_root": "/[removed]/carps_task_data",
+  "config_seed": 2026,
+  "python": "3.12.16",
+  "packages": {
+   "carps": "1.1.0",
+   "yahpo-gym": "1.0.2",
+   "configspace": "1.2.2",
+   "onnxruntime": "1.32.0",
+   "numpy": "1.26.4",
+   "mf-prior-bench": "1.10.0",
+   "xgboost-cpu": "3.4.1"
+  },
+  "argv": [
+   "--phase",
+   "dev",
+   "test",
+   "--benchmark",
+   "yahpo",
+   "pd1",
+   "hpo_rl_bench",
+   "--data-root",
+   "/data/carps_task_data",
+   "--out",
+   "/tmp/load_check.json"
+  ],
+  "time": 0,
+  "modal_container_id": "container-0811",
+  "exit_code": 1,
+  "python_full": "3.12.16 (main, Oct 26 2026, 22:51:49) [GCC 14.2.0]",
+  "modal": "1.7.1"
+ },
+ "results": [
+  {
+   "phase": "dev",
+   "task_id": "yahpo/iaml_glmnet/41146/trainsize",
+   "config": {
+    "alpha": 0.2193456349269,
+    "s": 818.1886670286477,
+    "task_id": "41146"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.00045168542419560254,
+    "eval_time_s": 0.0016177790000000414
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.005316074937582016,
+    "eval_time_s": 0.0013490290000000016
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/iaml_ranger/1067/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.ratio": 0.962869242496,
+    "num.trees": 439,
+    "replace": "FALSE",
+    "respect.unordered.factors": "order",
+    "sample.fraction": 0.5005608784872,
+    "splitrule": "gini",
+    "task_id": "1067"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.903099536895752,
+    "eval_time_s": 0.003343411999999546
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9246837496757507,
+    "eval_time_s": 0.0030674389999996166
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/iaml_ranger/1489/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.ratio": 0.962869242496,
+    "num.trees": 439,
+    "replace": "FALSE",
+    "respect.unordered.factors": "order",
+    "sample.fraction": 0.5005608784872,
+    "splitrule": "gini",
+    "task_id": "1489"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.8457568287849426,
+    "eval_time_s": 0.003059083000000129
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9281876683235168,
+    "eval_time_s": 0.002906292999999671
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/lcbench/167168/epoch",
+   "config": {
+    "OpenML_task_id": "167168",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -22.985965728759766,
+    "eval_time_s": 0.0031062420000003144
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -79.65453338623047,
+    "eval_time_s": 0.002817063000000175
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_aknn/18/repl",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "18"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.5860258340835571,
+    "eval_time_s": 0.004275319999999638
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.5986725091934204,
+    "eval_time_s": 0.0038081729999994707
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_aknn/1479/trainsize",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "1479"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.5728961825370789,
+    "eval_time_s": 0.0044891950000005565
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9937937259674072,
+    "eval_time_s": 0.0037930149999994
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_glmnet/312/repl",
+   "config": {
+    "alpha": 0.2193456349269,
+    "num.impute.selected.cpo": "impute.median",
+    "s": 2.2603091775297,
+    "task_id": "312"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.8051103949546814,
+    "eval_time_s": 0.0035820239999999615
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.8020878434181213,
+    "eval_time_s": 0.003030769000000433
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_ranger/41161/repl",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "41161",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9975591897964478,
+    "eval_time_s": 0.005347373999999405
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9975358843803406,
+    "eval_time_s": 0.0053535049999995366
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_ranger/41161/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "41161",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.8504751324653625,
+    "eval_time_s": 0.003081123999999491
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9975358843803406,
+    "eval_time_s": 0.003748961000000328
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_rpart/1468/repl",
+   "config": {
+    "cp": 0.0042341166517,
+    "maxdepth": 6,
+    "minbucket": 78,
+    "minsplit": 8,
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1468"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.3910577595233917,
+    "eval_time_s": 0.0021900529999996365
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.4095296561717987,
+    "eval_time_s": 0.00178512499999961
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_rpart/1493/trainsize",
+   "config": {
+    "cp": 0.0042341166517,
+    "maxdepth": 6,
+    "minbucket": 78,
+    "minsplit": 8,
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1493"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.0018258531345054507,
+    "eval_time_s": 0.0017448590000004316
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.09963459521532059,
+    "eval_time_s": 0.0017287779999985986
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_rpart/23381/repl",
+   "config": {
+    "cp": 0.0042341166517,
+    "maxdepth": 6,
+    "minbucket": 78,
+    "minsplit": 8,
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "23381"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.5995867252349854,
+    "eval_time_s": 0.001770838000000552
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.5806219577789307,
+    "eval_time_s": 0.001675216999998952
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_rpart/40900/repl",
+   "config": {
+    "cp": 0.0042341166517,
+    "maxdepth": 6,
+    "minbucket": 78,
+    "minsplit": 8,
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "40900"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9916276335716248,
+    "eval_time_s": 0.0018831610000002996
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9912097454071045,
+    "eval_time_s": 0.0017997029999996528
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_super/29/trainsize",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "29",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.5916311740875244,
+    "eval_time_s": 0.011178559999999393
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.6573952436447144,
+    "eval_time_s": 0.00970933400000007
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_super/1515/trainsize",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1515",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.3143598139286041,
+    "eval_time_s": 0.015091970000000288
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.34157946705818176,
+    "eval_time_s": 0.011928031000000061
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_svm/24/repl",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "24",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9230775237083435,
+    "eval_time_s": 0.0032984349999996
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9099025726318359,
+    "eval_time_s": 0.0033466359999998474
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_svm/24/trainsize",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "24",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.7211146950721741,
+    "eval_time_s": 0.0025597990000001403
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9099025726318359,
+    "eval_time_s": 0.002217821999998648
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_svm/1050/repl",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1050",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.8952618837356567,
+    "eval_time_s": 0.00223868199999977
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.8963446617126465,
+    "eval_time_s": 0.0021344739999999973
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_svm/1111/repl",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1111",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9803210496902466,
+    "eval_time_s": 0.002317741000000595
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9810980558395386,
+    "eval_time_s": 0.002234183000000556
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_svm/40982/repl",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "40982",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.6492646932601929,
+    "eval_time_s": 0.002724279999998913
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.6404780149459839,
+    "eval_time_s": 0.002322840999999798
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_xgboost/24/repl",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "24",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9888247847557068,
+    "eval_time_s": 0.0061663259999988895
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9916219711303711,
+    "eval_time_s": 0.005693401999998571
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_xgboost/300/trainsize",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "300",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.04304448515176773,
+    "eval_time_s": 0.004446865000000244
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9644514918327332,
+    "eval_time_s": 0.003917966000001272
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_xgboost/458/trainsize",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "458",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.4152700901031494,
+    "eval_time_s": 0.0040157109999992
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9732011556625366,
+    "eval_time_s": 0.004120077999999694
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/rbv2_xgboost/41163/repl",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "41163",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9821988344192505,
+    "eval_time_s": 0.004378846999999908
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9831528663635254,
+    "eval_time_s": 0.003980934999999519
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/lcbench/189905/epoch",
+   "config": {
+    "OpenML_task_id": "189905",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -10.688243865966797,
+    "eval_time_s": 0.003973241000000627
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -90.16989135742188,
+    "eval_time_s": 0.003332569999999535
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/lcbench/189866/epoch",
+   "config": {
+    "OpenML_task_id": "189866",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -48.38401412963867,
+    "eval_time_s": 0.0029593850000004807
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -66.76338195800781,
+    "eval_time_s": 0.0030300180000004673
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/lcbench/189908/epoch",
+   "config": {
+    "OpenML_task_id": "189908",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -5.968394756317139,
+    "eval_time_s": 0.0036841039999995218
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -87.83885192871094,
+    "eval_time_s": 0.003458728000000022
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "yahpo/lcbench/168908/epoch",
+   "config": {
+    "OpenML_task_id": "168908",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -49.54397201538086,
+    "eval_time_s": 0.0028331850000000713
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -68.48429870605469,
+    "eval_time_s": 0.00294977599999946
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "pd1/uniref50_transformer_128",
+   "status": "failed",
+   "error": "FileNotFoundError: Can't find surrogate at /[removed]/carps_task_data/MFPBench/pd1/surrogates/uniref50-transformer-128-valid_error_rate.json.\n`python -m mfpbench download --status --data-dir  /[removed]/carps_task_data/MFPBench",
+   "traceback": "Traceback (most recent call last):\n  File \"/root/proj/experiments/load_check.py\", line 157, in main\n    row.update(CHECKS[task[\"benchmark\"]](task, data_root))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/proj/experiments/load_check.py\", line 109, in check_pd1_task\n    out[label] = {\"fidelity\": fid, \"value\": query(config, fid), \"eval_time_s\": time.perf_counter() - t0}\n                                            ^^^^^^^^^^^^^^^^^^\n  File \"/root/proj/experiments/load_check.py\", line 102, in query\n    return float(bench.query(dict(config), at=int(fid)).as_dict()[task[\"metric\"]])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/mfpbench/benchmark.py\", line 310, in query\n    result=self._objective_function(__config, at=at),\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/mfpbench/pd1/benchmark.py\", line 178, in _objective_function\n    return self._results_for(config, fidelities=[at])[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/mfpbench/pd1/benchmark.py\", line 204, in _results_for\n    for metric, surrogate in self.surrogates.items():\n                             ^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/mfpbench/pd1/benchmark.py\", line 148, in surrogates\n    raise FileNotFoundError(\nFileNotFoundError: Can't find surrogate at /[removed]/carps_task_data/MFPBench/pd1/surrogates/uniref50-transformer-128-valid_error_rate.json.\n`python -m mfpbench download --status --data-dir  /[removed]/carps_task_data/MFPBench\n"
+  },
+  {
+   "phase": "dev",
+   "task_id": "hpo_rl_bench/DQN/Asteroids-v0",
+   "config": {
+    "epsilon": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 78.439943683,
+   "lowest": {
+    "fidelity": 1,
+    "value": -187.0,
+    "eval_time_s": 6.23680000018112e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -193.33333333333334,
+    "eval_time_s": 2.5708999999096704e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "hpo_rl_bench/PPO/Acrobot-v1",
+   "config": {
+    "clip": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 79.06958848800001,
+   "lowest": {
+    "fidelity": 1,
+    "value": 500.0,
+    "eval_time_s": 4.602699999622928e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": 500.0,
+    "eval_time_s": 1.872500001809385e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "dev",
+   "task_id": "hpo_rl_bench/SAC/Humanoid-v2",
+   "config": {
+    "gamma": 0.9,
+    "lr": -2,
+    "tau": 0.01
+   },
+   "load_time_s": 60.12376280699999,
+   "lowest": {
+    "fidelity": 1,
+    "value": -272.36727376666664,
+    "eval_time_s": 3.8883000001987966e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -286.1971643,
+    "eval_time_s": 1.2924000003522451e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_aknn/24/repl",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "24"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9992945194244385,
+    "eval_time_s": 0.0033439679999958116
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.998846709728241,
+    "eval_time_s": 0.003139051000005111
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_aknn/24/trainsize",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "24"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.9531425833702087,
+    "eval_time_s": 0.0033835130000170466
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.998846709728241,
+    "eval_time_s": 0.003142096999994237
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_aknn/1590/repl",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "1590"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.743994951248169,
+    "eval_time_s": 0.0033996129999991354
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.7047752141952515,
+    "eval_time_s": 0.0031328000000030443
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_aknn/4541/trainsize",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "4541"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.562218427658081,
+    "eval_time_s": 0.0035924569999963296
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.4678911566734314,
+    "eval_time_s": 0.0032614320000163843
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_aknn/40996/trainsize",
+   "config": {
+    "M": 19,
+    "distance": "cosine",
+    "ef": 124,
+    "ef_construction": 134,
+    "k": 18,
+    "num.impute.selected.cpo": "impute.mean",
+    "task_id": "40996"
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.5373820066452026,
+    "eval_time_s": 0.004275004999982457
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.8855369687080383,
+    "eval_time_s": 0.003648532999989129
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_glmnet/54/repl",
+   "config": {
+    "alpha": 0.2193456349269,
+    "num.impute.selected.cpo": "impute.median",
+    "s": 2.2603091775297,
+    "task_id": "54"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.2521759271621704,
+    "eval_time_s": 0.0026857999999947424
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.25851529836654663,
+    "eval_time_s": 0.00214461599998117
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_glmnet/1476/repl",
+   "config": {
+    "alpha": 0.2193456349269,
+    "num.impute.selected.cpo": "impute.median",
+    "s": 2.2603091775297,
+    "task_id": "1476"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.2101193517446518,
+    "eval_time_s": 0.0026574059999973088
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.22670923173427582,
+    "eval_time_s": 0.002503335999989531
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_ranger/1056/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "1056",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.9884518980979919,
+    "eval_time_s": 0.00384465199999795
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9927834868431091,
+    "eval_time_s": 0.0032813859999976103
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_ranger/4154/repl",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "4154",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9967290163040161,
+    "eval_time_s": 0.003572007000002486
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9967033267021179,
+    "eval_time_s": 0.004554705000003878
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_ranger/4154/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "4154",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.9944820404052734,
+    "eval_time_s": 0.00300467300002083
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9967033267021179,
+    "eval_time_s": 0.0028012690000025486
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_ranger/40923/trainsize",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "40923",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.41719290614128113,
+    "eval_time_s": 0.002966069999985166
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9841885566711426,
+    "eval_time_s": 0.0026822540000068784
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_ranger/41159/repl",
+   "config": {
+    "min.node.size": 2,
+    "mtry.power": 0.962869242496,
+    "num.impute.selected.cpo": "impute.hist",
+    "num.trees": 1160,
+    "respect.unordered.factors": "partition",
+    "sample.fraction": 0.2672475362371,
+    "splitrule": "extratrees",
+    "task_id": "41159",
+    "num.random.splits": 65
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9807602167129517,
+    "eval_time_s": 0.008125109000019393
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9850486516952515,
+    "eval_time_s": 0.0033270729999799187
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_rpart/18/repl",
+   "config": {
+    "cp": 0.0042341166517,
+    "maxdepth": 6,
+    "minbucket": 78,
+    "minsplit": 8,
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "18"
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.6836507320404053,
+    "eval_time_s": 0.0022339949999832243
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.6920511722564697,
+    "eval_time_s": 0.0019579929999906653
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_super/32/trainsize",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "32",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.6391692161560059,
+    "eval_time_s": 0.01283203199997729
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.36654236912727356,
+    "eval_time_s": 0.011268373999996584
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_super/458/repl",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "458",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.6480420231819153,
+    "eval_time_s": 0.009948035999997273
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.6071383357048035,
+    "eval_time_s": 0.009395311000020001
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_super/1479/repl",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1479",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.47935792803764343,
+    "eval_time_s": 0.009938858999987588
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.4826248586177826,
+    "eval_time_s": 0.009469201999991128
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_super/40496/trainsize",
+   "config": {
+    "learner_id": "glmnet",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "40496",
+    "glmnet.alpha": 0.6933790374316,
+    "glmnet.s": 37.7186313342148
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.3233978748321533,
+    "eval_time_s": 0.009295191999996177
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.3497885465621948,
+    "eval_time_s": 0.009087158999989242
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_svm/1462/trainsize",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "1462",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.6309993863105774,
+    "eval_time_s": 0.0024179540000091038
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.8756566047668457,
+    "eval_time_s": 0.00223875399998974
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_svm/40981/repl",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "40981",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.8085049390792847,
+    "eval_time_s": 0.0022208000000034644
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.797976553440094,
+    "eval_time_s": 0.002100624000007656
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_svm/41164/trainsize",
+   "config": {
+    "cost": 0.003649783965,
+    "kernel": "polynomial",
+    "num.impute.selected.cpo": "impute.median",
+    "task_id": "41164",
+    "tolerance": 0.0146165936353,
+    "degree": 3
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.22727680206298828,
+    "eval_time_s": 0.0022350970000104553
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.5620685815811157,
+    "eval_time_s": 0.0021080070000039086
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_xgboost/375/repl",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "375",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9648231267929077,
+    "eval_time_s": 0.004750857000004771
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.9662927985191345,
+    "eval_time_s": 0.004343836000003876
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_xgboost/40498/repl",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "40498",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.6756988167762756,
+    "eval_time_s": 0.004337644000003138
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.6602829694747925,
+    "eval_time_s": 0.004195105999997395
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_xgboost/40685/trainsize",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "40685",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 0.03,
+    "value": -0.9458117485046387,
+    "eval_time_s": 0.004128198000017846
+   },
+   "highest": {
+    "fidelity": 1.0,
+    "value": -0.9695179462432861,
+    "eval_time_s": 0.003985859000010805
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/rbv2_xgboost/41162/repl",
+   "config": {
+    "alpha": 0.0196601583281,
+    "booster": "gbtree",
+    "lambda": 2.2603091775297,
+    "nrounds": 1570,
+    "num.impute.selected.cpo": "impute.mean",
+    "subsample": 0.3087157328974,
+    "task_id": "41162",
+    "colsample_bylevel": 0.0564274751025,
+    "colsample_bytree": 0.5250837571992,
+    "eta": 0.0281838319601,
+    "gamma": 5.98320446e-05,
+    "max_depth": 12,
+    "min_child_weight": 14.7105957123296
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.8931737542152405,
+    "eval_time_s": 0.004087561000005735
+   },
+   "highest": {
+    "fidelity": 10,
+    "value": -0.8907188177108765,
+    "eval_time_s": 0.003920906999979934
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/168910/epoch",
+   "config": {
+    "OpenML_task_id": "168910",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -12.358654975891113,
+    "eval_time_s": 0.002858066000015924
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -64.38475799560547,
+    "eval_time_s": 0.003468831999981603
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/189873/epoch",
+   "config": {
+    "OpenML_task_id": "189873",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.31728073954582214,
+    "eval_time_s": 0.002830404000008002
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -75.6829833984375,
+    "eval_time_s": 0.0029256939999982023
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/168329/epoch",
+   "config": {
+    "OpenML_task_id": "168329",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.9146652221679688,
+    "eval_time_s": 0.002917918999997937
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -32.668460845947266,
+    "eval_time_s": 0.0028993939999963914
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/189865/epoch",
+   "config": {
+    "OpenML_task_id": "189865",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -46.75098419189453,
+    "eval_time_s": 0.0027812909999909152
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -94.10944366455078,
+    "eval_time_s": 0.002958636000016668
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/167190/epoch",
+   "config": {
+    "OpenML_task_id": "167190",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -46.274227142333984,
+    "eval_time_s": 0.002807378999989396
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -76.7971420288086,
+    "eval_time_s": 0.0032068149999986417
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/167201/epoch",
+   "config": {
+    "OpenML_task_id": "167201",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -26.255956649780273,
+    "eval_time_s": 0.0031522129999927984
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -64.93294525146484,
+    "eval_time_s": 0.0029687649999914356
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/167152/epoch",
+   "config": {
+    "OpenML_task_id": "167152",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -6.369812965393066,
+    "eval_time_s": 0.0027877429999989545
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -95.56920623779297,
+    "eval_time_s": 0.0029971700000146484
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "yahpo/lcbench/146212/epoch",
+   "config": {
+    "OpenML_task_id": "146212",
+    "batch_size": 34,
+    "learning_rate": 0.0917595938727,
+    "max_dropout": 0.3024765896195,
+    "max_units": 219,
+    "momentum": 0.1272278301126,
+    "num_layers": 4,
+    "weight_decay": 0.0033468839091
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": -0.43388479948043823,
+    "eval_time_s": 0.0028286499999978787
+   },
+   "highest": {
+    "fidelity": 52,
+    "value": -89.93183898925781,
+    "eval_time_s": 0.0028547599999910744
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "pd1/cifar100_wideresnet_2048",
+   "config": {
+    "lr_decay_factor": 0.224814609597,
+    "lr_initial": 8.2361824726471,
+    "lr_power": 0.6750106214598,
+    "opt_momentum": 0.0044969100041
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": 0.5743144750595093,
+    "eval_time_s": 3.8769922550000047
+   },
+   "highest": {
+    "fidelity": 199,
+    "value": 0.4160650968551636,
+    "eval_time_s": 0.007071300000006886
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "pd1/imagenet_resnet_512",
+   "config": {
+    "lr_decay_factor": 0.2251340562399,
+    "lr_initial": 8.2321369194226,
+    "lr_power": 0.6746585938231,
+    "opt_momentum": 0.0044969100041
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": 0.8292577862739563,
+    "eval_time_s": 17.609078656999998
+   },
+   "highest": {
+    "fidelity": 99,
+    "value": 0.3032563328742981,
+    "eval_time_s": 0.012746035000020584
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "pd1/lm1b_transformer_2048",
+   "config": {
+    "lr_decay_factor": 0.2250679223662,
+    "lr_initial": 8.4083948332645,
+    "lr_power": 0.6751680672459,
+    "opt_momentum": 0.0044969212234
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": 0.7888890504837036,
+    "eval_time_s": 33.359837991000006
+   },
+   "highest": {
+    "fidelity": 74,
+    "value": 0.6952154636383057,
+    "eval_time_s": 0.008681158000001687
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "pd1/translatewmt_xformer_64",
+   "config": {
+    "lr_decay_factor": 0.2246612914545,
+    "lr_initial": 8.2889233839699,
+    "lr_power": 0.6745763633799,
+    "opt_momentum": 0.0044804634219
+   },
+   "lowest": {
+    "fidelity": 1,
+    "value": 0.6611573100090027,
+    "eval_time_s": 39.42407343799999
+   },
+   "highest": {
+    "fidelity": 19,
+    "value": 0.5925443768501282,
+    "eval_time_s": 0.007556630999999925
+   },
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/DQN/Breakout-v0",
+   "config": {
+    "epsilon": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 78.94059820899997,
+   "lowest": {
+    "fidelity": 1,
+    "value": -1.6666666666666667,
+    "eval_time_s": 8.986799997501294e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -1.5,
+    "eval_time_s": 1.4699000018936204e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/DQN/CartPole-v1",
+   "config": {
+    "epsilon": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 85.25033124000004,
+   "lowest": {
+    "fidelity": 1,
+    "value": -11.933333333333332,
+    "eval_time_s": 4.347399999460322e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -10.533333333333333,
+    "eval_time_s": 1.3405999993665318e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/PPO/Seaquest-v0",
+   "config": {
+    "clip": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 82.97127525999997,
+   "lowest": {
+    "fidelity": 1,
+    "value": -33.333333333333336,
+    "eval_time_s": 3.748199992514856e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -126.66666666666667,
+    "eval_time_s": 1.664299998083152e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/PPO/Hopper-v2",
+   "config": {
+    "clip": 0.2,
+    "gamma": 1.0,
+    "lr": -1
+   },
+   "load_time_s": 76.072033325,
+   "lowest": {
+    "fidelity": 1,
+    "value": -15.682632899999996,
+    "eval_time_s": 3.959699995448318e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -130.34954803333335,
+    "eval_time_s": 1.5641000004507077e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/SAC/Ant-v2",
+   "config": {
+    "gamma": 0.9,
+    "lr": -2,
+    "tau": 0.01
+   },
+   "load_time_s": 61.560485201000006,
+   "lowest": {
+    "fidelity": 1,
+    "value": -962.9845894,
+    "eval_time_s": 3.346500000134256e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": -854.3091951,
+    "eval_time_s": 3.094900000633061e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  },
+  {
+   "phase": "test",
+   "task_id": "hpo_rl_bench/SAC/Pendulum-v0",
+   "config": {
+    "gamma": 0.9,
+    "lr": -2,
+    "tau": 0.01
+   },
+   "load_time_s": 66.83725613700005,
+   "lowest": {
+    "fidelity": 1,
+    "value": 170.49314460000002,
+    "eval_time_s": 3.451600002790656e-05
+   },
+   "highest": {
+    "fidelity": 100,
+    "value": 171.81475930000002,
+    "eval_time_s": 1.2233000006744987e-05
+   },
+   "snaps": [],
+   "status": "ok"
+  }
+ ]
+}

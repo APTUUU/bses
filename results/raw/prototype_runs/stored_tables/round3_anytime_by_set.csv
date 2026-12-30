@@ -1,0 +1,3701 @@
+set,version,budget,median_set
+development,A1+B1+B3,1.0,1.0
+development,A1+B1+B3,2.0,1.0
+development,A1+B1+B3,3.0,1.0
+development,A1+B1+B3,4.0,1.0
+development,A1+B1+B3,5.0,0.4698176743145276
+development,A1+B1+B3,6.0,0.4698176743145276
+development,A1+B1+B3,7.0,0.4698176743145276
+development,A1+B1+B3,8.0,0.40481955485417864
+development,A1+B1+B3,9.0,0.37574678027118336
+development,A1+B1+B3,10.0,0.37574678027118336
+development,A1+B1+B3,11.0,0.37574678027118336
+development,A1+B1+B3,12.0,0.28431152644868873
+development,A1+B1+B3,13.0,0.2524578909920424
+development,A1+B1+B3,14.0,0.2524578909920424
+development,A1+B1+B3,15.0,0.23002021969507638
+development,A1+B1+B3,16.0,0.23002021969507638
+development,A1+B1+B3,17.0,0.22128370479461462
+development,A1+B1+B3,18.0,0.20202266001836283
+development,A1+B1+B3,19.0,0.18706758898882409
+development,A1+B1+B3,20.0,0.17535180471335982
+development,A1+B1+B3,21.0,0.17535180471335982
+development,A1+B1+B3,22.0,0.15119797012517291
+development,A1+B1+B3,23.0,0.15119797012517291
+development,A1+B1+B3,24.0,0.15119797012517291
+development,A1+B1+B3,25.0,0.15119797012517291
+development,A1+B1+B3,26.0,0.10913523175973414
+development,A1+B1+B3,27.0,0.10913523175973414
+development,A1+B1+B3,28.0,0.10913523175973414
+development,A1+B1+B3,29.0,0.10913523175973414
+development,A1+B1+B3,30.0,0.10541180092588662
+development,A1+B1+B3,31.0,0.10302494048415937
+development,A1+B1+B3,32.0,0.10302494048415937
+development,A1+B1+B3,33.0,0.10302494048415937
+development,A1+B1+B3,34.0,0.09909714764435298
+development,A1+B1+B3,35.0,0.09909714764435298
+development,A1+B1+B3,36.0,0.09909714764435298
+development,A1+B1+B3,37.0,0.09909714764435298
+development,A1+B1+B3,38.0,0.09376751411643489
+development,A1+B1+B3,39.0,0.09376751411643489
+development,A1+B1+B3,40.0,0.09376751411643489
+development,A1+B1+B3,41.0,0.09376751411643489
+development,A1+B1+B3,42.0,0.09376751411643489
+development,A1+B1+B3,43.0,0.09376751411643489
+development,A1+B1+B3,44.0,0.09376751411643489
+development,A1+B1+B3,45.0,0.08969182418453091
+development,A1+B1+B3,46.0,0.08969182418453091
+development,A1+B1+B3,47.0,0.08969182418453091
+development,A1+B1+B3,48.0,0.08969182418453091
+development,A1+B1+B3,49.0,0.08723967509492817
+development,A1+B1+B3,50.0,0.08516327530451416
+development,DEHB,1.0,1.0
+development,DEHB,2.0,1.0
+development,DEHB,3.0,1.0
+development,DEHB,4.0,1.0
+development,DEHB,5.0,0.5280465470538951
+development,DEHB,6.0,0.5280465470538951
+development,DEHB,7.0,0.4592109488227206
+development,DEHB,8.0,0.36600671584545375
+development,DEHB,9.0,0.36600671584545375
+development,DEHB,10.0,0.36600671584545375
+development,DEHB,11.0,0.32718254472669656
+development,DEHB,12.0,0.3051402032628032
+development,DEHB,13.0,0.2884974441888596
+development,DEHB,14.0,0.2884974441888596
+development,DEHB,15.0,0.2743774164381688
+development,DEHB,16.0,0.2743774164381688
+development,DEHB,17.0,0.2743774164381688
+development,DEHB,18.0,0.2743774164381688
+development,DEHB,19.0,0.2743774164381688
+development,DEHB,20.0,0.26004364141664166
+development,DEHB,21.0,0.26004364141664166
+development,DEHB,22.0,0.26004364141664166
+development,DEHB,23.0,0.26004364141664166
+development,DEHB,24.0,0.26004364141664166
+development,DEHB,25.0,0.26004364141664166
+development,DEHB,26.0,0.26004364141664166
+development,DEHB,27.0,0.23799486430363206
+development,DEHB,28.0,0.21651381634506334
+development,DEHB,29.0,0.21651381634506334
+development,DEHB,30.0,0.21651381634506334
+development,DEHB,31.0,0.21352984489709523
+development,DEHB,32.0,0.21352984489709523
+development,DEHB,33.0,0.21352984489709523
+development,DEHB,34.0,0.21352984489709523
+development,DEHB,35.0,0.21352984489709523
+development,DEHB,36.0,0.21352984489709523
+development,DEHB,37.0,0.21352984489709523
+development,DEHB,38.0,0.21352984489709523
+development,DEHB,39.0,0.21352984489709523
+development,DEHB,40.0,0.21352984489709523
+development,DEHB,41.0,0.1937817973586225
+development,DEHB,42.0,0.1797939271230401
+development,DEHB,43.0,0.17032803589881895
+development,DEHB,44.0,0.17032803589881895
+development,DEHB,45.0,0.17032803589881895
+development,DEHB,46.0,0.15027715901792557
+development,DEHB,47.0,0.15027715901792557
+development,DEHB,48.0,0.15027715901792557
+development,DEHB,49.0,0.1408612167882141
+development,DEHB,50.0,0.1408612167882141
+development,E4 swarm of small ES,1.0,1.0
+development,E4 swarm of small ES,2.0,1.0
+development,E4 swarm of small ES,3.0,1.0
+development,E4 swarm of small ES,4.0,1.0
+development,E4 swarm of small ES,5.0,0.42658405929913595
+development,E4 swarm of small ES,6.0,0.42658405929913595
+development,E4 swarm of small ES,7.0,0.42658405929913595
+development,E4 swarm of small ES,8.0,0.42658405929913595
+development,E4 swarm of small ES,9.0,0.29148560178148547
+development,E4 swarm of small ES,10.0,0.29148560178148547
+development,E4 swarm of small ES,11.0,0.29148560178148547
+development,E4 swarm of small ES,12.0,0.29148560178148547
+development,E4 swarm of small ES,13.0,0.29148560178148547
+development,E4 swarm of small ES,14.0,0.27591275263671067
+development,E4 swarm of small ES,15.0,0.27591275263671067
+development,E4 swarm of small ES,16.0,0.27591275263671067
+development,E4 swarm of small ES,17.0,0.27591275263671067
+development,E4 swarm of small ES,18.0,0.2174448853702302
+development,E4 swarm of small ES,19.0,0.2174448853702302
+development,E4 swarm of small ES,20.0,0.2174448853702302
+development,E4 swarm of small ES,21.0,0.2174448853702302
+development,E4 swarm of small ES,22.0,0.18249062439618885
+development,E4 swarm of small ES,23.0,0.18249062439618885
+development,E4 swarm of small ES,24.0,0.18249062439618885
+development,E4 swarm of small ES,25.0,0.18249062439618885
+development,E4 swarm of small ES,26.0,0.14305235512433495
+development,E4 swarm of small ES,27.0,0.14305235512433495
+development,E4 swarm of small ES,28.0,0.14305235512433495
+development,E4 swarm of small ES,29.0,0.14305235512433495
+development,E4 swarm of small ES,30.0,0.14305235512433495
+development,E4 swarm of small ES,31.0,0.14305235512433495
+development,E4 swarm of small ES,32.0,0.14305235512433495
+development,E4 swarm of small ES,33.0,0.14305235512433495
+development,E4 swarm of small ES,34.0,0.14305235512433495
+development,E4 swarm of small ES,35.0,0.10955601446845167
+development,E4 swarm of small ES,36.0,0.10955601446845167
+development,E4 swarm of small ES,37.0,0.10955601446845167
+development,E4 swarm of small ES,38.0,0.10955601446845167
+development,E4 swarm of small ES,39.0,0.10022083244035584
+development,E4 swarm of small ES,40.0,0.09852713893242722
+development,E4 swarm of small ES,41.0,0.09852713893242722
+development,E4 swarm of small ES,42.0,0.09852713893242722
+development,E4 swarm of small ES,43.0,0.09852713893242722
+development,E4 swarm of small ES,44.0,0.09852713893242722
+development,E4 swarm of small ES,45.0,0.09852713893242722
+development,E4 swarm of small ES,46.0,0.09852713893242722
+development,E4 swarm of small ES,47.0,0.09852713893242722
+development,E4 swarm of small ES,48.0,0.0980703867867411
+development,E4 swarm of small ES,49.0,0.0980703867867411
+development,E4 swarm of small ES,50.0,0.0980703867867411
+development,HB,1.0,1.0
+development,HB,2.0,1.0
+development,HB,3.0,1.0
+development,HB,4.0,1.0
+development,HB,5.0,0.5228886874519744
+development,HB,6.0,0.5228886874519744
+development,HB,7.0,0.5228886874519744
+development,HB,8.0,0.39522715056327307
+development,HB,9.0,0.39522715056327307
+development,HB,10.0,0.39522715056327307
+development,HB,11.0,0.39295441224732924
+development,HB,12.0,0.3855148768949952
+development,HB,13.0,0.3665018222289711
+development,HB,14.0,0.3665018222289711
+development,HB,15.0,0.34324686348033934
+development,HB,16.0,0.3204764264955976
+development,HB,17.0,0.3204764264955976
+development,HB,18.0,0.3204764264955976
+development,HB,19.0,0.3204764264955976
+development,HB,20.0,0.2449456315611335
+development,HB,21.0,0.2449456315611335
+development,HB,22.0,0.2449456315611335
+development,HB,23.0,0.2449456315611335
+development,HB,24.0,0.23503392450108884
+development,HB,25.0,0.23503392450108884
+development,HB,26.0,0.23503392450108884
+development,HB,27.0,0.22678008252071302
+development,HB,28.0,0.22678008252071302
+development,HB,29.0,0.22097286374555902
+development,HB,30.0,0.22097286374555902
+development,HB,31.0,0.22097286374555902
+development,HB,32.0,0.204383140487316
+development,HB,33.0,0.204383140487316
+development,HB,34.0,0.204383140487316
+development,HB,35.0,0.204383140487316
+development,HB,36.0,0.13930639118993202
+development,HB,37.0,0.13930639118993202
+development,HB,38.0,0.13930639118993202
+development,HB,39.0,0.13930639118993202
+development,HB,40.0,0.13930639118993202
+development,HB,41.0,0.13930639118993202
+development,HB,42.0,0.13930639118993202
+development,HB,43.0,0.13930639118993202
+development,HB,44.0,0.13930639118993202
+development,HB,45.0,0.13930639118993202
+development,HB,46.0,0.13930639118993202
+development,HB,47.0,0.13930639118993202
+development,HB,48.0,0.13930639118993202
+development,HB,49.0,0.13930639118993202
+development,HB,50.0,0.13930639118993202
+development,R2b core,1.0,1.0
+development,R2b core,2.0,1.0
+development,R2b core,3.0,1.0
+development,R2b core,4.0,1.0
+development,R2b core,5.0,0.5634667306699999
+development,R2b core,6.0,0.5634667306699999
+development,R2b core,7.0,0.5634667306699999
+development,R2b core,8.0,0.5634667306699999
+development,R2b core,9.0,0.40358768861643046
+development,R2b core,10.0,0.40358768861643046
+development,R2b core,11.0,0.40358768861643046
+development,R2b core,12.0,0.40358768861643046
+development,R2b core,13.0,0.30054555790209114
+development,R2b core,14.0,0.25812056432548325
+development,R2b core,15.0,0.25812056432548325
+development,R2b core,16.0,0.25812056432548325
+development,R2b core,17.0,0.23831279763751403
+development,R2b core,18.0,0.21419311478093372
+development,R2b core,19.0,0.21419311478093372
+development,R2b core,20.0,0.21419311478093372
+development,R2b core,21.0,0.19148354361496123
+development,R2b core,22.0,0.19148354361496123
+development,R2b core,23.0,0.19148354361496123
+development,R2b core,24.0,0.19148354361496123
+development,R2b core,25.0,0.1742485412900892
+development,R2b core,26.0,0.1517349161051315
+development,R2b core,27.0,0.1380329060814286
+development,R2b core,28.0,0.1380329060814286
+development,R2b core,29.0,0.12384314583411937
+development,R2b core,30.0,0.11918160968820203
+development,R2b core,31.0,0.11918160968820203
+development,R2b core,32.0,0.11918160968820203
+development,R2b core,33.0,0.11918160968820203
+development,R2b core,34.0,0.11670604846688012
+development,R2b core,35.0,0.11670604846688012
+development,R2b core,36.0,0.11670604846688012
+development,R2b core,37.0,0.11670604846688012
+development,R2b core,38.0,0.10446925710304203
+development,R2b core,39.0,0.10446925710304203
+development,R2b core,40.0,0.10446925710304203
+development,R2b core,41.0,0.10446925710304203
+development,R2b core,42.0,0.10446925710304203
+development,R2b core,43.0,0.10446925710304203
+development,R2b core,44.0,0.10446925710304203
+development,R2b core,45.0,0.10446925710304203
+development,R2b core,46.0,0.1022738456833811
+development,R2b core,47.0,0.09782976227115268
+development,R2b core,48.0,0.09782976227115268
+development,R2b core,49.0,0.09782976227115268
+development,R2b core,50.0,0.09379835932342971
+development,R2b core +E1,1.0,1.0
+development,R2b core +E1,2.0,1.0
+development,R2b core +E1,3.0,1.0
+development,R2b core +E1,4.0,1.0
+development,R2b core +E1,5.0,0.5634667306699999
+development,R2b core +E1,6.0,0.5634667306699999
+development,R2b core +E1,7.0,0.5634667306699999
+development,R2b core +E1,8.0,0.5634667306699999
+development,R2b core +E1,9.0,0.38765226134841546
+development,R2b core +E1,10.0,0.38765226134841546
+development,R2b core +E1,11.0,0.38765226134841546
+development,R2b core +E1,12.0,0.38765226134841546
+development,R2b core +E1,13.0,0.2919763122531911
+development,R2b core +E1,14.0,0.2628410741598787
+development,R2b core +E1,15.0,0.2628410741598787
+development,R2b core +E1,16.0,0.2628410741598787
+development,R2b core +E1,17.0,0.23104949344624628
+development,R2b core +E1,18.0,0.20454543062935596
+development,R2b core +E1,19.0,0.20454543062935596
+development,R2b core +E1,20.0,0.20454543062935596
+development,R2b core +E1,21.0,0.17903207356422107
+development,R2b core +E1,22.0,0.15398004383782227
+development,R2b core +E1,23.0,0.15398004383782227
+development,R2b core +E1,24.0,0.15398004383782227
+development,R2b core +E1,25.0,0.15398004383782227
+development,R2b core +E1,26.0,0.11421733047860663
+development,R2b core +E1,27.0,0.10606474876360747
+development,R2b core +E1,28.0,0.10606474876360747
+development,R2b core +E1,29.0,0.10147201381250343
+development,R2b core +E1,30.0,0.10147201381250343
+development,R2b core +E1,31.0,0.10147201381250343
+development,R2b core +E1,32.0,0.10147201381250343
+development,R2b core +E1,33.0,0.10147201381250343
+development,R2b core +E1,34.0,0.10013059467149044
+development,R2b core +E1,35.0,0.10013059467149044
+development,R2b core +E1,36.0,0.10013059467149044
+development,R2b core +E1,37.0,0.10013059467149044
+development,R2b core +E1,38.0,0.09827139352149639
+development,R2b core +E1,39.0,0.0973835620795239
+development,R2b core +E1,40.0,0.0973835620795239
+development,R2b core +E1,41.0,0.0973835620795239
+development,R2b core +E1,42.0,0.0973835620795239
+development,R2b core +E1,43.0,0.0973835620795239
+development,R2b core +E1,44.0,0.0973835620795239
+development,R2b core +E1,45.0,0.0973835620795239
+development,R2b core +E1,46.0,0.09442101866608979
+development,R2b core +E1,47.0,0.09442101866608979
+development,R2b core +E1,48.0,0.09442101866608979
+development,R2b core +E1,49.0,0.09442101866608979
+development,R2b core +E1,50.0,0.09442101866608979
+development,R2b core +E1 ES only,1.0,1.0
+development,R2b core +E1 ES only,2.0,1.0
+development,R2b core +E1 ES only,3.0,1.0
+development,R2b core +E1 ES only,4.0,1.0
+development,R2b core +E1 ES only,5.0,0.5634667306699999
+development,R2b core +E1 ES only,6.0,0.5634667306699999
+development,R2b core +E1 ES only,7.0,0.5634667306699999
+development,R2b core +E1 ES only,8.0,0.5634667306699999
+development,R2b core +E1 ES only,9.0,0.4003222200326577
+development,R2b core +E1 ES only,10.0,0.4003222200326577
+development,R2b core +E1 ES only,11.0,0.4003222200326577
+development,R2b core +E1 ES only,12.0,0.4003222200326577
+development,R2b core +E1 ES only,13.0,0.3129099000245502
+development,R2b core +E1 ES only,14.0,0.27887466878491485
+development,R2b core +E1 ES only,15.0,0.27887466878491485
+development,R2b core +E1 ES only,16.0,0.27887466878491485
+development,R2b core +E1 ES only,17.0,0.2008150939370489
+development,R2b core +E1 ES only,18.0,0.16343181646475097
+development,R2b core +E1 ES only,19.0,0.16343181646475097
+development,R2b core +E1 ES only,20.0,0.16343181646475097
+development,R2b core +E1 ES only,21.0,0.12534621660492484
+development,R2b core +E1 ES only,22.0,0.12534621660492484
+development,R2b core +E1 ES only,23.0,0.12534621660492484
+development,R2b core +E1 ES only,24.0,0.12534621660492484
+development,R2b core +E1 ES only,25.0,0.12060109270086167
+development,R2b core +E1 ES only,26.0,0.10766432550355676
+development,R2b core +E1 ES only,27.0,0.10592120078636952
+development,R2b core +E1 ES only,28.0,0.10592120078636952
+development,R2b core +E1 ES only,29.0,0.10302861532542545
+development,R2b core +E1 ES only,30.0,0.0974414785356352
+development,R2b core +E1 ES only,31.0,0.09533421077531457
+development,R2b core +E1 ES only,32.0,0.09533421077531457
+development,R2b core +E1 ES only,33.0,0.09533421077531457
+development,R2b core +E1 ES only,34.0,0.09533421077531457
+development,R2b core +E1 ES only,35.0,0.09533421077531457
+development,R2b core +E1 ES only,36.0,0.09533421077531457
+development,R2b core +E1 ES only,37.0,0.09533421077531457
+development,R2b core +E1 ES only,38.0,0.09533421077531457
+development,R2b core +E1 ES only,39.0,0.09417842215769637
+development,R2b core +E1 ES only,40.0,0.09417842215769637
+development,R2b core +E1 ES only,41.0,0.09253389554877983
+development,R2b core +E1 ES only,42.0,0.0914224602236639
+development,R2b core +E1 ES only,43.0,0.0914224602236639
+development,R2b core +E1 ES only,44.0,0.0914224602236639
+development,R2b core +E1 ES only,45.0,0.0914224602236639
+development,R2b core +E1 ES only,46.0,0.09113060217429153
+development,R2b core +E1 ES only,47.0,0.09113060217429153
+development,R2b core +E1 ES only,48.0,0.09113060217429153
+development,R2b core +E1 ES only,49.0,0.09113060217429153
+development,R2b core +E1 ES only,50.0,0.09113060217429153
+development,R2b core +E1+E3,1.0,1.0
+development,R2b core +E1+E3,2.0,1.0
+development,R2b core +E1+E3,3.0,1.0
+development,R2b core +E1+E3,4.0,1.0
+development,R2b core +E1+E3,5.0,0.5634667306699999
+development,R2b core +E1+E3,6.0,0.5634667306699999
+development,R2b core +E1+E3,7.0,0.5634667306699999
+development,R2b core +E1+E3,8.0,0.5634667306699999
+development,R2b core +E1+E3,9.0,0.33574919868719433
+development,R2b core +E1+E3,10.0,0.33574919868719433
+development,R2b core +E1+E3,11.0,0.33574919868719433
+development,R2b core +E1+E3,12.0,0.33574919868719433
+development,R2b core +E1+E3,13.0,0.3057628618389665
+development,R2b core +E1+E3,14.0,0.2884881412979687
+development,R2b core +E1+E3,15.0,0.2884881412979687
+development,R2b core +E1+E3,16.0,0.2884881412979687
+development,R2b core +E1+E3,17.0,0.2452579847154137
+development,R2b core +E1+E3,18.0,0.17180213959365737
+development,R2b core +E1+E3,19.0,0.17180213959365737
+development,R2b core +E1+E3,20.0,0.17180213959365737
+development,R2b core +E1+E3,21.0,0.17180213959365737
+development,R2b core +E1+E3,22.0,0.17180213959365737
+development,R2b core +E1+E3,23.0,0.17180213959365737
+development,R2b core +E1+E3,24.0,0.17180213959365737
+development,R2b core +E1+E3,25.0,0.17180213959365737
+development,R2b core +E1+E3,26.0,0.1429901422928075
+development,R2b core +E1+E3,27.0,0.1429901422928075
+development,R2b core +E1+E3,28.0,0.1429901422928075
+development,R2b core +E1+E3,29.0,0.1429901422928075
+development,R2b core +E1+E3,30.0,0.14112640808341786
+development,R2b core +E1+E3,31.0,0.14112640808341786
+development,R2b core +E1+E3,32.0,0.14112640808341786
+development,R2b core +E1+E3,33.0,0.1314892271053307
+development,R2b core +E1+E3,34.0,0.1137736991341353
+development,R2b core +E1+E3,35.0,0.10453274827138298
+development,R2b core +E1+E3,36.0,0.10453274827138298
+development,R2b core +E1+E3,37.0,0.10242247067438387
+development,R2b core +E1+E3,38.0,0.09926894647353798
+development,R2b core +E1+E3,39.0,0.09926894647353798
+development,R2b core +E1+E3,40.0,0.09926894647353798
+development,R2b core +E1+E3,41.0,0.09926894647353798
+development,R2b core +E1+E3,42.0,0.09926894647353798
+development,R2b core +E1+E3,43.0,0.09926894647353798
+development,R2b core +E1+E3,44.0,0.09926894647353798
+development,R2b core +E1+E3,45.0,0.09926894647353798
+development,R2b core +E1+E3,46.0,0.09926894647353798
+development,R2b core +E1+E3,47.0,0.09579800785834178
+development,R2b core +E1+E3,48.0,0.09549228148079582
+development,R2b core +E1+E3,49.0,0.09549228148079582
+development,R2b core +E1+E3,50.0,0.09549228148079582
+development,R2b core +E3,1.0,1.0
+development,R2b core +E3,2.0,1.0
+development,R2b core +E3,3.0,1.0
+development,R2b core +E3,4.0,1.0
+development,R2b core +E3,5.0,0.5634667306699999
+development,R2b core +E3,6.0,0.5634667306699999
+development,R2b core +E3,7.0,0.5634667306699999
+development,R2b core +E3,8.0,0.5634667306699999
+development,R2b core +E3,9.0,0.4007928034348748
+development,R2b core +E3,10.0,0.4007928034348748
+development,R2b core +E3,11.0,0.4007928034348748
+development,R2b core +E3,12.0,0.4007928034348748
+development,R2b core +E3,13.0,0.3156201807950326
+development,R2b core +E3,14.0,0.2778380448960255
+development,R2b core +E3,15.0,0.2778380448960255
+development,R2b core +E3,16.0,0.2778380448960255
+development,R2b core +E3,17.0,0.2591132292657721
+development,R2b core +E3,18.0,0.1949832612768332
+development,R2b core +E3,19.0,0.1949832612768332
+development,R2b core +E3,20.0,0.1949832612768332
+development,R2b core +E3,21.0,0.17383741381411022
+development,R2b core +E3,22.0,0.17383741381411022
+development,R2b core +E3,23.0,0.17383741381411022
+development,R2b core +E3,24.0,0.17383741381411022
+development,R2b core +E3,25.0,0.17383741381411022
+development,R2b core +E3,26.0,0.1635061294836286
+development,R2b core +E3,27.0,0.1635061294836286
+development,R2b core +E3,28.0,0.1635061294836286
+development,R2b core +E3,29.0,0.1635061294836286
+development,R2b core +E3,30.0,0.13781195578023486
+development,R2b core +E3,31.0,0.13781195578023486
+development,R2b core +E3,32.0,0.13781195578023486
+development,R2b core +E3,33.0,0.13781195578023486
+development,R2b core +E3,34.0,0.12658305827374555
+development,R2b core +E3,35.0,0.12658305827374555
+development,R2b core +E3,36.0,0.12658305827374555
+development,R2b core +E3,37.0,0.12658305827374555
+development,R2b core +E3,38.0,0.11752855340534947
+development,R2b core +E3,39.0,0.11752855340534947
+development,R2b core +E3,40.0,0.11752855340534947
+development,R2b core +E3,41.0,0.11752855340534947
+development,R2b core +E3,42.0,0.11085160672603203
+development,R2b core +E3,43.0,0.11085160672603203
+development,R2b core +E3,44.0,0.11085160672603203
+development,R2b core +E3,45.0,0.11085160672603203
+development,R2b core +E3,46.0,0.11085160672603203
+development,R2b core +E3,47.0,0.11085160672603203
+development,R2b core +E3,48.0,0.10391199154609936
+development,R2b core +E3,49.0,0.10391199154609936
+development,R2b core +E3,50.0,0.10391199154609936
+development,R2b core +H1,1.0,1.0
+development,R2b core +H1,2.0,1.0
+development,R2b core +H1,3.0,1.0
+development,R2b core +H1,4.0,1.0
+development,R2b core +H1,5.0,1.0
+development,R2b core +H1,6.0,0.5372258793859818
+development,R2b core +H1,7.0,0.5372258793859818
+development,R2b core +H1,8.0,0.5372258793859818
+development,R2b core +H1,9.0,0.5372258793859818
+development,R2b core +H1,10.0,0.5372258793859818
+development,R2b core +H1,11.0,0.3037526764412716
+development,R2b core +H1,12.0,0.3037526764412716
+development,R2b core +H1,13.0,0.3037526764412716
+development,R2b core +H1,14.0,0.3037526764412716
+development,R2b core +H1,15.0,0.3037526764412716
+development,R2b core +H1,16.0,0.27645680472606304
+development,R2b core +H1,17.0,0.27645680472606304
+development,R2b core +H1,18.0,0.27645680472606304
+development,R2b core +H1,19.0,0.27645680472606304
+development,R2b core +H1,20.0,0.27645680472606304
+development,R2b core +H1,21.0,0.19063633379501108
+development,R2b core +H1,22.0,0.19063633379501108
+development,R2b core +H1,23.0,0.19063633379501108
+development,R2b core +H1,24.0,0.19063633379501108
+development,R2b core +H1,25.0,0.19063633379501108
+development,R2b core +H1,26.0,0.16856512991780864
+development,R2b core +H1,27.0,0.15042691457735013
+development,R2b core +H1,28.0,0.15042691457735013
+development,R2b core +H1,29.0,0.15042691457735013
+development,R2b core +H1,30.0,0.15042691457735013
+development,R2b core +H1,31.0,0.15042691457735013
+development,R2b core +H1,32.0,0.15042691457735013
+development,R2b core +H1,33.0,0.15042691457735013
+development,R2b core +H1,34.0,0.15042691457735013
+development,R2b core +H1,35.0,0.15042691457735013
+development,R2b core +H1,36.0,0.1262757111670778
+development,R2b core +H1,37.0,0.11953047750730378
+development,R2b core +H1,38.0,0.11953047750730378
+development,R2b core +H1,39.0,0.11953047750730378
+development,R2b core +H1,40.0,0.11953047750730378
+development,R2b core +H1,41.0,0.11715228791257912
+development,R2b core +H1,42.0,0.11715228791257912
+development,R2b core +H1,43.0,0.11715228791257912
+development,R2b core +H1,44.0,0.11715228791257912
+development,R2b core +H1,45.0,0.11715228791257912
+development,R2b core +H1,46.0,0.10961985680109937
+development,R2b core +H1,47.0,0.10886535183543669
+development,R2b core +H1,48.0,0.10886535183543669
+development,R2b core +H1,49.0,0.10886535183543669
+development,R2b core +H1,50.0,0.10828280427858741
+development,R2b core +H1 strong,1.0,1.0
+development,R2b core +H1 strong,2.0,1.0
+development,R2b core +H1 strong,3.0,1.0
+development,R2b core +H1 strong,4.0,1.0
+development,R2b core +H1 strong,5.0,1.0
+development,R2b core +H1 strong,6.0,1.0
+development,R2b core +H1 strong,7.0,0.4360490663872003
+development,R2b core +H1 strong,8.0,0.4360490663872003
+development,R2b core +H1 strong,9.0,0.4360490663872003
+development,R2b core +H1 strong,10.0,0.4360490663872003
+development,R2b core +H1 strong,11.0,0.4360490663872003
+development,R2b core +H1 strong,12.0,0.4360490663872003
+development,R2b core +H1 strong,13.0,0.32349169994977744
+development,R2b core +H1 strong,14.0,0.32349169994977744
+development,R2b core +H1 strong,15.0,0.32349169994977744
+development,R2b core +H1 strong,16.0,0.32349169994977744
+development,R2b core +H1 strong,17.0,0.32349169994977744
+development,R2b core +H1 strong,18.0,0.3127505678709621
+development,R2b core +H1 strong,19.0,0.30684993565278285
+development,R2b core +H1 strong,20.0,0.27956350011914205
+development,R2b core +H1 strong,21.0,0.27956350011914205
+development,R2b core +H1 strong,22.0,0.27956350011914205
+development,R2b core +H1 strong,23.0,0.27956350011914205
+development,R2b core +H1 strong,24.0,0.22284718974303486
+development,R2b core +H1 strong,25.0,0.13940455847915018
+development,R2b core +H1 strong,26.0,0.13940455847915018
+development,R2b core +H1 strong,27.0,0.13375893164761143
+development,R2b core +H1 strong,28.0,0.13375893164761143
+development,R2b core +H1 strong,29.0,0.13375893164761143
+development,R2b core +H1 strong,30.0,0.13375893164761143
+development,R2b core +H1 strong,31.0,0.13375893164761143
+development,R2b core +H1 strong,32.0,0.13375893164761143
+development,R2b core +H1 strong,33.0,0.13375893164761143
+development,R2b core +H1 strong,34.0,0.13375893164761143
+development,R2b core +H1 strong,35.0,0.13375893164761143
+development,R2b core +H1 strong,36.0,0.12463815466689335
+development,R2b core +H1 strong,37.0,0.11659405244938705
+development,R2b core +H1 strong,38.0,0.11659405244938705
+development,R2b core +H1 strong,39.0,0.11659405244938705
+development,R2b core +H1 strong,40.0,0.11659405244938705
+development,R2b core +H1 strong,41.0,0.11659405244938705
+development,R2b core +H1 strong,42.0,0.11659405244938705
+development,R2b core +H1 strong,43.0,0.11659405244938705
+development,R2b core +H1 strong,44.0,0.11659405244938705
+development,R2b core +H1 strong,45.0,0.11212250193204219
+development,R2b core +H1 strong,46.0,0.11212250193204219
+development,R2b core +H1 strong,47.0,0.11212250193204219
+development,R2b core +H1 strong,48.0,0.11212250193204219
+development,R2b core +H1 strong,49.0,0.10756639752683086
+development,R2b core +H1 strong,50.0,0.10756639752683086
+development,R2b core +H1+E2,1.0,1.0
+development,R2b core +H1+E2,2.0,1.0
+development,R2b core +H1+E2,3.0,1.0
+development,R2b core +H1+E2,4.0,1.0
+development,R2b core +H1+E2,5.0,1.0
+development,R2b core +H1+E2,6.0,0.5372258793859818
+development,R2b core +H1+E2,7.0,0.5372258793859818
+development,R2b core +H1+E2,8.0,0.5372258793859818
+development,R2b core +H1+E2,9.0,0.5372258793859818
+development,R2b core +H1+E2,10.0,0.5372258793859818
+development,R2b core +H1+E2,11.0,0.30847662163257406
+development,R2b core +H1+E2,12.0,0.30847662163257406
+development,R2b core +H1+E2,13.0,0.30847662163257406
+development,R2b core +H1+E2,14.0,0.30847662163257406
+development,R2b core +H1+E2,15.0,0.30847662163257406
+development,R2b core +H1+E2,16.0,0.25360135864113603
+development,R2b core +H1+E2,17.0,0.25360135864113603
+development,R2b core +H1+E2,18.0,0.25360135864113603
+development,R2b core +H1+E2,19.0,0.25360135864113603
+development,R2b core +H1+E2,20.0,0.25360135864113603
+development,R2b core +H1+E2,21.0,0.18128016724159068
+development,R2b core +H1+E2,22.0,0.18128016724159068
+development,R2b core +H1+E2,23.0,0.18128016724159068
+development,R2b core +H1+E2,24.0,0.18128016724159068
+development,R2b core +H1+E2,25.0,0.18128016724159068
+development,R2b core +H1+E2,26.0,0.13352517277852777
+development,R2b core +H1+E2,27.0,0.11176822484876267
+development,R2b core +H1+E2,28.0,0.11176822484876267
+development,R2b core +H1+E2,29.0,0.10870467592739662
+development,R2b core +H1+E2,30.0,0.10870467592739662
+development,R2b core +H1+E2,31.0,0.10870467592739662
+development,R2b core +H1+E2,32.0,0.10870467592739662
+development,R2b core +H1+E2,33.0,0.10846101721725276
+development,R2b core +H1+E2,34.0,0.10846101721725276
+development,R2b core +H1+E2,35.0,0.10622064003154541
+development,R2b core +H1+E2,36.0,0.10622064003154541
+development,R2b core +H1+E2,37.0,0.10622064003154541
+development,R2b core +H1+E2,38.0,0.10348164159038375
+development,R2b core +H1+E2,39.0,0.10130394086404627
+development,R2b core +H1+E2,40.0,0.10130394086404627
+development,R2b core +H1+E2,41.0,0.0993870007492086
+development,R2b core +H1+E2,42.0,0.0993870007492086
+development,R2b core +H1+E2,43.0,0.0993870007492086
+development,R2b core +H1+E2,44.0,0.0993870007492086
+development,R2b core +H1+E2,45.0,0.0993870007492086
+development,R2b core +H1+E2,46.0,0.0993870007492086
+development,R2b core +H1+E2,47.0,0.0993870007492086
+development,R2b core +H1+E2,48.0,0.0993870007492086
+development,R2b core +H1+E2,49.0,0.0993870007492086
+development,R2b core +H1+E2,50.0,0.0993870007492086
+development,R2b core +H2,1.0,1.0
+development,R2b core +H2,2.0,1.0
+development,R2b core +H2,3.0,1.0
+development,R2b core +H2,4.0,1.0
+development,R2b core +H2,5.0,0.5634667306699999
+development,R2b core +H2,6.0,0.5634667306699999
+development,R2b core +H2,7.0,0.5634667306699999
+development,R2b core +H2,8.0,0.5634667306699999
+development,R2b core +H2,9.0,0.40358768861643046
+development,R2b core +H2,10.0,0.40358768861643046
+development,R2b core +H2,11.0,0.40358768861643046
+development,R2b core +H2,12.0,0.40358768861643046
+development,R2b core +H2,13.0,0.30054555790209114
+development,R2b core +H2,14.0,0.25812056432548325
+development,R2b core +H2,15.0,0.25812056432548325
+development,R2b core +H2,16.0,0.25812056432548325
+development,R2b core +H2,17.0,0.23831279763751403
+development,R2b core +H2,18.0,0.21419311478093372
+development,R2b core +H2,19.0,0.21419311478093372
+development,R2b core +H2,20.0,0.21419311478093372
+development,R2b core +H2,21.0,0.19148354361496123
+development,R2b core +H2,22.0,0.19148354361496123
+development,R2b core +H2,23.0,0.19148354361496123
+development,R2b core +H2,24.0,0.19148354361496123
+development,R2b core +H2,25.0,0.1742485412900892
+development,R2b core +H2,26.0,0.1517349161051315
+development,R2b core +H2,27.0,0.1380329060814286
+development,R2b core +H2,28.0,0.1380329060814286
+development,R2b core +H2,29.0,0.12384314583411937
+development,R2b core +H2,30.0,0.11918160968820203
+development,R2b core +H2,31.0,0.11918160968820203
+development,R2b core +H2,32.0,0.11918160968820203
+development,R2b core +H2,33.0,0.11918160968820203
+development,R2b core +H2,34.0,0.11670604846688012
+development,R2b core +H2,35.0,0.11670604846688012
+development,R2b core +H2,36.0,0.11670604846688012
+development,R2b core +H2,37.0,0.11670604846688012
+development,R2b core +H2,38.0,0.10446925710304203
+development,R2b core +H2,39.0,0.10446925710304203
+development,R2b core +H2,40.0,0.10446925710304203
+development,R2b core +H2,41.0,0.10446925710304203
+development,R2b core +H2,42.0,0.10446925710304203
+development,R2b core +H2,43.0,0.10446925710304203
+development,R2b core +H2,44.0,0.10446925710304203
+development,R2b core +H2,45.0,0.1022738456833811
+development,R2b core +H2,46.0,0.1022738456833811
+development,R2b core +H2,47.0,0.09829776713498257
+development,R2b core +H2,48.0,0.09728376614287779
+development,R2b core +H2,49.0,0.09728376614287779
+development,R2b core +H2,50.0,0.09236749249707163
+development,R2b core -ES,1.0,1.0
+development,R2b core -ES,2.0,1.0
+development,R2b core -ES,3.0,1.0
+development,R2b core -ES,4.0,1.0
+development,R2b core -ES,5.0,0.5091288796833954
+development,R2b core -ES,6.0,0.5091288796833954
+development,R2b core -ES,7.0,0.5091288796833954
+development,R2b core -ES,8.0,0.5091288796833954
+development,R2b core -ES,9.0,0.34273644810618137
+development,R2b core -ES,10.0,0.34273644810618137
+development,R2b core -ES,11.0,0.34273644810618137
+development,R2b core -ES,12.0,0.34273644810618137
+development,R2b core -ES,13.0,0.2757089381764043
+development,R2b core -ES,14.0,0.23735584014393363
+development,R2b core -ES,15.0,0.23735584014393363
+development,R2b core -ES,16.0,0.23735584014393363
+development,R2b core -ES,17.0,0.19273182489429935
+development,R2b core -ES,18.0,0.1718556483928461
+development,R2b core -ES,19.0,0.1718556483928461
+development,R2b core -ES,20.0,0.1718556483928461
+development,R2b core -ES,21.0,0.1718556483928461
+development,R2b core -ES,22.0,0.1281218880884541
+development,R2b core -ES,23.0,0.1281218880884541
+development,R2b core -ES,24.0,0.1281218880884541
+development,R2b core -ES,25.0,0.1281218880884541
+development,R2b core -ES,26.0,0.12410272008969751
+development,R2b core -ES,27.0,0.12302626420669185
+development,R2b core -ES,28.0,0.12302626420669185
+development,R2b core -ES,29.0,0.1161668874038336
+development,R2b core -ES,30.0,0.1058564123332249
+development,R2b core -ES,31.0,0.10456031623449272
+development,R2b core -ES,32.0,0.10456031623449272
+development,R2b core -ES,33.0,0.10456031623449272
+development,R2b core -ES,34.0,0.10456031623449272
+development,R2b core -ES,35.0,0.10456031623449272
+development,R2b core -ES,36.0,0.10456031623449272
+development,R2b core -ES,37.0,0.10456031623449272
+development,R2b core -ES,38.0,0.10393904988021035
+development,R2b core -ES,39.0,0.1038754547105236
+development,R2b core -ES,40.0,0.1038754547105236
+development,R2b core -ES,41.0,0.1038754547105236
+development,R2b core -ES,42.0,0.10158723352384733
+development,R2b core -ES,43.0,0.10158723352384733
+development,R2b core -ES,44.0,0.10050012037657144
+development,R2b core -ES,45.0,0.10050012037657144
+development,R2b core -ES,46.0,0.0983959164755541
+development,R2b core -ES,47.0,0.09141254416253267
+development,R2b core -ES,48.0,0.09141254416253267
+development,R2b core -ES,49.0,0.09141254416253267
+development,R2b core -ES,50.0,0.09141254416253267
+development,RS,1.0,0.9391590939722154
+development,RS,2.0,0.8611847674095046
+development,RS,3.0,0.7226937326824421
+development,RS,4.0,0.6667315802897956
+development,RS,5.0,0.6493608876972906
+development,RS,6.0,0.5232994066280751
+development,RS,7.0,0.4812760429362961
+development,RS,8.0,0.43961282848294225
+development,RS,9.0,0.3939129054008772
+development,RS,10.0,0.39279289988183264
+development,RS,11.0,0.38451772256192185
+development,RS,12.0,0.38451772256192185
+development,RS,13.0,0.34095821273769406
+development,RS,14.0,0.34095821273769406
+development,RS,15.0,0.32649867441494196
+development,RS,16.0,0.32649867441494196
+development,RS,17.0,0.32649867441494196
+development,RS,18.0,0.32649867441494196
+development,RS,19.0,0.32649867441494196
+development,RS,20.0,0.2936808106991112
+development,RS,21.0,0.2936808106991112
+development,RS,22.0,0.2936808106991112
+development,RS,23.0,0.2936808106991112
+development,RS,24.0,0.2936808106991112
+development,RS,25.0,0.2914121534866756
+development,RS,26.0,0.2914121534866756
+development,RS,27.0,0.2914121534866756
+development,RS,28.0,0.28069570601406324
+development,RS,29.0,0.28069570601406324
+development,RS,30.0,0.2703445962463188
+development,RS,31.0,0.2703445962463188
+development,RS,32.0,0.2563046479722003
+development,RS,33.0,0.2563046479722003
+development,RS,34.0,0.2563046479722003
+development,RS,35.0,0.23029789636122328
+development,RS,36.0,0.23029789636122328
+development,RS,37.0,0.23029789636122328
+development,RS,38.0,0.23029789636122328
+development,RS,39.0,0.23029789636122328
+development,RS,40.0,0.23029789636122328
+development,RS,41.0,0.23029789636122328
+development,RS,42.0,0.23029789636122328
+development,RS,43.0,0.23029789636122328
+development,RS,44.0,0.23029789636122328
+development,RS,45.0,0.23029789636122328
+development,RS,46.0,0.23029789636122328
+development,RS,47.0,0.23029789636122328
+development,RS,48.0,0.23029789636122328
+development,RS,49.0,0.23029789636122328
+development,RS,50.0,0.2144645945073374
+development,TPE,1.0,1.0
+development,TPE,2.0,1.0042320943168974
+development,TPE,3.0,0.9253422940282718
+development,TPE,4.0,0.7222174554771268
+development,TPE,5.0,0.6452391577716671
+development,TPE,6.0,0.5898589586022154
+development,TPE,7.0,0.4748362184389963
+development,TPE,8.0,0.40357497793372876
+development,TPE,9.0,0.3654165851131981
+development,TPE,10.0,0.305166560939653
+development,TPE,11.0,0.305166560939653
+development,TPE,12.0,0.2624883488489028
+development,TPE,13.0,0.2624883488489028
+development,TPE,14.0,0.2624883488489028
+development,TPE,15.0,0.2624883488489028
+development,TPE,16.0,0.25475203640798105
+development,TPE,17.0,0.2126293236528065
+development,TPE,18.0,0.2126293236528065
+development,TPE,19.0,0.2126293236528065
+development,TPE,20.0,0.2126293236528065
+development,TPE,21.0,0.2126293236528065
+development,TPE,22.0,0.21120866968790544
+development,TPE,23.0,0.21120866968790544
+development,TPE,24.0,0.21120866968790544
+development,TPE,25.0,0.21120866968790544
+development,TPE,26.0,0.21120866968790544
+development,TPE,27.0,0.21120866968790544
+development,TPE,28.0,0.21120866968790544
+development,TPE,29.0,0.21120866968790544
+development,TPE,30.0,0.21120866968790544
+development,TPE,31.0,0.21120866968790544
+development,TPE,32.0,0.21120866968790544
+development,TPE,33.0,0.19329103289126753
+development,TPE,34.0,0.19329103289126753
+development,TPE,35.0,0.19329103289126753
+development,TPE,36.0,0.19329103289126753
+development,TPE,37.0,0.19329103289126753
+development,TPE,38.0,0.19329103289126753
+development,TPE,39.0,0.19329103289126753
+development,TPE,40.0,0.19329103289126753
+development,TPE,41.0,0.19329103289126753
+development,TPE,42.0,0.19329103289126753
+development,TPE,43.0,0.19329103289126753
+development,TPE,44.0,0.19329103289126753
+development,TPE,45.0,0.19329103289126753
+development,TPE,46.0,0.19329103289126753
+development,TPE,47.0,0.19329103289126753
+development,TPE,48.0,0.19329103289126753
+development,TPE,49.0,0.19329103289126753
+development,TPE,50.0,0.19329103289126753
+fresh,A1+B1+B3,1.0,1.0
+fresh,A1+B1+B3,2.0,1.0
+fresh,A1+B1+B3,3.0,1.0
+fresh,A1+B1+B3,4.0,0.9002994662138153
+fresh,A1+B1+B3,5.0,0.5808552022076043
+fresh,A1+B1+B3,6.0,0.5808552022076043
+fresh,A1+B1+B3,7.0,0.5808552022076043
+fresh,A1+B1+B3,8.0,0.4171019667989142
+fresh,A1+B1+B3,9.0,0.4171019667989142
+fresh,A1+B1+B3,10.0,0.4171019667989142
+fresh,A1+B1+B3,11.0,0.4171019667989142
+fresh,A1+B1+B3,12.0,0.30619897928191564
+fresh,A1+B1+B3,13.0,0.30619897928191564
+fresh,A1+B1+B3,14.0,0.30619897928191564
+fresh,A1+B1+B3,15.0,0.27683140981636567
+fresh,A1+B1+B3,16.0,0.2378494497544134
+fresh,A1+B1+B3,17.0,0.2378494497544134
+fresh,A1+B1+B3,18.0,0.21698373623286601
+fresh,A1+B1+B3,19.0,0.15037066811198155
+fresh,A1+B1+B3,20.0,0.15037066811198155
+fresh,A1+B1+B3,21.0,0.15037066811198155
+fresh,A1+B1+B3,22.0,0.15037066811198155
+fresh,A1+B1+B3,23.0,0.13029937433322572
+fresh,A1+B1+B3,24.0,0.13029937433322572
+fresh,A1+B1+B3,25.0,0.13029937433322572
+fresh,A1+B1+B3,26.0,0.13029937433322572
+fresh,A1+B1+B3,27.0,0.12336960779530369
+fresh,A1+B1+B3,28.0,0.12336960779530369
+fresh,A1+B1+B3,29.0,0.12336960779530369
+fresh,A1+B1+B3,30.0,0.11139508366903532
+fresh,A1+B1+B3,31.0,0.11139508366903532
+fresh,A1+B1+B3,32.0,0.11139508366903532
+fresh,A1+B1+B3,33.0,0.11139508366903532
+fresh,A1+B1+B3,34.0,0.09448838249008319
+fresh,A1+B1+B3,35.0,0.09004538414550828
+fresh,A1+B1+B3,36.0,0.09004538414550828
+fresh,A1+B1+B3,37.0,0.08721505371518029
+fresh,A1+B1+B3,38.0,0.08522474618220802
+fresh,A1+B1+B3,39.0,0.08522474618220802
+fresh,A1+B1+B3,40.0,0.08522474618220802
+fresh,A1+B1+B3,41.0,0.08396842972568114
+fresh,A1+B1+B3,42.0,0.07773747943199455
+fresh,A1+B1+B3,43.0,0.07773747943199455
+fresh,A1+B1+B3,44.0,0.07773747943199455
+fresh,A1+B1+B3,45.0,0.07605944820914892
+fresh,A1+B1+B3,46.0,0.07563057998704109
+fresh,A1+B1+B3,47.0,0.07157045515319313
+fresh,A1+B1+B3,48.0,0.06928600014721917
+fresh,A1+B1+B3,49.0,0.06551582250474791
+fresh,A1+B1+B3,50.0,0.06419114450990843
+fresh,DEHB,1.0,1.0
+fresh,DEHB,2.0,1.0
+fresh,DEHB,3.0,1.0
+fresh,DEHB,4.0,0.8981811646367213
+fresh,DEHB,5.0,0.5529025874241654
+fresh,DEHB,6.0,0.5529025874241654
+fresh,DEHB,7.0,0.5217376112782358
+fresh,DEHB,8.0,0.3915594804566238
+fresh,DEHB,9.0,0.3915594804566238
+fresh,DEHB,10.0,0.36019762204214945
+fresh,DEHB,11.0,0.33243166474866725
+fresh,DEHB,12.0,0.3055038842390406
+fresh,DEHB,13.0,0.3055038842390406
+fresh,DEHB,14.0,0.2959123694546827
+fresh,DEHB,15.0,0.2928677448237955
+fresh,DEHB,16.0,0.2928677448237955
+fresh,DEHB,17.0,0.2928677448237955
+fresh,DEHB,18.0,0.2928677448237955
+fresh,DEHB,19.0,0.2928677448237955
+fresh,DEHB,20.0,0.2928677448237955
+fresh,DEHB,21.0,0.2928677448237955
+fresh,DEHB,22.0,0.2928677448237955
+fresh,DEHB,23.0,0.2928677448237955
+fresh,DEHB,24.0,0.2928677448237955
+fresh,DEHB,25.0,0.28817198145951617
+fresh,DEHB,26.0,0.28817198145951617
+fresh,DEHB,27.0,0.28817198145951617
+fresh,DEHB,28.0,0.28817198145951617
+fresh,DEHB,29.0,0.28817198145951617
+fresh,DEHB,30.0,0.2856693168334693
+fresh,DEHB,31.0,0.2856693168334693
+fresh,DEHB,32.0,0.2856693168334693
+fresh,DEHB,33.0,0.2856693168334693
+fresh,DEHB,34.0,0.28042052485519237
+fresh,DEHB,35.0,0.28042052485519237
+fresh,DEHB,36.0,0.28042052485519237
+fresh,DEHB,37.0,0.28042052485519237
+fresh,DEHB,38.0,0.28042052485519237
+fresh,DEHB,39.0,0.28042052485519237
+fresh,DEHB,40.0,0.27977230979844925
+fresh,DEHB,41.0,0.27977230979844925
+fresh,DEHB,42.0,0.27977230979844925
+fresh,DEHB,43.0,0.27977230979844925
+fresh,DEHB,44.0,0.1865986372685797
+fresh,DEHB,45.0,0.18512617897499878
+fresh,DEHB,46.0,0.18512617897499878
+fresh,DEHB,47.0,0.18512617897499878
+fresh,DEHB,48.0,0.18512617897499878
+fresh,DEHB,49.0,0.18512617897499878
+fresh,DEHB,50.0,0.18512617897499878
+fresh,E4 swarm of small ES,1.0,1.0
+fresh,E4 swarm of small ES,2.0,1.0
+fresh,E4 swarm of small ES,3.0,1.0
+fresh,E4 swarm of small ES,4.0,1.0
+fresh,E4 swarm of small ES,5.0,0.6889879165195796
+fresh,E4 swarm of small ES,6.0,0.6889879165195796
+fresh,E4 swarm of small ES,7.0,0.6889879165195796
+fresh,E4 swarm of small ES,8.0,0.6889879165195796
+fresh,E4 swarm of small ES,9.0,0.48442016166680013
+fresh,E4 swarm of small ES,10.0,0.48442016166680013
+fresh,E4 swarm of small ES,11.0,0.48442016166680013
+fresh,E4 swarm of small ES,12.0,0.48442016166680013
+fresh,E4 swarm of small ES,13.0,0.4291898533790319
+fresh,E4 swarm of small ES,14.0,0.370691137702417
+fresh,E4 swarm of small ES,15.0,0.370691137702417
+fresh,E4 swarm of small ES,16.0,0.370691137702417
+fresh,E4 swarm of small ES,17.0,0.370691137702417
+fresh,E4 swarm of small ES,18.0,0.36688072419454815
+fresh,E4 swarm of small ES,19.0,0.36688072419454815
+fresh,E4 swarm of small ES,20.0,0.36688072419454815
+fresh,E4 swarm of small ES,21.0,0.36688072419454815
+fresh,E4 swarm of small ES,22.0,0.21330116910871433
+fresh,E4 swarm of small ES,23.0,0.21330116910871433
+fresh,E4 swarm of small ES,24.0,0.20721319903529722
+fresh,E4 swarm of small ES,25.0,0.20721319903529722
+fresh,E4 swarm of small ES,26.0,0.20721319903529722
+fresh,E4 swarm of small ES,27.0,0.18255132559527326
+fresh,E4 swarm of small ES,28.0,0.15962990136918015
+fresh,E4 swarm of small ES,29.0,0.15962990136918015
+fresh,E4 swarm of small ES,30.0,0.15962990136918015
+fresh,E4 swarm of small ES,31.0,0.13325372221295861
+fresh,E4 swarm of small ES,32.0,0.13325372221295861
+fresh,E4 swarm of small ES,33.0,0.13325372221295861
+fresh,E4 swarm of small ES,34.0,0.12799932481083187
+fresh,E4 swarm of small ES,35.0,0.1224796745215928
+fresh,E4 swarm of small ES,36.0,0.1224796745215928
+fresh,E4 swarm of small ES,37.0,0.1224796745215928
+fresh,E4 swarm of small ES,38.0,0.1224796745215928
+fresh,E4 swarm of small ES,39.0,0.11374582373067284
+fresh,E4 swarm of small ES,40.0,0.11374582373067284
+fresh,E4 swarm of small ES,41.0,0.11374582373067284
+fresh,E4 swarm of small ES,42.0,0.11374582373067284
+fresh,E4 swarm of small ES,43.0,0.11374582373067284
+fresh,E4 swarm of small ES,44.0,0.10848730158268938
+fresh,E4 swarm of small ES,45.0,0.10848730158268938
+fresh,E4 swarm of small ES,46.0,0.10848730158268938
+fresh,E4 swarm of small ES,47.0,0.10848730158268938
+fresh,E4 swarm of small ES,48.0,0.10718040247813806
+fresh,E4 swarm of small ES,49.0,0.10718040247813806
+fresh,E4 swarm of small ES,50.0,0.10718040247813806
+fresh,HB,1.0,1.0
+fresh,HB,2.0,1.0
+fresh,HB,3.0,1.0
+fresh,HB,4.0,0.8950971240466428
+fresh,HB,5.0,0.6933990653867694
+fresh,HB,6.0,0.6933990653867694
+fresh,HB,7.0,0.6933990653867694
+fresh,HB,8.0,0.49601416154168887
+fresh,HB,9.0,0.49601416154168887
+fresh,HB,10.0,0.49601416154168887
+fresh,HB,11.0,0.33556154419970996
+fresh,HB,12.0,0.33556154419970996
+fresh,HB,13.0,0.32436134127427796
+fresh,HB,14.0,0.32436134127427796
+fresh,HB,15.0,0.31779062113172785
+fresh,HB,16.0,0.31779062113172785
+fresh,HB,17.0,0.31779062113172785
+fresh,HB,18.0,0.31779062113172785
+fresh,HB,19.0,0.31779062113172785
+fresh,HB,20.0,0.24766063452551818
+fresh,HB,21.0,0.24766063452551818
+fresh,HB,22.0,0.24766063452551818
+fresh,HB,23.0,0.24766063452551818
+fresh,HB,24.0,0.21200939849782854
+fresh,HB,25.0,0.21200939849782854
+fresh,HB,26.0,0.21200939849782854
+fresh,HB,27.0,0.19967873517946777
+fresh,HB,28.0,0.19967873517946777
+fresh,HB,29.0,0.19629316493652837
+fresh,HB,30.0,0.19629316493652837
+fresh,HB,31.0,0.19629316493652837
+fresh,HB,32.0,0.19629316493652837
+fresh,HB,33.0,0.19629316493652837
+fresh,HB,34.0,0.19629316493652837
+fresh,HB,35.0,0.19629316493652837
+fresh,HB,36.0,0.1806657282894354
+fresh,HB,37.0,0.1806657282894354
+fresh,HB,38.0,0.1806657282894354
+fresh,HB,39.0,0.1806657282894354
+fresh,HB,40.0,0.1806657282894354
+fresh,HB,41.0,0.1806657282894354
+fresh,HB,42.0,0.1806657282894354
+fresh,HB,43.0,0.1806657282894354
+fresh,HB,44.0,0.1806657282894354
+fresh,HB,45.0,0.1806657282894354
+fresh,HB,46.0,0.17119235045679337
+fresh,HB,47.0,0.17119235045679337
+fresh,HB,48.0,0.17119235045679337
+fresh,HB,49.0,0.17119235045679337
+fresh,HB,50.0,0.17119235045679337
+fresh,R2b core,1.0,1.0
+fresh,R2b core,2.0,1.0
+fresh,R2b core,3.0,1.0
+fresh,R2b core,4.0,1.0
+fresh,R2b core,5.0,0.6046923954916295
+fresh,R2b core,6.0,0.6046923954916295
+fresh,R2b core,7.0,0.6046923954916295
+fresh,R2b core,8.0,0.6046923954916295
+fresh,R2b core,9.0,0.43614687643489813
+fresh,R2b core,10.0,0.43614687643489813
+fresh,R2b core,11.0,0.43614687643489813
+fresh,R2b core,12.0,0.43614687643489813
+fresh,R2b core,13.0,0.3508850479915988
+fresh,R2b core,14.0,0.3329364250535045
+fresh,R2b core,15.0,0.3329364250535045
+fresh,R2b core,16.0,0.3329364250535045
+fresh,R2b core,17.0,0.297801996969263
+fresh,R2b core,18.0,0.297801996969263
+fresh,R2b core,19.0,0.297801996969263
+fresh,R2b core,20.0,0.297801996969263
+fresh,R2b core,21.0,0.23232119387885744
+fresh,R2b core,22.0,0.18065605194055884
+fresh,R2b core,23.0,0.18065605194055884
+fresh,R2b core,24.0,0.18065605194055884
+fresh,R2b core,25.0,0.18065605194055884
+fresh,R2b core,26.0,0.16960147489166866
+fresh,R2b core,27.0,0.16960147489166866
+fresh,R2b core,28.0,0.16960147489166866
+fresh,R2b core,29.0,0.14957633688105573
+fresh,R2b core,30.0,0.14826258792002167
+fresh,R2b core,31.0,0.14826258792002167
+fresh,R2b core,32.0,0.14826258792002167
+fresh,R2b core,33.0,0.14826258792002167
+fresh,R2b core,34.0,0.12085988197423991
+fresh,R2b core,35.0,0.12085988197423991
+fresh,R2b core,36.0,0.12085988197423991
+fresh,R2b core,37.0,0.12085988197423991
+fresh,R2b core,38.0,0.12085988197423991
+fresh,R2b core,39.0,0.12085988197423991
+fresh,R2b core,40.0,0.12085988197423991
+fresh,R2b core,41.0,0.12085988197423991
+fresh,R2b core,42.0,0.12085988197423991
+fresh,R2b core,43.0,0.10047595336625506
+fresh,R2b core,44.0,0.10047595336625506
+fresh,R2b core,45.0,0.10047595336625506
+fresh,R2b core,46.0,0.10047595336625506
+fresh,R2b core,47.0,0.08841868666399452
+fresh,R2b core,48.0,0.08841868666399452
+fresh,R2b core,49.0,0.08841868666399452
+fresh,R2b core,50.0,0.08087761867131085
+fresh,R2b core +E1,1.0,1.0
+fresh,R2b core +E1,2.0,1.0
+fresh,R2b core +E1,3.0,1.0
+fresh,R2b core +E1,4.0,1.0
+fresh,R2b core +E1,5.0,0.6046923954916295
+fresh,R2b core +E1,6.0,0.6046923954916295
+fresh,R2b core +E1,7.0,0.6046923954916295
+fresh,R2b core +E1,8.0,0.6046923954916295
+fresh,R2b core +E1,9.0,0.42700598349410673
+fresh,R2b core +E1,10.0,0.42700598349410673
+fresh,R2b core +E1,11.0,0.42700598349410673
+fresh,R2b core +E1,12.0,0.42700598349410673
+fresh,R2b core +E1,13.0,0.3093936068270246
+fresh,R2b core +E1,14.0,0.3093936068270246
+fresh,R2b core +E1,15.0,0.3093936068270246
+fresh,R2b core +E1,16.0,0.3093936068270246
+fresh,R2b core +E1,17.0,0.29875325189641316
+fresh,R2b core +E1,18.0,0.27669403314824825
+fresh,R2b core +E1,19.0,0.27669403314824825
+fresh,R2b core +E1,20.0,0.27669403314824825
+fresh,R2b core +E1,21.0,0.26111365176653123
+fresh,R2b core +E1,22.0,0.25072669560898503
+fresh,R2b core +E1,23.0,0.25072669560898503
+fresh,R2b core +E1,24.0,0.25072669560898503
+fresh,R2b core +E1,25.0,0.19162030455767612
+fresh,R2b core +E1,26.0,0.17000520316334128
+fresh,R2b core +E1,27.0,0.17000520316334128
+fresh,R2b core +E1,28.0,0.17000520316334128
+fresh,R2b core +E1,29.0,0.17000520316334128
+fresh,R2b core +E1,30.0,0.15468231751800285
+fresh,R2b core +E1,31.0,0.15468231751800285
+fresh,R2b core +E1,32.0,0.15468231751800285
+fresh,R2b core +E1,33.0,0.14381666782785765
+fresh,R2b core +E1,34.0,0.13196834297185844
+fresh,R2b core +E1,35.0,0.13196834297185844
+fresh,R2b core +E1,36.0,0.13196834297185844
+fresh,R2b core +E1,37.0,0.13196834297185844
+fresh,R2b core +E1,38.0,0.12768093406528275
+fresh,R2b core +E1,39.0,0.11977204327640811
+fresh,R2b core +E1,40.0,0.11977204327640811
+fresh,R2b core +E1,41.0,0.11977204327640811
+fresh,R2b core +E1,42.0,0.11977204327640811
+fresh,R2b core +E1,43.0,0.11127480191118924
+fresh,R2b core +E1,44.0,0.11127480191118924
+fresh,R2b core +E1,45.0,0.11127480191118924
+fresh,R2b core +E1,46.0,0.1102660905278032
+fresh,R2b core +E1,47.0,0.08519561391359826
+fresh,R2b core +E1,48.0,0.08519561391359826
+fresh,R2b core +E1,49.0,0.08519561391359826
+fresh,R2b core +E1,50.0,0.07696638268672557
+fresh,R2b core +E1 ES only,1.0,1.0
+fresh,R2b core +E1 ES only,2.0,1.0
+fresh,R2b core +E1 ES only,3.0,1.0
+fresh,R2b core +E1 ES only,4.0,1.0
+fresh,R2b core +E1 ES only,5.0,0.6046923954916295
+fresh,R2b core +E1 ES only,6.0,0.6046923954916295
+fresh,R2b core +E1 ES only,7.0,0.6046923954916295
+fresh,R2b core +E1 ES only,8.0,0.6046923954916295
+fresh,R2b core +E1 ES only,9.0,0.4421194304290833
+fresh,R2b core +E1 ES only,10.0,0.4421194304290833
+fresh,R2b core +E1 ES only,11.0,0.4421194304290833
+fresh,R2b core +E1 ES only,12.0,0.4421194304290833
+fresh,R2b core +E1 ES only,13.0,0.37511798926689655
+fresh,R2b core +E1 ES only,14.0,0.30015844937141317
+fresh,R2b core +E1 ES only,15.0,0.30015844937141317
+fresh,R2b core +E1 ES only,16.0,0.30015844937141317
+fresh,R2b core +E1 ES only,17.0,0.2844270111854383
+fresh,R2b core +E1 ES only,18.0,0.25328337729720485
+fresh,R2b core +E1 ES only,19.0,0.25328337729720485
+fresh,R2b core +E1 ES only,20.0,0.2429526682847512
+fresh,R2b core +E1 ES only,21.0,0.23754184447825227
+fresh,R2b core +E1 ES only,22.0,0.23754184447825227
+fresh,R2b core +E1 ES only,23.0,0.23754184447825227
+fresh,R2b core +E1 ES only,24.0,0.23754184447825227
+fresh,R2b core +E1 ES only,25.0,0.23754184447825227
+fresh,R2b core +E1 ES only,26.0,0.23754184447825227
+fresh,R2b core +E1 ES only,27.0,0.23754184447825227
+fresh,R2b core +E1 ES only,28.0,0.23754184447825227
+fresh,R2b core +E1 ES only,29.0,0.23754184447825227
+fresh,R2b core +E1 ES only,30.0,0.14684975456054086
+fresh,R2b core +E1 ES only,31.0,0.14684975456054086
+fresh,R2b core +E1 ES only,32.0,0.14684975456054086
+fresh,R2b core +E1 ES only,33.0,0.12367134301729099
+fresh,R2b core +E1 ES only,34.0,0.11668081398431558
+fresh,R2b core +E1 ES only,35.0,0.11668081398431558
+fresh,R2b core +E1 ES only,36.0,0.11668081398431558
+fresh,R2b core +E1 ES only,37.0,0.11668081398431558
+fresh,R2b core +E1 ES only,38.0,0.10919118738587946
+fresh,R2b core +E1 ES only,39.0,0.10349420970292211
+fresh,R2b core +E1 ES only,40.0,0.10349420970292211
+fresh,R2b core +E1 ES only,41.0,0.10349420970292211
+fresh,R2b core +E1 ES only,42.0,0.10065902862446592
+fresh,R2b core +E1 ES only,43.0,0.09489771053337331
+fresh,R2b core +E1 ES only,44.0,0.09489771053337331
+fresh,R2b core +E1 ES only,45.0,0.09489771053337331
+fresh,R2b core +E1 ES only,46.0,0.09489771053337331
+fresh,R2b core +E1 ES only,47.0,0.0897178915194262
+fresh,R2b core +E1 ES only,48.0,0.0897178915194262
+fresh,R2b core +E1 ES only,49.0,0.0897178915194262
+fresh,R2b core +E1 ES only,50.0,0.0897178915194262
+fresh,R2b core +E1+E3,1.0,1.0
+fresh,R2b core +E1+E3,2.0,1.0
+fresh,R2b core +E1+E3,3.0,1.0
+fresh,R2b core +E1+E3,4.0,1.0
+fresh,R2b core +E1+E3,5.0,0.6046923954916295
+fresh,R2b core +E1+E3,6.0,0.6046923954916295
+fresh,R2b core +E1+E3,7.0,0.6046923954916295
+fresh,R2b core +E1+E3,8.0,0.6046923954916295
+fresh,R2b core +E1+E3,9.0,0.42626073047420565
+fresh,R2b core +E1+E3,10.0,0.42626073047420565
+fresh,R2b core +E1+E3,11.0,0.42626073047420565
+fresh,R2b core +E1+E3,12.0,0.42626073047420565
+fresh,R2b core +E1+E3,13.0,0.4223681576821978
+fresh,R2b core +E1+E3,14.0,0.404820887357085
+fresh,R2b core +E1+E3,15.0,0.404820887357085
+fresh,R2b core +E1+E3,16.0,0.404820887357085
+fresh,R2b core +E1+E3,17.0,0.36631366456011877
+fresh,R2b core +E1+E3,18.0,0.35166111856666776
+fresh,R2b core +E1+E3,19.0,0.35166111856666776
+fresh,R2b core +E1+E3,20.0,0.35166111856666776
+fresh,R2b core +E1+E3,21.0,0.3169129957065367
+fresh,R2b core +E1+E3,22.0,0.2297183073565991
+fresh,R2b core +E1+E3,23.0,0.2297183073565991
+fresh,R2b core +E1+E3,24.0,0.2297183073565991
+fresh,R2b core +E1+E3,25.0,0.2297183073565991
+fresh,R2b core +E1+E3,26.0,0.223928327569969
+fresh,R2b core +E1+E3,27.0,0.223928327569969
+fresh,R2b core +E1+E3,28.0,0.223928327569969
+fresh,R2b core +E1+E3,29.0,0.223928327569969
+fresh,R2b core +E1+E3,30.0,0.20771904970778995
+fresh,R2b core +E1+E3,31.0,0.20771904970778995
+fresh,R2b core +E1+E3,32.0,0.20771904970778995
+fresh,R2b core +E1+E3,33.0,0.1893723397078907
+fresh,R2b core +E1+E3,34.0,0.16590719716961128
+fresh,R2b core +E1+E3,35.0,0.16590719716961128
+fresh,R2b core +E1+E3,36.0,0.16590719716961128
+fresh,R2b core +E1+E3,37.0,0.16590719716961128
+fresh,R2b core +E1+E3,38.0,0.1271097218659847
+fresh,R2b core +E1+E3,39.0,0.10998211764028848
+fresh,R2b core +E1+E3,40.0,0.10998211764028848
+fresh,R2b core +E1+E3,41.0,0.10998211764028848
+fresh,R2b core +E1+E3,42.0,0.09658913865734076
+fresh,R2b core +E1+E3,43.0,0.08822125013943702
+fresh,R2b core +E1+E3,44.0,0.08822125013943702
+fresh,R2b core +E1+E3,45.0,0.08822125013943702
+fresh,R2b core +E1+E3,46.0,0.07695882519765851
+fresh,R2b core +E1+E3,47.0,0.07128258866511224
+fresh,R2b core +E1+E3,48.0,0.07128258866511224
+fresh,R2b core +E1+E3,49.0,0.07128258866511224
+fresh,R2b core +E1+E3,50.0,0.06489088710550296
+fresh,R2b core +E3,1.0,1.0
+fresh,R2b core +E3,2.0,1.0
+fresh,R2b core +E3,3.0,1.0
+fresh,R2b core +E3,4.0,1.0
+fresh,R2b core +E3,5.0,0.6046923954916295
+fresh,R2b core +E3,6.0,0.6046923954916295
+fresh,R2b core +E3,7.0,0.6046923954916295
+fresh,R2b core +E3,8.0,0.6046923954916295
+fresh,R2b core +E3,9.0,0.40801145145356665
+fresh,R2b core +E3,10.0,0.40801145145356665
+fresh,R2b core +E3,11.0,0.40801145145356665
+fresh,R2b core +E3,12.0,0.40801145145356665
+fresh,R2b core +E3,13.0,0.33307150202309055
+fresh,R2b core +E3,14.0,0.318322878240067
+fresh,R2b core +E3,15.0,0.318322878240067
+fresh,R2b core +E3,16.0,0.318322878240067
+fresh,R2b core +E3,17.0,0.27638635343097984
+fresh,R2b core +E3,18.0,0.2651956694822079
+fresh,R2b core +E3,19.0,0.2651956694822079
+fresh,R2b core +E3,20.0,0.25288283432927067
+fresh,R2b core +E3,21.0,0.23648686380406875
+fresh,R2b core +E3,22.0,0.21564749319029491
+fresh,R2b core +E3,23.0,0.21564749319029491
+fresh,R2b core +E3,24.0,0.21564749319029491
+fresh,R2b core +E3,25.0,0.21564749319029491
+fresh,R2b core +E3,26.0,0.18309871309047349
+fresh,R2b core +E3,27.0,0.18309871309047349
+fresh,R2b core +E3,28.0,0.18309871309047349
+fresh,R2b core +E3,29.0,0.18309871309047349
+fresh,R2b core +E3,30.0,0.145704840813277
+fresh,R2b core +E3,31.0,0.145704840813277
+fresh,R2b core +E3,32.0,0.145704840813277
+fresh,R2b core +E3,33.0,0.145704840813277
+fresh,R2b core +E3,34.0,0.145704840813277
+fresh,R2b core +E3,35.0,0.145704840813277
+fresh,R2b core +E3,36.0,0.145704840813277
+fresh,R2b core +E3,37.0,0.145704840813277
+fresh,R2b core +E3,38.0,0.13319226562656428
+fresh,R2b core +E3,39.0,0.11429339735967164
+fresh,R2b core +E3,40.0,0.11429339735967164
+fresh,R2b core +E3,41.0,0.10928330129570918
+fresh,R2b core +E3,42.0,0.10928330129570918
+fresh,R2b core +E3,43.0,0.10928330129570918
+fresh,R2b core +E3,44.0,0.10928330129570918
+fresh,R2b core +E3,45.0,0.10928330129570918
+fresh,R2b core +E3,46.0,0.10928330129570918
+fresh,R2b core +E3,47.0,0.10642084746426368
+fresh,R2b core +E3,48.0,0.10642084746426368
+fresh,R2b core +E3,49.0,0.10642084746426368
+fresh,R2b core +E3,50.0,0.09662266671810016
+fresh,R2b core +H1,1.0,1.0
+fresh,R2b core +H1,2.0,1.0
+fresh,R2b core +H1,3.0,1.0
+fresh,R2b core +H1,4.0,1.0
+fresh,R2b core +H1,5.0,1.0
+fresh,R2b core +H1,6.0,0.6281115316565591
+fresh,R2b core +H1,7.0,0.6281115316565591
+fresh,R2b core +H1,8.0,0.6281115316565591
+fresh,R2b core +H1,9.0,0.6281115316565591
+fresh,R2b core +H1,10.0,0.6281115316565591
+fresh,R2b core +H1,11.0,0.5518709046161797
+fresh,R2b core +H1,12.0,0.5518709046161797
+fresh,R2b core +H1,13.0,0.5518709046161797
+fresh,R2b core +H1,14.0,0.5518709046161797
+fresh,R2b core +H1,15.0,0.5518709046161797
+fresh,R2b core +H1,16.0,0.4468615691052856
+fresh,R2b core +H1,17.0,0.4468615691052856
+fresh,R2b core +H1,18.0,0.4468615691052856
+fresh,R2b core +H1,19.0,0.4468615691052856
+fresh,R2b core +H1,20.0,0.4001501412887486
+fresh,R2b core +H1,21.0,0.36507921503993973
+fresh,R2b core +H1,22.0,0.36507921503993973
+fresh,R2b core +H1,23.0,0.36070352511356363
+fresh,R2b core +H1,24.0,0.36070352511356363
+fresh,R2b core +H1,25.0,0.36070352511356363
+fresh,R2b core +H1,26.0,0.2561636360313063
+fresh,R2b core +H1,27.0,0.2561636360313063
+fresh,R2b core +H1,28.0,0.2561636360313063
+fresh,R2b core +H1,29.0,0.24399020530303822
+fresh,R2b core +H1,30.0,0.2332443412989093
+fresh,R2b core +H1,31.0,0.23279340907604362
+fresh,R2b core +H1,32.0,0.22255029020975026
+fresh,R2b core +H1,33.0,0.22255029020975026
+fresh,R2b core +H1,34.0,0.22255029020975026
+fresh,R2b core +H1,35.0,0.2171880614980443
+fresh,R2b core +H1,36.0,0.16555100965808844
+fresh,R2b core +H1,37.0,0.16555100965808844
+fresh,R2b core +H1,38.0,0.16555100965808844
+fresh,R2b core +H1,39.0,0.16555100965808844
+fresh,R2b core +H1,40.0,0.13855290026587752
+fresh,R2b core +H1,41.0,0.13855290026587752
+fresh,R2b core +H1,42.0,0.11701660728442656
+fresh,R2b core +H1,43.0,0.11701660728442656
+fresh,R2b core +H1,44.0,0.11701660728442656
+fresh,R2b core +H1,45.0,0.11701660728442656
+fresh,R2b core +H1,46.0,0.11178431428955687
+fresh,R2b core +H1,47.0,0.11178431428955687
+fresh,R2b core +H1,48.0,0.10590972433159868
+fresh,R2b core +H1,49.0,0.10590972433159868
+fresh,R2b core +H1,50.0,0.10590972433159868
+fresh,R2b core +H1 strong,1.0,1.0
+fresh,R2b core +H1 strong,2.0,1.0
+fresh,R2b core +H1 strong,3.0,1.0
+fresh,R2b core +H1 strong,4.0,1.0
+fresh,R2b core +H1 strong,5.0,1.0
+fresh,R2b core +H1 strong,6.0,1.0
+fresh,R2b core +H1 strong,7.0,0.5816940862801379
+fresh,R2b core +H1 strong,8.0,0.5816940862801379
+fresh,R2b core +H1 strong,9.0,0.5816940862801379
+fresh,R2b core +H1 strong,10.0,0.5816940862801379
+fresh,R2b core +H1 strong,11.0,0.5816940862801379
+fresh,R2b core +H1 strong,12.0,0.5816940862801379
+fresh,R2b core +H1 strong,13.0,0.4528634620282217
+fresh,R2b core +H1 strong,14.0,0.4528634620282217
+fresh,R2b core +H1 strong,15.0,0.4528634620282217
+fresh,R2b core +H1 strong,16.0,0.4528634620282217
+fresh,R2b core +H1 strong,17.0,0.43247730939969686
+fresh,R2b core +H1 strong,18.0,0.38397614621192444
+fresh,R2b core +H1 strong,19.0,0.36637403620580067
+fresh,R2b core +H1 strong,20.0,0.36637403620580067
+fresh,R2b core +H1 strong,21.0,0.36637403620580067
+fresh,R2b core +H1 strong,22.0,0.36637403620580067
+fresh,R2b core +H1 strong,23.0,0.35716738165297474
+fresh,R2b core +H1 strong,24.0,0.3332254953934278
+fresh,R2b core +H1 strong,25.0,0.27284271260938814
+fresh,R2b core +H1 strong,26.0,0.27284271260938814
+fresh,R2b core +H1 strong,27.0,0.27284271260938814
+fresh,R2b core +H1 strong,28.0,0.27284271260938814
+fresh,R2b core +H1 strong,29.0,0.27284271260938814
+fresh,R2b core +H1 strong,30.0,0.27284271260938814
+fresh,R2b core +H1 strong,31.0,0.26542674450136394
+fresh,R2b core +H1 strong,32.0,0.26542674450136394
+fresh,R2b core +H1 strong,33.0,0.26542674450136394
+fresh,R2b core +H1 strong,34.0,0.246753279689466
+fresh,R2b core +H1 strong,35.0,0.246753279689466
+fresh,R2b core +H1 strong,36.0,0.246753279689466
+fresh,R2b core +H1 strong,37.0,0.22934054749088098
+fresh,R2b core +H1 strong,38.0,0.22934054749088098
+fresh,R2b core +H1 strong,39.0,0.223076340089193
+fresh,R2b core +H1 strong,40.0,0.223076340089193
+fresh,R2b core +H1 strong,41.0,0.21011886395805907
+fresh,R2b core +H1 strong,42.0,0.19270398549979084
+fresh,R2b core +H1 strong,43.0,0.16856293167819783
+fresh,R2b core +H1 strong,44.0,0.16856293167819783
+fresh,R2b core +H1 strong,45.0,0.16856293167819783
+fresh,R2b core +H1 strong,46.0,0.1388888653860614
+fresh,R2b core +H1 strong,47.0,0.1388888653860614
+fresh,R2b core +H1 strong,48.0,0.1388888653860614
+fresh,R2b core +H1 strong,49.0,0.13365942798447517
+fresh,R2b core +H1 strong,50.0,0.12137926430692755
+fresh,R2b core +H1+E2,1.0,1.0
+fresh,R2b core +H1+E2,2.0,1.0
+fresh,R2b core +H1+E2,3.0,1.0
+fresh,R2b core +H1+E2,4.0,1.0
+fresh,R2b core +H1+E2,5.0,1.0
+fresh,R2b core +H1+E2,6.0,0.6281115316565591
+fresh,R2b core +H1+E2,7.0,0.6281115316565591
+fresh,R2b core +H1+E2,8.0,0.6281115316565591
+fresh,R2b core +H1+E2,9.0,0.6281115316565591
+fresh,R2b core +H1+E2,10.0,0.6281115316565591
+fresh,R2b core +H1+E2,11.0,0.5652860108356161
+fresh,R2b core +H1+E2,12.0,0.5652860108356161
+fresh,R2b core +H1+E2,13.0,0.5652860108356161
+fresh,R2b core +H1+E2,14.0,0.5652860108356161
+fresh,R2b core +H1+E2,15.0,0.5310605574497111
+fresh,R2b core +H1+E2,16.0,0.4817863845896766
+fresh,R2b core +H1+E2,17.0,0.4817863845896766
+fresh,R2b core +H1+E2,18.0,0.4817863845896766
+fresh,R2b core +H1+E2,19.0,0.45602385657313205
+fresh,R2b core +H1+E2,20.0,0.386941733954953
+fresh,R2b core +H1+E2,21.0,0.32819921878223457
+fresh,R2b core +H1+E2,22.0,0.32819921878223457
+fresh,R2b core +H1+E2,23.0,0.32819921878223457
+fresh,R2b core +H1+E2,24.0,0.28665407808333865
+fresh,R2b core +H1+E2,25.0,0.28665407808333865
+fresh,R2b core +H1+E2,26.0,0.23544398341301973
+fresh,R2b core +H1+E2,27.0,0.23544398341301973
+fresh,R2b core +H1+E2,28.0,0.1779868125606156
+fresh,R2b core +H1+E2,29.0,0.1779868125606156
+fresh,R2b core +H1+E2,30.0,0.1779868125606156
+fresh,R2b core +H1+E2,31.0,0.1779868125606156
+fresh,R2b core +H1+E2,32.0,0.15987760979558407
+fresh,R2b core +H1+E2,33.0,0.15987760979558407
+fresh,R2b core +H1+E2,34.0,0.15987760979558407
+fresh,R2b core +H1+E2,35.0,0.13728192467396033
+fresh,R2b core +H1+E2,36.0,0.13320475407630283
+fresh,R2b core +H1+E2,37.0,0.13320475407630283
+fresh,R2b core +H1+E2,38.0,0.13320475407630283
+fresh,R2b core +H1+E2,39.0,0.13320475407630283
+fresh,R2b core +H1+E2,40.0,0.13315492291355527
+fresh,R2b core +H1+E2,41.0,0.13315492291355527
+fresh,R2b core +H1+E2,42.0,0.12855266584297506
+fresh,R2b core +H1+E2,43.0,0.12855266584297506
+fresh,R2b core +H1+E2,44.0,0.12855266584297506
+fresh,R2b core +H1+E2,45.0,0.12855266584297506
+fresh,R2b core +H1+E2,46.0,0.12855266584297506
+fresh,R2b core +H1+E2,47.0,0.12386875252102134
+fresh,R2b core +H1+E2,48.0,0.12386875252102134
+fresh,R2b core +H1+E2,49.0,0.11373394416236082
+fresh,R2b core +H1+E2,50.0,0.11373394416236082
+fresh,R2b core +H2,1.0,1.0
+fresh,R2b core +H2,2.0,1.0
+fresh,R2b core +H2,3.0,1.0
+fresh,R2b core +H2,4.0,1.0
+fresh,R2b core +H2,5.0,0.6046923954916295
+fresh,R2b core +H2,6.0,0.6046923954916295
+fresh,R2b core +H2,7.0,0.6046923954916295
+fresh,R2b core +H2,8.0,0.6046923954916295
+fresh,R2b core +H2,9.0,0.43614687643489813
+fresh,R2b core +H2,10.0,0.43614687643489813
+fresh,R2b core +H2,11.0,0.43614687643489813
+fresh,R2b core +H2,12.0,0.43614687643489813
+fresh,R2b core +H2,13.0,0.3508850479915988
+fresh,R2b core +H2,14.0,0.3329364250535045
+fresh,R2b core +H2,15.0,0.3329364250535045
+fresh,R2b core +H2,16.0,0.3329364250535045
+fresh,R2b core +H2,17.0,0.297801996969263
+fresh,R2b core +H2,18.0,0.297801996969263
+fresh,R2b core +H2,19.0,0.297801996969263
+fresh,R2b core +H2,20.0,0.297801996969263
+fresh,R2b core +H2,21.0,0.23232119387885744
+fresh,R2b core +H2,22.0,0.18065605194055884
+fresh,R2b core +H2,23.0,0.18065605194055884
+fresh,R2b core +H2,24.0,0.18065605194055884
+fresh,R2b core +H2,25.0,0.18065605194055884
+fresh,R2b core +H2,26.0,0.16960147489166866
+fresh,R2b core +H2,27.0,0.16960147489166866
+fresh,R2b core +H2,28.0,0.16960147489166866
+fresh,R2b core +H2,29.0,0.14957633688105573
+fresh,R2b core +H2,30.0,0.14826258792002167
+fresh,R2b core +H2,31.0,0.14826258792002167
+fresh,R2b core +H2,32.0,0.14826258792002167
+fresh,R2b core +H2,33.0,0.14826258792002167
+fresh,R2b core +H2,34.0,0.12085988197423991
+fresh,R2b core +H2,35.0,0.12085988197423991
+fresh,R2b core +H2,36.0,0.12085988197423991
+fresh,R2b core +H2,37.0,0.12085988197423991
+fresh,R2b core +H2,38.0,0.12085988197423991
+fresh,R2b core +H2,39.0,0.12085988197423991
+fresh,R2b core +H2,40.0,0.12085988197423991
+fresh,R2b core +H2,41.0,0.10518876324846776
+fresh,R2b core +H2,42.0,0.10518876324846776
+fresh,R2b core +H2,43.0,0.08686209437629536
+fresh,R2b core +H2,44.0,0.08686209437629536
+fresh,R2b core +H2,45.0,0.08686209437629536
+fresh,R2b core +H2,46.0,0.07633041694707873
+fresh,R2b core +H2,47.0,0.07203507515325563
+fresh,R2b core +H2,48.0,0.07203507515325563
+fresh,R2b core +H2,49.0,0.07203507515325563
+fresh,R2b core +H2,50.0,0.0592313224858515
+fresh,R2b core -ES,1.0,1.0
+fresh,R2b core -ES,2.0,1.0
+fresh,R2b core -ES,3.0,1.0
+fresh,R2b core -ES,4.0,1.0
+fresh,R2b core -ES,5.0,0.54464078694869
+fresh,R2b core -ES,6.0,0.54464078694869
+fresh,R2b core -ES,7.0,0.54464078694869
+fresh,R2b core -ES,8.0,0.54464078694869
+fresh,R2b core -ES,9.0,0.43163633429166515
+fresh,R2b core -ES,10.0,0.43163633429166515
+fresh,R2b core -ES,11.0,0.43163633429166515
+fresh,R2b core -ES,12.0,0.43163633429166515
+fresh,R2b core -ES,13.0,0.2727028194351343
+fresh,R2b core -ES,14.0,0.2727028194351343
+fresh,R2b core -ES,15.0,0.2727028194351343
+fresh,R2b core -ES,16.0,0.2727028194351343
+fresh,R2b core -ES,17.0,0.2727028194351343
+fresh,R2b core -ES,18.0,0.24532869325459883
+fresh,R2b core -ES,19.0,0.24532869325459883
+fresh,R2b core -ES,20.0,0.24532869325459883
+fresh,R2b core -ES,21.0,0.2272232040570931
+fresh,R2b core -ES,22.0,0.2136481917537218
+fresh,R2b core -ES,23.0,0.2136481917537218
+fresh,R2b core -ES,24.0,0.2136481917537218
+fresh,R2b core -ES,25.0,0.2136481917537218
+fresh,R2b core -ES,26.0,0.18785372867509553
+fresh,R2b core -ES,27.0,0.18785372867509553
+fresh,R2b core -ES,28.0,0.18785372867509553
+fresh,R2b core -ES,29.0,0.18785372867509553
+fresh,R2b core -ES,30.0,0.15131782859327836
+fresh,R2b core -ES,31.0,0.15131782859327836
+fresh,R2b core -ES,32.0,0.15131782859327836
+fresh,R2b core -ES,33.0,0.15131782859327836
+fresh,R2b core -ES,34.0,0.13862181453281092
+fresh,R2b core -ES,35.0,0.13862181453281092
+fresh,R2b core -ES,36.0,0.13862181453281092
+fresh,R2b core -ES,37.0,0.13862181453281092
+fresh,R2b core -ES,38.0,0.13862181453281092
+fresh,R2b core -ES,39.0,0.13862181453281092
+fresh,R2b core -ES,40.0,0.13862181453281092
+fresh,R2b core -ES,41.0,0.1310519540296008
+fresh,R2b core -ES,42.0,0.12206978718059008
+fresh,R2b core -ES,43.0,0.12206978718059008
+fresh,R2b core -ES,44.0,0.12206978718059008
+fresh,R2b core -ES,45.0,0.12206978718059008
+fresh,R2b core -ES,46.0,0.10477571671247125
+fresh,R2b core -ES,47.0,0.10477571671247125
+fresh,R2b core -ES,48.0,0.10477571671247125
+fresh,R2b core -ES,49.0,0.10477571671247125
+fresh,R2b core -ES,50.0,0.10280471008116698
+fresh,RS,1.0,0.9635450714425577
+fresh,RS,2.0,0.709254441512287
+fresh,RS,3.0,0.5628570612024708
+fresh,RS,4.0,0.5503474382323845
+fresh,RS,5.0,0.5232350196222901
+fresh,RS,6.0,0.4934404469874923
+fresh,RS,7.0,0.4617824138583941
+fresh,RS,8.0,0.4593823903328319
+fresh,RS,9.0,0.431376885768625
+fresh,RS,10.0,0.41125601950104795
+fresh,RS,11.0,0.41125601950104795
+fresh,RS,12.0,0.41125601950104795
+fresh,RS,13.0,0.37068877549027646
+fresh,RS,14.0,0.37068877549027646
+fresh,RS,15.0,0.37068877549027646
+fresh,RS,16.0,0.32732967701149196
+fresh,RS,17.0,0.32732967701149196
+fresh,RS,18.0,0.32732967701149196
+fresh,RS,19.0,0.32732967701149196
+fresh,RS,20.0,0.32732967701149196
+fresh,RS,21.0,0.3150583587478196
+fresh,RS,22.0,0.3150583587478196
+fresh,RS,23.0,0.3150583587478196
+fresh,RS,24.0,0.30120188841351225
+fresh,RS,25.0,0.30120188841351225
+fresh,RS,26.0,0.30120188841351225
+fresh,RS,27.0,0.30120188841351225
+fresh,RS,28.0,0.2946311682709622
+fresh,RS,29.0,0.2946311682709622
+fresh,RS,30.0,0.2946311682709622
+fresh,RS,31.0,0.2946311682709622
+fresh,RS,32.0,0.2946311682709622
+fresh,RS,33.0,0.2946311682709622
+fresh,RS,34.0,0.2946311682709622
+fresh,RS,35.0,0.28302957383497
+fresh,RS,36.0,0.28302957383497
+fresh,RS,37.0,0.2805445899935016
+fresh,RS,38.0,0.2752793080459912
+fresh,RS,39.0,0.2700272999498581
+fresh,RS,40.0,0.2700272999498581
+fresh,RS,41.0,0.2700272999498581
+fresh,RS,42.0,0.2700272999498581
+fresh,RS,43.0,0.2482317268359543
+fresh,RS,44.0,0.2482317268359543
+fresh,RS,45.0,0.21088619847346257
+fresh,RS,46.0,0.18538866805291848
+fresh,RS,47.0,0.18538866805291848
+fresh,RS,48.0,0.18538866805291848
+fresh,RS,49.0,0.18538866805291848
+fresh,RS,50.0,0.18538866805291848
+fresh,TPE,1.0,1.0
+fresh,TPE,2.0,1.0083519070062996
+fresh,TPE,3.0,0.9027389290318012
+fresh,TPE,4.0,0.862528331768795
+fresh,TPE,5.0,0.7656115897508806
+fresh,TPE,6.0,0.7296421038848373
+fresh,TPE,7.0,0.6982093011024524
+fresh,TPE,8.0,0.6548586990733436
+fresh,TPE,9.0,0.6548586990733436
+fresh,TPE,10.0,0.643347254564675
+fresh,TPE,11.0,0.643347254564675
+fresh,TPE,12.0,0.6422299772522986
+fresh,TPE,13.0,0.6265773527467783
+fresh,TPE,14.0,0.6192200752990271
+fresh,TPE,15.0,0.6100128040876986
+fresh,TPE,16.0,0.6100128040876986
+fresh,TPE,17.0,0.6090351335580133
+fresh,TPE,18.0,0.6090351335580133
+fresh,TPE,19.0,0.6090351335580133
+fresh,TPE,20.0,0.6090351335580133
+fresh,TPE,21.0,0.5974194472668752
+fresh,TPE,22.0,0.5974194472668752
+fresh,TPE,23.0,0.5974194472668752
+fresh,TPE,24.0,0.5974194472668752
+fresh,TPE,25.0,0.5974194472668752
+fresh,TPE,26.0,0.5974194472668752
+fresh,TPE,27.0,0.5974194472668752
+fresh,TPE,28.0,0.5974194472668752
+fresh,TPE,29.0,0.5974194472668752
+fresh,TPE,30.0,0.5974194472668752
+fresh,TPE,31.0,0.5974194472668752
+fresh,TPE,32.0,0.5974194472668752
+fresh,TPE,33.0,0.5974194472668752
+fresh,TPE,34.0,0.5974194472668752
+fresh,TPE,35.0,0.5974194472668752
+fresh,TPE,36.0,0.5974194472668752
+fresh,TPE,37.0,0.5974194472668752
+fresh,TPE,38.0,0.5974194472668752
+fresh,TPE,39.0,0.5974194472668752
+fresh,TPE,40.0,0.58453488935416
+fresh,TPE,41.0,0.58453488935416
+fresh,TPE,42.0,0.58453488935416
+fresh,TPE,43.0,0.58453488935416
+fresh,TPE,44.0,0.58453488935416
+fresh,TPE,45.0,0.58453488935416
+fresh,TPE,46.0,0.58453488935416
+fresh,TPE,47.0,0.58453488935416
+fresh,TPE,48.0,0.58453488935416
+fresh,TPE,49.0,0.58453488935416
+fresh,TPE,50.0,0.58453488935416
+development,DEHB (B=150),1.0,1.0
+development,DEHB (B=150),2.0,1.0
+development,DEHB (B=150),3.0,1.0
+development,DEHB (B=150),4.0,1.0
+development,DEHB (B=150),5.0,0.5280465470538951
+development,DEHB (B=150),6.0,0.5280465470538951
+development,DEHB (B=150),7.0,0.4592109488227206
+development,DEHB (B=150),8.0,0.36600671584545375
+development,DEHB (B=150),9.0,0.36600671584545375
+development,DEHB (B=150),10.0,0.36600671584545375
+development,DEHB (B=150),11.0,0.32718254472669656
+development,DEHB (B=150),12.0,0.3051402032628032
+development,DEHB (B=150),13.0,0.2884974441888596
+development,DEHB (B=150),14.0,0.2884974441888596
+development,DEHB (B=150),15.0,0.2743774164381688
+development,DEHB (B=150),16.0,0.2743774164381688
+development,DEHB (B=150),17.0,0.2743774164381688
+development,DEHB (B=150),18.0,0.2743774164381688
+development,DEHB (B=150),19.0,0.2743774164381688
+development,DEHB (B=150),20.0,0.26004364141664166
+development,DEHB (B=150),21.0,0.26004364141664166
+development,DEHB (B=150),22.0,0.26004364141664166
+development,DEHB (B=150),23.0,0.26004364141664166
+development,DEHB (B=150),24.0,0.26004364141664166
+development,DEHB (B=150),25.0,0.26004364141664166
+development,DEHB (B=150),26.0,0.26004364141664166
+development,DEHB (B=150),27.0,0.23799486430363206
+development,DEHB (B=150),28.0,0.21651381634506334
+development,DEHB (B=150),29.0,0.21651381634506334
+development,DEHB (B=150),30.0,0.21651381634506334
+development,DEHB (B=150),31.0,0.21352984489709523
+development,DEHB (B=150),32.0,0.21352984489709523
+development,DEHB (B=150),33.0,0.21352984489709523
+development,DEHB (B=150),34.0,0.21352984489709523
+development,DEHB (B=150),35.0,0.21352984489709523
+development,DEHB (B=150),36.0,0.21352984489709523
+development,DEHB (B=150),37.0,0.21352984489709523
+development,DEHB (B=150),38.0,0.21352984489709523
+development,DEHB (B=150),39.0,0.21352984489709523
+development,DEHB (B=150),40.0,0.21352984489709523
+development,DEHB (B=150),41.0,0.1937817973586225
+development,DEHB (B=150),42.0,0.1797939271230401
+development,DEHB (B=150),43.0,0.17032803589881895
+development,DEHB (B=150),44.0,0.17032803589881895
+development,DEHB (B=150),45.0,0.17032803589881895
+development,DEHB (B=150),46.0,0.15027715901792557
+development,DEHB (B=150),47.0,0.15027715901792557
+development,DEHB (B=150),48.0,0.15027715901792557
+development,DEHB (B=150),49.0,0.1408612167882141
+development,DEHB (B=150),50.0,0.1408612167882141
+development,DEHB (B=150),51.0,0.1408612167882141
+development,DEHB (B=150),52.0,0.1408612167882141
+development,DEHB (B=150),53.0,0.1408612167882141
+development,DEHB (B=150),54.0,0.1408612167882141
+development,DEHB (B=150),55.0,0.1408612167882141
+development,DEHB (B=150),56.0,0.1408612167882141
+development,DEHB (B=150),57.0,0.1408612167882141
+development,DEHB (B=150),58.0,0.13926140151934085
+development,DEHB (B=150),59.0,0.13866352695134282
+development,DEHB (B=150),60.0,0.13866352695134282
+development,DEHB (B=150),61.0,0.13866352695134282
+development,DEHB (B=150),62.0,0.13866352695134282
+development,DEHB (B=150),63.0,0.13866352695134282
+development,DEHB (B=150),64.0,0.13866352695134282
+development,DEHB (B=150),65.0,0.13866352695134282
+development,DEHB (B=150),66.0,0.13866352695134282
+development,DEHB (B=150),67.0,0.13866352695134282
+development,DEHB (B=150),68.0,0.13866352695134282
+development,DEHB (B=150),69.0,0.13866352695134282
+development,DEHB (B=150),70.0,0.12915160522240274
+development,DEHB (B=150),71.0,0.12915160522240274
+development,DEHB (B=150),72.0,0.12915160522240274
+development,DEHB (B=150),73.0,0.12915160522240274
+development,DEHB (B=150),74.0,0.12915160522240274
+development,DEHB (B=150),75.0,0.12915160522240274
+development,DEHB (B=150),76.0,0.12915160522240274
+development,DEHB (B=150),77.0,0.12915160522240274
+development,DEHB (B=150),78.0,0.12915160522240274
+development,DEHB (B=150),79.0,0.12655705464809922
+development,DEHB (B=150),80.0,0.12655705464809922
+development,DEHB (B=150),81.0,0.12655705464809922
+development,DEHB (B=150),82.0,0.12655705464809922
+development,DEHB (B=150),83.0,0.12655705464809922
+development,DEHB (B=150),84.0,0.12655705464809922
+development,DEHB (B=150),85.0,0.12655705464809922
+development,DEHB (B=150),86.0,0.12655705464809922
+development,DEHB (B=150),87.0,0.11742345931141988
+development,DEHB (B=150),88.0,0.10126395750121961
+development,DEHB (B=150),89.0,0.10120567719551418
+development,DEHB (B=150),90.0,0.10120567719551418
+development,DEHB (B=150),91.0,0.09649757007032969
+development,DEHB (B=150),92.0,0.09649757007032969
+development,DEHB (B=150),93.0,0.09649757007032969
+development,DEHB (B=150),94.0,0.09649757007032969
+development,DEHB (B=150),95.0,0.09649757007032969
+development,DEHB (B=150),96.0,0.09649757007032969
+development,DEHB (B=150),97.0,0.09649757007032969
+development,DEHB (B=150),98.0,0.09649757007032969
+development,DEHB (B=150),99.0,0.09649757007032969
+development,DEHB (B=150),100.0,0.09649757007032969
+development,DEHB (B=150),101.0,0.09442859743803951
+development,DEHB (B=150),102.0,0.09442859743803951
+development,DEHB (B=150),103.0,0.09442859743803951
+development,DEHB (B=150),104.0,0.09442859743803951
+development,DEHB (B=150),105.0,0.09442859743803951
+development,DEHB (B=150),106.0,0.08692710820053937
+development,DEHB (B=150),107.0,0.08692710820053937
+development,DEHB (B=150),108.0,0.08692710820053937
+development,DEHB (B=150),109.0,0.08692710820053937
+development,DEHB (B=150),110.0,0.08692710820053937
+development,DEHB (B=150),111.0,0.08692710820053937
+development,DEHB (B=150),112.0,0.08692710820053937
+development,DEHB (B=150),113.0,0.08692710820053937
+development,DEHB (B=150),114.0,0.08692710820053937
+development,DEHB (B=150),115.0,0.08692710820053937
+development,DEHB (B=150),116.0,0.08692710820053937
+development,DEHB (B=150),117.0,0.08642253207893305
+development,DEHB (B=150),118.0,0.08642253207893305
+development,DEHB (B=150),119.0,0.08642253207893305
+development,DEHB (B=150),120.0,0.08642253207893305
+development,DEHB (B=150),121.0,0.08642253207893305
+development,DEHB (B=150),122.0,0.08642253207893305
+development,DEHB (B=150),123.0,0.08642253207893305
+development,DEHB (B=150),124.0,0.08642253207893305
+development,DEHB (B=150),125.0,0.08642253207893305
+development,DEHB (B=150),126.0,0.08642253207893305
+development,DEHB (B=150),127.0,0.08642253207893305
+development,DEHB (B=150),128.0,0.08642253207893305
+development,DEHB (B=150),129.0,0.08642253207893305
+development,DEHB (B=150),130.0,0.08642253207893305
+development,DEHB (B=150),131.0,0.08642253207893305
+development,DEHB (B=150),132.0,0.08642253207893305
+development,DEHB (B=150),133.0,0.08642253207893305
+development,DEHB (B=150),134.0,0.08642253207893305
+development,DEHB (B=150),135.0,0.08098566154383573
+development,DEHB (B=150),136.0,0.08098566154383573
+development,DEHB (B=150),137.0,0.08098566154383573
+development,DEHB (B=150),138.0,0.08098566154383573
+development,DEHB (B=150),139.0,0.08098566154383573
+development,DEHB (B=150),140.0,0.08098566154383573
+development,DEHB (B=150),141.0,0.08098566154383573
+development,DEHB (B=150),142.0,0.07685937623620329
+development,DEHB (B=150),143.0,0.07685937623620329
+development,DEHB (B=150),144.0,0.07685937623620329
+development,DEHB (B=150),145.0,0.07685937623620329
+development,DEHB (B=150),146.0,0.07685937623620329
+development,DEHB (B=150),147.0,0.07340771041924188
+development,DEHB (B=150),148.0,0.07340771041924188
+development,DEHB (B=150),149.0,0.07307940195688452
+development,DEHB (B=150),150.0,0.07307940195688452
+development,E4 swarm of small ES (B=150),1.0,1.0
+development,E4 swarm of small ES (B=150),2.0,1.0
+development,E4 swarm of small ES (B=150),3.0,1.0
+development,E4 swarm of small ES (B=150),4.0,1.0
+development,E4 swarm of small ES (B=150),5.0,0.42658405929913595
+development,E4 swarm of small ES (B=150),6.0,0.42658405929913595
+development,E4 swarm of small ES (B=150),7.0,0.42658405929913595
+development,E4 swarm of small ES (B=150),8.0,0.42658405929913595
+development,E4 swarm of small ES (B=150),9.0,0.29148560178148547
+development,E4 swarm of small ES (B=150),10.0,0.29148560178148547
+development,E4 swarm of small ES (B=150),11.0,0.29148560178148547
+development,E4 swarm of small ES (B=150),12.0,0.29148560178148547
+development,E4 swarm of small ES (B=150),13.0,0.29148560178148547
+development,E4 swarm of small ES (B=150),14.0,0.27591275263671067
+development,E4 swarm of small ES (B=150),15.0,0.27591275263671067
+development,E4 swarm of small ES (B=150),16.0,0.27591275263671067
+development,E4 swarm of small ES (B=150),17.0,0.27591275263671067
+development,E4 swarm of small ES (B=150),18.0,0.2174448853702302
+development,E4 swarm of small ES (B=150),19.0,0.2174448853702302
+development,E4 swarm of small ES (B=150),20.0,0.2174448853702302
+development,E4 swarm of small ES (B=150),21.0,0.2174448853702302
+development,E4 swarm of small ES (B=150),22.0,0.18249062439618885
+development,E4 swarm of small ES (B=150),23.0,0.18249062439618885
+development,E4 swarm of small ES (B=150),24.0,0.18249062439618885
+development,E4 swarm of small ES (B=150),25.0,0.18249062439618885
+development,E4 swarm of small ES (B=150),26.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),27.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),28.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),29.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),30.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),31.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),32.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),33.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),34.0,0.14305235512433495
+development,E4 swarm of small ES (B=150),35.0,0.10955601446845167
+development,E4 swarm of small ES (B=150),36.0,0.10955601446845167
+development,E4 swarm of small ES (B=150),37.0,0.10955601446845167
+development,E4 swarm of small ES (B=150),38.0,0.10955601446845167
+development,E4 swarm of small ES (B=150),39.0,0.10022083244035584
+development,E4 swarm of small ES (B=150),40.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),41.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),42.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),43.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),44.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),45.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),46.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),47.0,0.09852713893242722
+development,E4 swarm of small ES (B=150),48.0,0.0980703867867411
+development,E4 swarm of small ES (B=150),49.0,0.0980703867867411
+development,E4 swarm of small ES (B=150),50.0,0.0980703867867411
+development,E4 swarm of small ES (B=150),51.0,0.0980703867867411
+development,E4 swarm of small ES (B=150),52.0,0.09570431471895878
+development,E4 swarm of small ES (B=150),53.0,0.09570431471895878
+development,E4 swarm of small ES (B=150),54.0,0.09570431471895878
+development,E4 swarm of small ES (B=150),55.0,0.09570431471895878
+development,E4 swarm of small ES (B=150),56.0,0.09331307210768133
+development,E4 swarm of small ES (B=150),57.0,0.09331307210768133
+development,E4 swarm of small ES (B=150),58.0,0.09331307210768133
+development,E4 swarm of small ES (B=150),59.0,0.09331307210768133
+development,E4 swarm of small ES (B=150),60.0,0.09157020506073635
+development,E4 swarm of small ES (B=150),61.0,0.09157020506073635
+development,E4 swarm of small ES (B=150),62.0,0.09157020506073635
+development,E4 swarm of small ES (B=150),63.0,0.09157020506073635
+development,E4 swarm of small ES (B=150),64.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),65.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),66.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),67.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),68.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),69.0,0.09073055487091833
+development,E4 swarm of small ES (B=150),70.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),71.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),72.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),73.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),74.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),75.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),76.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),77.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),78.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),79.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),80.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),81.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),82.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),83.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),84.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),85.0,0.09032703688412694
+development,E4 swarm of small ES (B=150),86.0,0.08955986273038782
+development,E4 swarm of small ES (B=150),87.0,0.08955986273038782
+development,E4 swarm of small ES (B=150),88.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),89.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),90.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),91.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),92.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),93.0,0.08882611942427687
+development,E4 swarm of small ES (B=150),94.0,0.08506231826181807
+development,E4 swarm of small ES (B=150),95.0,0.0770177334543162
+development,E4 swarm of small ES (B=150),96.0,0.07429807207800782
+development,E4 swarm of small ES (B=150),97.0,0.07429807207800782
+development,E4 swarm of small ES (B=150),98.0,0.07040317040805477
+development,E4 swarm of small ES (B=150),99.0,0.07040317040805477
+development,E4 swarm of small ES (B=150),100.0,0.07040317040805477
+development,E4 swarm of small ES (B=150),101.0,0.07040317040805477
+development,E4 swarm of small ES (B=150),102.0,0.07040317040805477
+development,E4 swarm of small ES (B=150),103.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),104.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),105.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),106.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),107.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),108.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),109.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),110.0,0.06719402961004195
+development,E4 swarm of small ES (B=150),111.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),112.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),113.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),114.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),115.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),116.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),117.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),118.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),119.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),120.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),121.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),122.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),123.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),124.0,0.06609774987945212
+development,E4 swarm of small ES (B=150),125.0,0.06475771154523959
+development,E4 swarm of small ES (B=150),126.0,0.06475771154523959
+development,E4 swarm of small ES (B=150),127.0,0.06475771154523959
+development,E4 swarm of small ES (B=150),128.0,0.05548847663561564
+development,E4 swarm of small ES (B=150),129.0,0.05548847663561564
+development,E4 swarm of small ES (B=150),130.0,0.05548847663561564
+development,E4 swarm of small ES (B=150),131.0,0.05548847663561564
+development,E4 swarm of small ES (B=150),132.0,0.05548847663561564
+development,E4 swarm of small ES (B=150),133.0,0.054639250393729605
+development,E4 swarm of small ES (B=150),134.0,0.05051584205913773
+development,E4 swarm of small ES (B=150),135.0,0.05051584205913773
+development,E4 swarm of small ES (B=150),136.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),137.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),138.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),139.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),140.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),141.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),142.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),143.0,0.050054819005452895
+development,E4 swarm of small ES (B=150),144.0,0.04504905499683083
+development,E4 swarm of small ES (B=150),145.0,0.04504905499683083
+development,E4 swarm of small ES (B=150),146.0,0.0425921448401753
+development,E4 swarm of small ES (B=150),147.0,0.0425921448401753
+development,E4 swarm of small ES (B=150),148.0,0.0425921448401753
+development,E4 swarm of small ES (B=150),149.0,0.0425921448401753
+development,E4 swarm of small ES (B=150),150.0,0.0425921448401753
+development,HB (B=150),1.0,1.0
+development,HB (B=150),2.0,1.0
+development,HB (B=150),3.0,1.0
+development,HB (B=150),4.0,1.0
+development,HB (B=150),5.0,0.5228886874519744
+development,HB (B=150),6.0,0.5228886874519744
+development,HB (B=150),7.0,0.5228886874519744
+development,HB (B=150),8.0,0.39522715056327307
+development,HB (B=150),9.0,0.39522715056327307
+development,HB (B=150),10.0,0.39522715056327307
+development,HB (B=150),11.0,0.39295441224732924
+development,HB (B=150),12.0,0.3855148768949952
+development,HB (B=150),13.0,0.3665018222289711
+development,HB (B=150),14.0,0.3665018222289711
+development,HB (B=150),15.0,0.34324686348033934
+development,HB (B=150),16.0,0.3204764264955976
+development,HB (B=150),17.0,0.3204764264955976
+development,HB (B=150),18.0,0.3204764264955976
+development,HB (B=150),19.0,0.3204764264955976
+development,HB (B=150),20.0,0.2449456315611335
+development,HB (B=150),21.0,0.2449456315611335
+development,HB (B=150),22.0,0.2449456315611335
+development,HB (B=150),23.0,0.2449456315611335
+development,HB (B=150),24.0,0.23503392450108884
+development,HB (B=150),25.0,0.23503392450108884
+development,HB (B=150),26.0,0.23503392450108884
+development,HB (B=150),27.0,0.22678008252071302
+development,HB (B=150),28.0,0.22678008252071302
+development,HB (B=150),29.0,0.22097286374555902
+development,HB (B=150),30.0,0.22097286374555902
+development,HB (B=150),31.0,0.22097286374555902
+development,HB (B=150),32.0,0.204383140487316
+development,HB (B=150),33.0,0.204383140487316
+development,HB (B=150),34.0,0.204383140487316
+development,HB (B=150),35.0,0.204383140487316
+development,HB (B=150),36.0,0.13930639118993202
+development,HB (B=150),37.0,0.13930639118993202
+development,HB (B=150),38.0,0.13930639118993202
+development,HB (B=150),39.0,0.13930639118993202
+development,HB (B=150),40.0,0.13930639118993202
+development,HB (B=150),41.0,0.13930639118993202
+development,HB (B=150),42.0,0.13930639118993202
+development,HB (B=150),43.0,0.13930639118993202
+development,HB (B=150),44.0,0.13930639118993202
+development,HB (B=150),45.0,0.13930639118993202
+development,HB (B=150),46.0,0.13930639118993202
+development,HB (B=150),47.0,0.13930639118993202
+development,HB (B=150),48.0,0.13930639118993202
+development,HB (B=150),49.0,0.13930639118993202
+development,HB (B=150),50.0,0.13930639118993202
+development,HB (B=150),51.0,0.13930639118993202
+development,HB (B=150),52.0,0.13930639118993202
+development,HB (B=150),53.0,0.13930639118993202
+development,HB (B=150),54.0,0.13930639118993202
+development,HB (B=150),55.0,0.12277777365822695
+development,HB (B=150),56.0,0.12277777365822695
+development,HB (B=150),57.0,0.12277777365822695
+development,HB (B=150),58.0,0.11880601875826335
+development,HB (B=150),59.0,0.1160180474864215
+development,HB (B=150),60.0,0.1160180474864215
+development,HB (B=150),61.0,0.1160180474864215
+development,HB (B=150),62.0,0.1160180474864215
+development,HB (B=150),63.0,0.1160180474864215
+development,HB (B=150),64.0,0.1160180474864215
+development,HB (B=150),65.0,0.1160180474864215
+development,HB (B=150),66.0,0.1160180474864215
+development,HB (B=150),67.0,0.1160180474864215
+development,HB (B=150),68.0,0.1160180474864215
+development,HB (B=150),69.0,0.1160180474864215
+development,HB (B=150),70.0,0.1160180474864215
+development,HB (B=150),71.0,0.11546028073198647
+development,HB (B=150),72.0,0.11546028073198647
+development,HB (B=150),73.0,0.11546028073198647
+development,HB (B=150),74.0,0.11546028073198647
+development,HB (B=150),75.0,0.11546028073198647
+development,HB (B=150),76.0,0.11546028073198647
+development,HB (B=150),77.0,0.11546028073198647
+development,HB (B=150),78.0,0.11546028073198647
+development,HB (B=150),79.0,0.11546028073198647
+development,HB (B=150),80.0,0.11546028073198647
+development,HB (B=150),81.0,0.11546028073198647
+development,HB (B=150),82.0,0.11546028073198647
+development,HB (B=150),83.0,0.1100481947245624
+development,HB (B=150),84.0,0.1100481947245624
+development,HB (B=150),85.0,0.1100481947245624
+development,HB (B=150),86.0,0.1100481947245624
+development,HB (B=150),87.0,0.10757200512908668
+development,HB (B=150),88.0,0.10757200512908668
+development,HB (B=150),89.0,0.10757200512908668
+development,HB (B=150),90.0,0.10757200512908668
+development,HB (B=150),91.0,0.10757200512908668
+development,HB (B=150),92.0,0.10757200512908668
+development,HB (B=150),93.0,0.10757200512908668
+development,HB (B=150),94.0,0.10757200512908668
+development,HB (B=150),95.0,0.10757200512908668
+development,HB (B=150),96.0,0.10757200512908668
+development,HB (B=150),97.0,0.10757200512908668
+development,HB (B=150),98.0,0.10757200512908668
+development,HB (B=150),99.0,0.10757200512908668
+development,HB (B=150),100.0,0.10757200512908668
+development,HB (B=150),101.0,0.10757200512908668
+development,HB (B=150),102.0,0.10281062234581445
+development,HB (B=150),103.0,0.10281062234581445
+development,HB (B=150),104.0,0.10281062234581445
+development,HB (B=150),105.0,0.10281062234581445
+development,HB (B=150),106.0,0.10281062234581445
+development,HB (B=150),107.0,0.10281062234581445
+development,HB (B=150),108.0,0.10281062234581445
+development,HB (B=150),109.0,0.09806801974014417
+development,HB (B=150),110.0,0.09806801974014417
+development,HB (B=150),111.0,0.09806801974014417
+development,HB (B=150),112.0,0.09806801974014417
+development,HB (B=150),113.0,0.09806801974014417
+development,HB (B=150),114.0,0.08469905926008184
+development,HB (B=150),115.0,0.08469905926008184
+development,HB (B=150),116.0,0.08469905926008184
+development,HB (B=150),117.0,0.08469905926008184
+development,HB (B=150),118.0,0.08469905926008184
+development,HB (B=150),119.0,0.08469905926008184
+development,HB (B=150),120.0,0.08469905926008184
+development,HB (B=150),121.0,0.08469905926008184
+development,HB (B=150),122.0,0.08469905926008184
+development,HB (B=150),123.0,0.08469905926008184
+development,HB (B=150),124.0,0.08469905926008184
+development,HB (B=150),125.0,0.08469905926008184
+development,HB (B=150),126.0,0.08469905926008184
+development,HB (B=150),127.0,0.08469905926008184
+development,HB (B=150),128.0,0.08469905926008184
+development,HB (B=150),129.0,0.08469905926008184
+development,HB (B=150),130.0,0.08469905926008184
+development,HB (B=150),131.0,0.08469905926008184
+development,HB (B=150),132.0,0.08469905926008184
+development,HB (B=150),133.0,0.08382566855159264
+development,HB (B=150),134.0,0.08177428066182166
+development,HB (B=150),135.0,0.08177428066182166
+development,HB (B=150),136.0,0.08177428066182166
+development,HB (B=150),137.0,0.07992449815026179
+development,HB (B=150),138.0,0.07992449815026179
+development,HB (B=150),139.0,0.07992449815026179
+development,HB (B=150),140.0,0.07992449815026179
+development,HB (B=150),141.0,0.07992449815026179
+development,HB (B=150),142.0,0.07992449815026179
+development,HB (B=150),143.0,0.07992449815026179
+development,HB (B=150),144.0,0.07992449815026179
+development,HB (B=150),145.0,0.07992449815026179
+development,HB (B=150),146.0,0.07992449815026179
+development,HB (B=150),147.0,0.07992449815026179
+development,HB (B=150),148.0,0.07992449815026179
+development,HB (B=150),149.0,0.07503847859884205
+development,HB (B=150),150.0,0.07503847859884205
+development,R2b core (B=150),1.0,1.0
+development,R2b core (B=150),2.0,1.0
+development,R2b core (B=150),3.0,1.0
+development,R2b core (B=150),4.0,1.0
+development,R2b core (B=150),5.0,0.5634667306699999
+development,R2b core (B=150),6.0,0.5634667306699999
+development,R2b core (B=150),7.0,0.5634667306699999
+development,R2b core (B=150),8.0,0.5634667306699999
+development,R2b core (B=150),9.0,0.40358768861643046
+development,R2b core (B=150),10.0,0.40358768861643046
+development,R2b core (B=150),11.0,0.40358768861643046
+development,R2b core (B=150),12.0,0.40358768861643046
+development,R2b core (B=150),13.0,0.30054555790209114
+development,R2b core (B=150),14.0,0.25812056432548325
+development,R2b core (B=150),15.0,0.25812056432548325
+development,R2b core (B=150),16.0,0.25812056432548325
+development,R2b core (B=150),17.0,0.23831279763751403
+development,R2b core (B=150),18.0,0.21419311478093372
+development,R2b core (B=150),19.0,0.21419311478093372
+development,R2b core (B=150),20.0,0.21419311478093372
+development,R2b core (B=150),21.0,0.19148354361496123
+development,R2b core (B=150),22.0,0.19148354361496123
+development,R2b core (B=150),23.0,0.19148354361496123
+development,R2b core (B=150),24.0,0.19148354361496123
+development,R2b core (B=150),25.0,0.1742485412900892
+development,R2b core (B=150),26.0,0.1517349161051315
+development,R2b core (B=150),27.0,0.1380329060814286
+development,R2b core (B=150),28.0,0.1380329060814286
+development,R2b core (B=150),29.0,0.12384314583411937
+development,R2b core (B=150),30.0,0.11918160968820203
+development,R2b core (B=150),31.0,0.11918160968820203
+development,R2b core (B=150),32.0,0.11918160968820203
+development,R2b core (B=150),33.0,0.11918160968820203
+development,R2b core (B=150),34.0,0.11670604846688012
+development,R2b core (B=150),35.0,0.11670604846688012
+development,R2b core (B=150),36.0,0.11670604846688012
+development,R2b core (B=150),37.0,0.11670604846688012
+development,R2b core (B=150),38.0,0.10446925710304203
+development,R2b core (B=150),39.0,0.10446925710304203
+development,R2b core (B=150),40.0,0.10446925710304203
+development,R2b core (B=150),41.0,0.10446925710304203
+development,R2b core (B=150),42.0,0.10446925710304203
+development,R2b core (B=150),43.0,0.10446925710304203
+development,R2b core (B=150),44.0,0.10446925710304203
+development,R2b core (B=150),45.0,0.10446925710304203
+development,R2b core (B=150),46.0,0.1022738456833811
+development,R2b core (B=150),47.0,0.09782976227115268
+development,R2b core (B=150),48.0,0.09782976227115268
+development,R2b core (B=150),49.0,0.09782976227115268
+development,R2b core (B=150),50.0,0.09379835932342971
+development,R2b core (B=150),51.0,0.09269079492918703
+development,R2b core (B=150),52.0,0.09269079492918703
+development,R2b core (B=150),53.0,0.09269079492918703
+development,R2b core (B=150),54.0,0.09174564617135728
+development,R2b core (B=150),55.0,0.09174564617135728
+development,R2b core (B=150),56.0,0.09174564617135728
+development,R2b core (B=150),57.0,0.09174564617135728
+development,R2b core (B=150),58.0,0.09174564617135728
+development,R2b core (B=150),59.0,0.08771588049633619
+development,R2b core (B=150),60.0,0.08285404301187371
+development,R2b core (B=150),61.0,0.08285404301187371
+development,R2b core (B=150),62.0,0.08285404301187371
+development,R2b core (B=150),63.0,0.08037886484980516
+development,R2b core (B=150),64.0,0.08037886484980516
+development,R2b core (B=150),65.0,0.08037886484980516
+development,R2b core (B=150),66.0,0.08037886484980516
+development,R2b core (B=150),67.0,0.07771447336933707
+development,R2b core (B=150),68.0,0.07771447336933707
+development,R2b core (B=150),69.0,0.07771447336933707
+development,R2b core (B=150),70.0,0.07771447336933707
+development,R2b core (B=150),71.0,0.07771447336933707
+development,R2b core (B=150),72.0,0.07663835735194424
+development,R2b core (B=150),73.0,0.07663835735194424
+development,R2b core (B=150),74.0,0.07663835735194424
+development,R2b core (B=150),75.0,0.07663835735194424
+development,R2b core (B=150),76.0,0.07663835735194424
+development,R2b core (B=150),77.0,0.07663835735194424
+development,R2b core (B=150),78.0,0.07663835735194424
+development,R2b core (B=150),79.0,0.07663835735194424
+development,R2b core (B=150),80.0,0.07663835735194424
+development,R2b core (B=150),81.0,0.07663835735194424
+development,R2b core (B=150),82.0,0.07663835735194424
+development,R2b core (B=150),83.0,0.07663835735194424
+development,R2b core (B=150),84.0,0.07354204628329916
+development,R2b core (B=150),85.0,0.07354204628329916
+development,R2b core (B=150),86.0,0.07354204628329916
+development,R2b core (B=150),87.0,0.07354204628329916
+development,R2b core (B=150),88.0,0.07245728890800653
+development,R2b core (B=150),89.0,0.07245728890800653
+development,R2b core (B=150),90.0,0.07245728890800653
+development,R2b core (B=150),91.0,0.0698557864883797
+development,R2b core (B=150),92.0,0.0698557864883797
+development,R2b core (B=150),93.0,0.0698557864883797
+development,R2b core (B=150),94.0,0.0698557864883797
+development,R2b core (B=150),95.0,0.0698557864883797
+development,R2b core (B=150),96.0,0.0698557864883797
+development,R2b core (B=150),97.0,0.0698557864883797
+development,R2b core (B=150),98.0,0.0698557864883797
+development,R2b core (B=150),99.0,0.0698557864883797
+development,R2b core (B=150),100.0,0.0698557864883797
+development,R2b core (B=150),101.0,0.06956664793599238
+development,R2b core (B=150),102.0,0.06956664793599238
+development,R2b core (B=150),103.0,0.06956664793599238
+development,R2b core (B=150),104.0,0.06956664793599238
+development,R2b core (B=150),105.0,0.0681683350874571
+development,R2b core (B=150),106.0,0.0681683350874571
+development,R2b core (B=150),107.0,0.0681683350874571
+development,R2b core (B=150),108.0,0.0681683350874571
+development,R2b core (B=150),109.0,0.0669213763279268
+development,R2b core (B=150),110.0,0.0669213763279268
+development,R2b core (B=150),111.0,0.0669213763279268
+development,R2b core (B=150),112.0,0.0669213763279268
+development,R2b core (B=150),113.0,0.0584113807261924
+development,R2b core (B=150),114.0,0.0584113807261924
+development,R2b core (B=150),115.0,0.0584113807261924
+development,R2b core (B=150),116.0,0.04873532404061665
+development,R2b core (B=150),117.0,0.048491913445390014
+development,R2b core (B=150),118.0,0.048491913445390014
+development,R2b core (B=150),119.0,0.048491913445390014
+development,R2b core (B=150),120.0,0.048491913445390014
+development,R2b core (B=150),121.0,0.048491913445390014
+development,R2b core (B=150),122.0,0.048491913445390014
+development,R2b core (B=150),123.0,0.048491913445390014
+development,R2b core (B=150),124.0,0.048491913445390014
+development,R2b core (B=150),125.0,0.04228394593103404
+development,R2b core (B=150),126.0,0.04228394593103404
+development,R2b core (B=150),127.0,0.04228394593103404
+development,R2b core (B=150),128.0,0.04228394593103404
+development,R2b core (B=150),129.0,0.04228394593103404
+development,R2b core (B=150),130.0,0.04228394593103404
+development,R2b core (B=150),131.0,0.04228394593103404
+development,R2b core (B=150),132.0,0.04228394593103404
+development,R2b core (B=150),133.0,0.04228394593103404
+development,R2b core (B=150),134.0,0.04228394593103404
+development,R2b core (B=150),135.0,0.04228394593103404
+development,R2b core (B=150),136.0,0.04228394593103404
+development,R2b core (B=150),137.0,0.04228394593103404
+development,R2b core (B=150),138.0,0.038315268825830404
+development,R2b core (B=150),139.0,0.038315268825830404
+development,R2b core (B=150),140.0,0.038315268825830404
+development,R2b core (B=150),141.0,0.038315268825830404
+development,R2b core (B=150),142.0,0.038315268825830404
+development,R2b core (B=150),143.0,0.038315268825830404
+development,R2b core (B=150),144.0,0.038315268825830404
+development,R2b core (B=150),145.0,0.038315268825830404
+development,R2b core (B=150),146.0,0.038315268825830404
+development,R2b core (B=150),147.0,0.038315268825830404
+development,R2b core (B=150),148.0,0.038315268825830404
+development,R2b core (B=150),149.0,0.038315268825830404
+development,R2b core (B=150),150.0,0.038315268825830404
+development,R2b core -ES (B=150),1.0,1.0
+development,R2b core -ES (B=150),2.0,1.0
+development,R2b core -ES (B=150),3.0,1.0
+development,R2b core -ES (B=150),4.0,1.0
+development,R2b core -ES (B=150),5.0,0.5091288796833954
+development,R2b core -ES (B=150),6.0,0.5091288796833954
+development,R2b core -ES (B=150),7.0,0.5091288796833954
+development,R2b core -ES (B=150),8.0,0.5091288796833954
+development,R2b core -ES (B=150),9.0,0.34273644810618137
+development,R2b core -ES (B=150),10.0,0.34273644810618137
+development,R2b core -ES (B=150),11.0,0.34273644810618137
+development,R2b core -ES (B=150),12.0,0.34273644810618137
+development,R2b core -ES (B=150),13.0,0.2757089381764043
+development,R2b core -ES (B=150),14.0,0.23735584014393363
+development,R2b core -ES (B=150),15.0,0.23735584014393363
+development,R2b core -ES (B=150),16.0,0.23735584014393363
+development,R2b core -ES (B=150),17.0,0.19273182489429935
+development,R2b core -ES (B=150),18.0,0.1718556483928461
+development,R2b core -ES (B=150),19.0,0.1718556483928461
+development,R2b core -ES (B=150),20.0,0.1718556483928461
+development,R2b core -ES (B=150),21.0,0.1718556483928461
+development,R2b core -ES (B=150),22.0,0.1281218880884541
+development,R2b core -ES (B=150),23.0,0.1281218880884541
+development,R2b core -ES (B=150),24.0,0.1281218880884541
+development,R2b core -ES (B=150),25.0,0.1281218880884541
+development,R2b core -ES (B=150),26.0,0.12410272008969751
+development,R2b core -ES (B=150),27.0,0.12302626420669185
+development,R2b core -ES (B=150),28.0,0.12302626420669185
+development,R2b core -ES (B=150),29.0,0.1161668874038336
+development,R2b core -ES (B=150),30.0,0.1058564123332249
+development,R2b core -ES (B=150),31.0,0.10456031623449272
+development,R2b core -ES (B=150),32.0,0.10456031623449272
+development,R2b core -ES (B=150),33.0,0.10456031623449272
+development,R2b core -ES (B=150),34.0,0.10456031623449272
+development,R2b core -ES (B=150),35.0,0.10456031623449272
+development,R2b core -ES (B=150),36.0,0.10456031623449272
+development,R2b core -ES (B=150),37.0,0.10456031623449272
+development,R2b core -ES (B=150),38.0,0.10393904988021035
+development,R2b core -ES (B=150),39.0,0.1038754547105236
+development,R2b core -ES (B=150),40.0,0.1038754547105236
+development,R2b core -ES (B=150),41.0,0.1038754547105236
+development,R2b core -ES (B=150),42.0,0.10158723352384733
+development,R2b core -ES (B=150),43.0,0.10158723352384733
+development,R2b core -ES (B=150),44.0,0.10050012037657144
+development,R2b core -ES (B=150),45.0,0.10050012037657144
+development,R2b core -ES (B=150),46.0,0.0983959164755541
+development,R2b core -ES (B=150),47.0,0.09141254416253267
+development,R2b core -ES (B=150),48.0,0.09141254416253267
+development,R2b core -ES (B=150),49.0,0.09141254416253267
+development,R2b core -ES (B=150),50.0,0.09141254416253267
+development,R2b core -ES (B=150),51.0,0.09141254416253267
+development,R2b core -ES (B=150),52.0,0.09141254416253267
+development,R2b core -ES (B=150),53.0,0.09141254416253267
+development,R2b core -ES (B=150),54.0,0.0871949032629101
+development,R2b core -ES (B=150),55.0,0.08465448551874312
+development,R2b core -ES (B=150),56.0,0.08465448551874312
+development,R2b core -ES (B=150),57.0,0.08465448551874312
+development,R2b core -ES (B=150),58.0,0.08465448551874312
+development,R2b core -ES (B=150),59.0,0.08300319724592194
+development,R2b core -ES (B=150),60.0,0.08300319724592194
+development,R2b core -ES (B=150),61.0,0.08300319724592194
+development,R2b core -ES (B=150),62.0,0.08300319724592194
+development,R2b core -ES (B=150),63.0,0.08300319724592194
+development,R2b core -ES (B=150),64.0,0.08300319724592194
+development,R2b core -ES (B=150),65.0,0.08300319724592194
+development,R2b core -ES (B=150),66.0,0.08300319724592194
+development,R2b core -ES (B=150),67.0,0.08300319724592194
+development,R2b core -ES (B=150),68.0,0.08300319724592194
+development,R2b core -ES (B=150),69.0,0.08149591562117481
+development,R2b core -ES (B=150),70.0,0.08149591562117481
+development,R2b core -ES (B=150),71.0,0.07335876357515718
+development,R2b core -ES (B=150),72.0,0.07335876357515718
+development,R2b core -ES (B=150),73.0,0.07335876357515718
+development,R2b core -ES (B=150),74.0,0.07335876357515718
+development,R2b core -ES (B=150),75.0,0.07088193897244861
+development,R2b core -ES (B=150),76.0,0.06752725684663646
+development,R2b core -ES (B=150),77.0,0.06752725684663646
+development,R2b core -ES (B=150),78.0,0.06752725684663646
+development,R2b core -ES (B=150),79.0,0.06752725684663646
+development,R2b core -ES (B=150),80.0,0.06752725684663646
+development,R2b core -ES (B=150),81.0,0.06752725684663646
+development,R2b core -ES (B=150),82.0,0.06752725684663646
+development,R2b core -ES (B=150),83.0,0.06752725684663646
+development,R2b core -ES (B=150),84.0,0.06543962270078489
+development,R2b core -ES (B=150),85.0,0.06543962270078489
+development,R2b core -ES (B=150),86.0,0.06543962270078489
+development,R2b core -ES (B=150),87.0,0.06543962270078489
+development,R2b core -ES (B=150),88.0,0.06543962270078489
+development,R2b core -ES (B=150),89.0,0.06543962270078489
+development,R2b core -ES (B=150),90.0,0.06543962270078489
+development,R2b core -ES (B=150),91.0,0.06543962270078489
+development,R2b core -ES (B=150),92.0,0.06543962270078489
+development,R2b core -ES (B=150),93.0,0.06439262549080604
+development,R2b core -ES (B=150),94.0,0.06439262549080604
+development,R2b core -ES (B=150),95.0,0.06439262549080604
+development,R2b core -ES (B=150),96.0,0.06439262549080604
+development,R2b core -ES (B=150),97.0,0.06338369518868653
+development,R2b core -ES (B=150),98.0,0.06338369518868653
+development,R2b core -ES (B=150),99.0,0.06338369518868653
+development,R2b core -ES (B=150),100.0,0.0621189391423813
+development,R2b core -ES (B=150),101.0,0.0621189391423813
+development,R2b core -ES (B=150),102.0,0.0621189391423813
+development,R2b core -ES (B=150),103.0,0.0621189391423813
+development,R2b core -ES (B=150),104.0,0.0621189391423813
+development,R2b core -ES (B=150),105.0,0.0621189391423813
+development,R2b core -ES (B=150),106.0,0.0621189391423813
+development,R2b core -ES (B=150),107.0,0.0621189391423813
+development,R2b core -ES (B=150),108.0,0.061548664587061444
+development,R2b core -ES (B=150),109.0,0.06068788797380206
+development,R2b core -ES (B=150),110.0,0.06068788797380206
+development,R2b core -ES (B=150),111.0,0.06068788797380206
+development,R2b core -ES (B=150),112.0,0.05870795054922424
+development,R2b core -ES (B=150),113.0,0.05870795054922424
+development,R2b core -ES (B=150),114.0,0.05870795054922424
+development,R2b core -ES (B=150),115.0,0.05870795054922424
+development,R2b core -ES (B=150),116.0,0.05870795054922424
+development,R2b core -ES (B=150),117.0,0.05870795054922424
+development,R2b core -ES (B=150),118.0,0.05870795054922424
+development,R2b core -ES (B=150),119.0,0.05870795054922424
+development,R2b core -ES (B=150),120.0,0.05870795054922424
+development,R2b core -ES (B=150),121.0,0.05870795054922424
+development,R2b core -ES (B=150),122.0,0.05870795054922424
+development,R2b core -ES (B=150),123.0,0.05870795054922424
+development,R2b core -ES (B=150),124.0,0.05870795054922424
+development,R2b core -ES (B=150),125.0,0.05870795054922424
+development,R2b core -ES (B=150),126.0,0.05870795054922424
+development,R2b core -ES (B=150),127.0,0.05870795054922424
+development,R2b core -ES (B=150),128.0,0.05870795054922424
+development,R2b core -ES (B=150),129.0,0.05870795054922424
+development,R2b core -ES (B=150),130.0,0.05677401869670793
+development,R2b core -ES (B=150),131.0,0.05677401869670793
+development,R2b core -ES (B=150),132.0,0.05677401869670793
+development,R2b core -ES (B=150),133.0,0.05677401869670793
+development,R2b core -ES (B=150),134.0,0.056220496755551935
+development,R2b core -ES (B=150),135.0,0.056220496755551935
+development,R2b core -ES (B=150),136.0,0.056220496755551935
+development,R2b core -ES (B=150),137.0,0.05600334346012553
+development,R2b core -ES (B=150),138.0,0.05504699056546078
+development,R2b core -ES (B=150),139.0,0.05504699056546078
+development,R2b core -ES (B=150),140.0,0.05504699056546078
+development,R2b core -ES (B=150),141.0,0.054002612099350575
+development,R2b core -ES (B=150),142.0,0.04848076047858678
+development,R2b core -ES (B=150),143.0,0.04848076047858678
+development,R2b core -ES (B=150),144.0,0.04848076047858678
+development,R2b core -ES (B=150),145.0,0.04848076047858678
+development,R2b core -ES (B=150),146.0,0.04848076047858678
+development,R2b core -ES (B=150),147.0,0.04848076047858678
+development,R2b core -ES (B=150),148.0,0.04848076047858678
+development,R2b core -ES (B=150),149.0,0.04848076047858678
+development,R2b core -ES (B=150),150.0,0.04743171783565288
+development,RS (B=150),1.0,0.9391590939722154
+development,RS (B=150),2.0,0.8611847674095046
+development,RS (B=150),3.0,0.7226937326824421
+development,RS (B=150),4.0,0.6667315802897956
+development,RS (B=150),5.0,0.6493608876972906
+development,RS (B=150),6.0,0.5232994066280751
+development,RS (B=150),7.0,0.4812760429362961
+development,RS (B=150),8.0,0.43961282848294225
+development,RS (B=150),9.0,0.3939129054008772
+development,RS (B=150),10.0,0.39279289988183264
+development,RS (B=150),11.0,0.38451772256192185
+development,RS (B=150),12.0,0.38451772256192185
+development,RS (B=150),13.0,0.34095821273769406
+development,RS (B=150),14.0,0.34095821273769406
+development,RS (B=150),15.0,0.32649867441494196
+development,RS (B=150),16.0,0.32649867441494196
+development,RS (B=150),17.0,0.32649867441494196
+development,RS (B=150),18.0,0.32649867441494196
+development,RS (B=150),19.0,0.32649867441494196
+development,RS (B=150),20.0,0.2936808106991112
+development,RS (B=150),21.0,0.2936808106991112
+development,RS (B=150),22.0,0.2936808106991112
+development,RS (B=150),23.0,0.2936808106991112
+development,RS (B=150),24.0,0.2936808106991112
+development,RS (B=150),25.0,0.2914121534866756
+development,RS (B=150),26.0,0.2914121534866756
+development,RS (B=150),27.0,0.2914121534866756
+development,RS (B=150),28.0,0.28069570601406324
+development,RS (B=150),29.0,0.28069570601406324
+development,RS (B=150),30.0,0.2703445962463188
+development,RS (B=150),31.0,0.2703445962463188
+development,RS (B=150),32.0,0.2563046479722003
+development,RS (B=150),33.0,0.2563046479722003
+development,RS (B=150),34.0,0.2563046479722003
+development,RS (B=150),35.0,0.23029789636122328
+development,RS (B=150),36.0,0.23029789636122328
+development,RS (B=150),37.0,0.23029789636122328
+development,RS (B=150),38.0,0.23029789636122328
+development,RS (B=150),39.0,0.23029789636122328
+development,RS (B=150),40.0,0.23029789636122328
+development,RS (B=150),41.0,0.23029789636122328
+development,RS (B=150),42.0,0.23029789636122328
+development,RS (B=150),43.0,0.23029789636122328
+development,RS (B=150),44.0,0.23029789636122328
+development,RS (B=150),45.0,0.23029789636122328
+development,RS (B=150),46.0,0.23029789636122328
+development,RS (B=150),47.0,0.23029789636122328
+development,RS (B=150),48.0,0.23029789636122328
+development,RS (B=150),49.0,0.23029789636122328
+development,RS (B=150),50.0,0.2144645945073374
+development,RS (B=150),51.0,0.2144645945073374
+development,RS (B=150),52.0,0.2144645945073374
+development,RS (B=150),53.0,0.2144645945073374
+development,RS (B=150),54.0,0.19810343544661405
+development,RS (B=150),55.0,0.19810343544661405
+development,RS (B=150),56.0,0.19810343544661405
+development,RS (B=150),57.0,0.19810343544661405
+development,RS (B=150),58.0,0.19810343544661405
+development,RS (B=150),59.0,0.19810343544661405
+development,RS (B=150),60.0,0.19810343544661405
+development,RS (B=150),61.0,0.19810343544661405
+development,RS (B=150),62.0,0.19810343544661405
+development,RS (B=150),63.0,0.19810343544661405
+development,RS (B=150),64.0,0.19810343544661405
+development,RS (B=150),65.0,0.19810343544661405
+development,RS (B=150),66.0,0.19810343544661405
+development,RS (B=150),67.0,0.1770210252815096
+development,RS (B=150),68.0,0.1770210252815096
+development,RS (B=150),69.0,0.1770210252815096
+development,RS (B=150),70.0,0.1770210252815096
+development,RS (B=150),71.0,0.1770210252815096
+development,RS (B=150),72.0,0.1770210252815096
+development,RS (B=150),73.0,0.15157399131374422
+development,RS (B=150),74.0,0.15157399131374422
+development,RS (B=150),75.0,0.14747248992196532
+development,RS (B=150),76.0,0.14747248992196532
+development,RS (B=150),77.0,0.1467178422962359
+development,RS (B=150),78.0,0.14347654546640873
+development,RS (B=150),79.0,0.14347654546640873
+development,RS (B=150),80.0,0.13981439817136798
+development,RS (B=150),81.0,0.13981439817136798
+development,RS (B=150),82.0,0.13981439817136798
+development,RS (B=150),83.0,0.13981439817136798
+development,RS (B=150),84.0,0.13981439817136798
+development,RS (B=150),85.0,0.13981439817136798
+development,RS (B=150),86.0,0.13981439817136798
+development,RS (B=150),87.0,0.13981439817136798
+development,RS (B=150),88.0,0.13981439817136798
+development,RS (B=150),89.0,0.13981439817136798
+development,RS (B=150),90.0,0.13981439817136798
+development,RS (B=150),91.0,0.13981439817136798
+development,RS (B=150),92.0,0.13981439817136798
+development,RS (B=150),93.0,0.13981439817136798
+development,RS (B=150),94.0,0.13981439817136798
+development,RS (B=150),95.0,0.13981439817136798
+development,RS (B=150),96.0,0.13981439817136798
+development,RS (B=150),97.0,0.13981439817136798
+development,RS (B=150),98.0,0.13981439817136798
+development,RS (B=150),99.0,0.13981439817136798
+development,RS (B=150),100.0,0.13981439817136798
+development,RS (B=150),101.0,0.13981439817136798
+development,RS (B=150),102.0,0.1359897856230439
+development,RS (B=150),103.0,0.1359897856230439
+development,RS (B=150),104.0,0.1359897856230439
+development,RS (B=150),105.0,0.1359897856230439
+development,RS (B=150),106.0,0.1359897856230439
+development,RS (B=150),107.0,0.1359897856230439
+development,RS (B=150),108.0,0.1359897856230439
+development,RS (B=150),109.0,0.12840195934727416
+development,RS (B=150),110.0,0.12840195934727416
+development,RS (B=150),111.0,0.12430021393771298
+development,RS (B=150),112.0,0.12430021393771298
+development,RS (B=150),113.0,0.1227609713077193
+development,RS (B=150),114.0,0.1227609713077193
+development,RS (B=150),115.0,0.1227609713077193
+development,RS (B=150),116.0,0.1227609713077193
+development,RS (B=150),117.0,0.1227609713077193
+development,RS (B=150),118.0,0.1227609713077193
+development,RS (B=150),119.0,0.1227609713077193
+development,RS (B=150),120.0,0.1227609713077193
+development,RS (B=150),121.0,0.1227609713077193
+development,RS (B=150),122.0,0.1227609713077193
+development,RS (B=150),123.0,0.1227609713077193
+development,RS (B=150),124.0,0.1227609713077193
+development,RS (B=150),125.0,0.1227609713077193
+development,RS (B=150),126.0,0.1227609713077193
+development,RS (B=150),127.0,0.1227609713077193
+development,RS (B=150),128.0,0.1227609713077193
+development,RS (B=150),129.0,0.1227609713077193
+development,RS (B=150),130.0,0.1227609713077193
+development,RS (B=150),131.0,0.1227609713077193
+development,RS (B=150),132.0,0.1227609713077193
+development,RS (B=150),133.0,0.1227609713077193
+development,RS (B=150),134.0,0.1227609713077193
+development,RS (B=150),135.0,0.1227609713077193
+development,RS (B=150),136.0,0.1227609713077193
+development,RS (B=150),137.0,0.1227609713077193
+development,RS (B=150),138.0,0.1227609713077193
+development,RS (B=150),139.0,0.1227609713077193
+development,RS (B=150),140.0,0.1227609713077193
+development,RS (B=150),141.0,0.1227609713077193
+development,RS (B=150),142.0,0.1227609713077193
+development,RS (B=150),143.0,0.1227609713077193
+development,RS (B=150),144.0,0.1227609713077193
+development,RS (B=150),145.0,0.1227609713077193
+development,RS (B=150),146.0,0.1227609713077193
+development,RS (B=150),147.0,0.12051149143629364
+development,RS (B=150),148.0,0.12051149143629364
+development,RS (B=150),149.0,0.12051149143629364
+development,RS (B=150),150.0,0.11626089378025986
+development,TPE (B=150),1.0,1.0
+development,TPE (B=150),2.0,1.0042320943168974
+development,TPE (B=150),3.0,0.9253422940282718
+development,TPE (B=150),4.0,0.7222174554771268
+development,TPE (B=150),5.0,0.6452391577716671
+development,TPE (B=150),6.0,0.5898589586022154
+development,TPE (B=150),7.0,0.4748362184389963
+development,TPE (B=150),8.0,0.40357497793372876
+development,TPE (B=150),9.0,0.3654165851131981
+development,TPE (B=150),10.0,0.305166560939653
+development,TPE (B=150),11.0,0.305166560939653
+development,TPE (B=150),12.0,0.2624883488489028
+development,TPE (B=150),13.0,0.2624883488489028
+development,TPE (B=150),14.0,0.2624883488489028
+development,TPE (B=150),15.0,0.2624883488489028
+development,TPE (B=150),16.0,0.25475203640798105
+development,TPE (B=150),17.0,0.2126293236528065
+development,TPE (B=150),18.0,0.2126293236528065
+development,TPE (B=150),19.0,0.2126293236528065
+development,TPE (B=150),20.0,0.2126293236528065
+development,TPE (B=150),21.0,0.2126293236528065
+development,TPE (B=150),22.0,0.21120866968790544
+development,TPE (B=150),23.0,0.21120866968790544
+development,TPE (B=150),24.0,0.21120866968790544
+development,TPE (B=150),25.0,0.21120866968790544
+development,TPE (B=150),26.0,0.21120866968790544
+development,TPE (B=150),27.0,0.21120866968790544
+development,TPE (B=150),28.0,0.21120866968790544
+development,TPE (B=150),29.0,0.21120866968790544
+development,TPE (B=150),30.0,0.21120866968790544
+development,TPE (B=150),31.0,0.21120866968790544
+development,TPE (B=150),32.0,0.21120866968790544
+development,TPE (B=150),33.0,0.19329103289126753
+development,TPE (B=150),34.0,0.19329103289126753
+development,TPE (B=150),35.0,0.19329103289126753
+development,TPE (B=150),36.0,0.19329103289126753
+development,TPE (B=150),37.0,0.19329103289126753
+development,TPE (B=150),38.0,0.19329103289126753
+development,TPE (B=150),39.0,0.19329103289126753
+development,TPE (B=150),40.0,0.19329103289126753
+development,TPE (B=150),41.0,0.19329103289126753
+development,TPE (B=150),42.0,0.19329103289126753
+development,TPE (B=150),43.0,0.19329103289126753
+development,TPE (B=150),44.0,0.19329103289126753
+development,TPE (B=150),45.0,0.19329103289126753
+development,TPE (B=150),46.0,0.19329103289126753
+development,TPE (B=150),47.0,0.19329103289126753
+development,TPE (B=150),48.0,0.19329103289126753
+development,TPE (B=150),49.0,0.19329103289126753
+development,TPE (B=150),50.0,0.19329103289126753
+development,TPE (B=150),51.0,0.19329103289126753
+development,TPE (B=150),52.0,0.18631755164316366
+development,TPE (B=150),53.0,0.17361151383837548
+development,TPE (B=150),54.0,0.17361151383837548
+development,TPE (B=150),55.0,0.17233032017106859
+development,TPE (B=150),56.0,0.17233032017106859
+development,TPE (B=150),57.0,0.17233032017106859
+development,TPE (B=150),58.0,0.17233032017106859
+development,TPE (B=150),59.0,0.17233032017106859
+development,TPE (B=150),60.0,0.17233032017106859
+development,TPE (B=150),61.0,0.17233032017106859
+development,TPE (B=150),62.0,0.17233032017106859
+development,TPE (B=150),63.0,0.17233032017106859
+development,TPE (B=150),64.0,0.14889937914068496
+development,TPE (B=150),65.0,0.14889937914068496
+development,TPE (B=150),66.0,0.14889937914068496
+development,TPE (B=150),67.0,0.14889937914068496
+development,TPE (B=150),68.0,0.14889937914068496
+development,TPE (B=150),69.0,0.14889937914068496
+development,TPE (B=150),70.0,0.14889937914068496
+development,TPE (B=150),71.0,0.14889937914068496
+development,TPE (B=150),72.0,0.14889937914068496
+development,TPE (B=150),73.0,0.14889937914068496
+development,TPE (B=150),74.0,0.14889937914068496
+development,TPE (B=150),75.0,0.14889937914068496
+development,TPE (B=150),76.0,0.14889937914068496
+development,TPE (B=150),77.0,0.14889937914068496
+development,TPE (B=150),78.0,0.14889937914068496
+development,TPE (B=150),79.0,0.14889937914068496
+development,TPE (B=150),80.0,0.14889937914068496
+development,TPE (B=150),81.0,0.14889937914068496
+development,TPE (B=150),82.0,0.14889937914068496
+development,TPE (B=150),83.0,0.1389609383299456
+development,TPE (B=150),84.0,0.1389609383299456
+development,TPE (B=150),85.0,0.1389609383299456
+development,TPE (B=150),86.0,0.1389609383299456
+development,TPE (B=150),87.0,0.1389609383299456
+development,TPE (B=150),88.0,0.1389609383299456
+development,TPE (B=150),89.0,0.1389609383299456
+development,TPE (B=150),90.0,0.1389609383299456
+development,TPE (B=150),91.0,0.1389609383299456
+development,TPE (B=150),92.0,0.1389609383299456
+development,TPE (B=150),93.0,0.1389609383299456
+development,TPE (B=150),94.0,0.1389609383299456
+development,TPE (B=150),95.0,0.1389609383299456
+development,TPE (B=150),96.0,0.1389609383299456
+development,TPE (B=150),97.0,0.1389609383299456
+development,TPE (B=150),98.0,0.1389609383299456
+development,TPE (B=150),99.0,0.1389609383299456
+development,TPE (B=150),100.0,0.1389609383299456
+development,TPE (B=150),101.0,0.13822678359452475
+development,TPE (B=150),102.0,0.13822678359452475
+development,TPE (B=150),103.0,0.13822678359452475
+development,TPE (B=150),104.0,0.13822678359452475
+development,TPE (B=150),105.0,0.1345845346392462
+development,TPE (B=150),106.0,0.1345845346392462
+development,TPE (B=150),107.0,0.13198524656371585
+development,TPE (B=150),108.0,0.13198524656371585
+development,TPE (B=150),109.0,0.13198524656371585
+development,TPE (B=150),110.0,0.13198524656371585
+development,TPE (B=150),111.0,0.1281591673277188
+development,TPE (B=150),112.0,0.1281591673277188
+development,TPE (B=150),113.0,0.1281591673277188
+development,TPE (B=150),114.0,0.1281591673277188
+development,TPE (B=150),115.0,0.1281591673277188
+development,TPE (B=150),116.0,0.1281591673277188
+development,TPE (B=150),117.0,0.1281591673277188
+development,TPE (B=150),118.0,0.1281591673277188
+development,TPE (B=150),119.0,0.1281591673277188
+development,TPE (B=150),120.0,0.1281591673277188
+development,TPE (B=150),121.0,0.1281591673277188
+development,TPE (B=150),122.0,0.1281591673277188
+development,TPE (B=150),123.0,0.1281591673277188
+development,TPE (B=150),124.0,0.1281591673277188
+development,TPE (B=150),125.0,0.1281591673277188
+development,TPE (B=150),126.0,0.1281591673277188
+development,TPE (B=150),127.0,0.1281591673277188
+development,TPE (B=150),128.0,0.1281591673277188
+development,TPE (B=150),129.0,0.1281591673277188
+development,TPE (B=150),130.0,0.1281591673277188
+development,TPE (B=150),131.0,0.1281591673277188
+development,TPE (B=150),132.0,0.1281591673277188
+development,TPE (B=150),133.0,0.1281591673277188
+development,TPE (B=150),134.0,0.1281591673277188
+development,TPE (B=150),135.0,0.1281591673277188
+development,TPE (B=150),136.0,0.1281591673277188
+development,TPE (B=150),137.0,0.1281591673277188
+development,TPE (B=150),138.0,0.1281591673277188
+development,TPE (B=150),139.0,0.1281591673277188
+development,TPE (B=150),140.0,0.1281591673277188
+development,TPE (B=150),141.0,0.12336627065886727
+development,TPE (B=150),142.0,0.12336627065886727
+development,TPE (B=150),143.0,0.12336627065886727
+development,TPE (B=150),144.0,0.12336627065886727
+development,TPE (B=150),145.0,0.12336627065886727
+development,TPE (B=150),146.0,0.12336627065886727
+development,TPE (B=150),147.0,0.12336627065886727
+development,TPE (B=150),148.0,0.12336627065886727
+development,TPE (B=150),149.0,0.12336627065886727
+development,TPE (B=150),150.0,0.12336627065886727
+fresh,DEHB (B=150),1.0,1.0
+fresh,DEHB (B=150),2.0,1.0
+fresh,DEHB (B=150),3.0,1.0
+fresh,DEHB (B=150),4.0,0.8981811646367213
+fresh,DEHB (B=150),5.0,0.5529025874241654
+fresh,DEHB (B=150),6.0,0.5529025874241654
+fresh,DEHB (B=150),7.0,0.5217376112782358
+fresh,DEHB (B=150),8.0,0.3915594804566238
+fresh,DEHB (B=150),9.0,0.3915594804566238
+fresh,DEHB (B=150),10.0,0.36019762204214945
+fresh,DEHB (B=150),11.0,0.33243166474866725
+fresh,DEHB (B=150),12.0,0.3055038842390406
+fresh,DEHB (B=150),13.0,0.3055038842390406
+fresh,DEHB (B=150),14.0,0.2959123694546827
+fresh,DEHB (B=150),15.0,0.2928677448237955
+fresh,DEHB (B=150),16.0,0.2928677448237955
+fresh,DEHB (B=150),17.0,0.2928677448237955
+fresh,DEHB (B=150),18.0,0.2928677448237955
+fresh,DEHB (B=150),19.0,0.2928677448237955
+fresh,DEHB (B=150),20.0,0.2928677448237955
+fresh,DEHB (B=150),21.0,0.2928677448237955
+fresh,DEHB (B=150),22.0,0.2928677448237955
+fresh,DEHB (B=150),23.0,0.2928677448237955
+fresh,DEHB (B=150),24.0,0.2928677448237955
+fresh,DEHB (B=150),25.0,0.28817198145951617
+fresh,DEHB (B=150),26.0,0.28817198145951617
+fresh,DEHB (B=150),27.0,0.28817198145951617
+fresh,DEHB (B=150),28.0,0.28817198145951617
+fresh,DEHB (B=150),29.0,0.28817198145951617
+fresh,DEHB (B=150),30.0,0.2856693168334693
+fresh,DEHB (B=150),31.0,0.2856693168334693
+fresh,DEHB (B=150),32.0,0.2856693168334693
+fresh,DEHB (B=150),33.0,0.2856693168334693
+fresh,DEHB (B=150),34.0,0.28042052485519237
+fresh,DEHB (B=150),35.0,0.28042052485519237
+fresh,DEHB (B=150),36.0,0.28042052485519237
+fresh,DEHB (B=150),37.0,0.28042052485519237
+fresh,DEHB (B=150),38.0,0.28042052485519237
+fresh,DEHB (B=150),39.0,0.28042052485519237
+fresh,DEHB (B=150),40.0,0.27977230979844925
+fresh,DEHB (B=150),41.0,0.27977230979844925
+fresh,DEHB (B=150),42.0,0.27977230979844925
+fresh,DEHB (B=150),43.0,0.27977230979844925
+fresh,DEHB (B=150),44.0,0.1865986372685797
+fresh,DEHB (B=150),45.0,0.18512617897499878
+fresh,DEHB (B=150),46.0,0.18512617897499878
+fresh,DEHB (B=150),47.0,0.18512617897499878
+fresh,DEHB (B=150),48.0,0.18512617897499878
+fresh,DEHB (B=150),49.0,0.18512617897499878
+fresh,DEHB (B=150),50.0,0.18512617897499878
+fresh,DEHB (B=150),51.0,0.18512617897499878
+fresh,DEHB (B=150),52.0,0.18512617897499878
+fresh,DEHB (B=150),53.0,0.18512617897499878
+fresh,DEHB (B=150),54.0,0.18512617897499878
+fresh,DEHB (B=150),55.0,0.18512617897499878
+fresh,DEHB (B=150),56.0,0.18512617897499878
+fresh,DEHB (B=150),57.0,0.18512617897499878
+fresh,DEHB (B=150),58.0,0.18463205557444873
+fresh,DEHB (B=150),59.0,0.17441617104887333
+fresh,DEHB (B=150),60.0,0.17441617104887333
+fresh,DEHB (B=150),61.0,0.17441617104887333
+fresh,DEHB (B=150),62.0,0.17441617104887333
+fresh,DEHB (B=150),63.0,0.17441617104887333
+fresh,DEHB (B=150),64.0,0.17441617104887333
+fresh,DEHB (B=150),65.0,0.17441617104887333
+fresh,DEHB (B=150),66.0,0.17441617104887333
+fresh,DEHB (B=150),67.0,0.17441617104887333
+fresh,DEHB (B=150),68.0,0.1608035430157642
+fresh,DEHB (B=150),69.0,0.1608035430157642
+fresh,DEHB (B=150),70.0,0.1608035430157642
+fresh,DEHB (B=150),71.0,0.13318179836074034
+fresh,DEHB (B=150),72.0,0.13318179836074034
+fresh,DEHB (B=150),73.0,0.13318179836074034
+fresh,DEHB (B=150),74.0,0.1221859714643715
+fresh,DEHB (B=150),75.0,0.1221859714643715
+fresh,DEHB (B=150),76.0,0.1221859714643715
+fresh,DEHB (B=150),77.0,0.1221859714643715
+fresh,DEHB (B=150),78.0,0.1221859714643715
+fresh,DEHB (B=150),79.0,0.1221859714643715
+fresh,DEHB (B=150),80.0,0.1221859714643715
+fresh,DEHB (B=150),81.0,0.1221859714643715
+fresh,DEHB (B=150),82.0,0.1221859714643715
+fresh,DEHB (B=150),83.0,0.1221859714643715
+fresh,DEHB (B=150),84.0,0.1221859714643715
+fresh,DEHB (B=150),85.0,0.1221859714643715
+fresh,DEHB (B=150),86.0,0.1221859714643715
+fresh,DEHB (B=150),87.0,0.1221859714643715
+fresh,DEHB (B=150),88.0,0.1221859714643715
+fresh,DEHB (B=150),89.0,0.11802410289950326
+fresh,DEHB (B=150),90.0,0.11802410289950326
+fresh,DEHB (B=150),91.0,0.11800306132874458
+fresh,DEHB (B=150),92.0,0.11800306132874458
+fresh,DEHB (B=150),93.0,0.11800306132874458
+fresh,DEHB (B=150),94.0,0.0957929919087264
+fresh,DEHB (B=150),95.0,0.0957929919087264
+fresh,DEHB (B=150),96.0,0.0957929919087264
+fresh,DEHB (B=150),97.0,0.0957929919087264
+fresh,DEHB (B=150),98.0,0.09037278403294499
+fresh,DEHB (B=150),99.0,0.09037278403294499
+fresh,DEHB (B=150),100.0,0.09037278403294499
+fresh,DEHB (B=150),101.0,0.09037278403294499
+fresh,DEHB (B=150),102.0,0.09037278403294499
+fresh,DEHB (B=150),103.0,0.08657558963186657
+fresh,DEHB (B=150),104.0,0.0816240711809413
+fresh,DEHB (B=150),105.0,0.07768119241887533
+fresh,DEHB (B=150),106.0,0.07768119241887533
+fresh,DEHB (B=150),107.0,0.07768119241887533
+fresh,DEHB (B=150),108.0,0.07768119241887533
+fresh,DEHB (B=150),109.0,0.07768119241887533
+fresh,DEHB (B=150),110.0,0.07768119241887533
+fresh,DEHB (B=150),111.0,0.07768119241887533
+fresh,DEHB (B=150),112.0,0.07768119241887533
+fresh,DEHB (B=150),113.0,0.07768119241887533
+fresh,DEHB (B=150),114.0,0.07768119241887533
+fresh,DEHB (B=150),115.0,0.07671854019460085
+fresh,DEHB (B=150),116.0,0.07671854019460085
+fresh,DEHB (B=150),117.0,0.07671854019460085
+fresh,DEHB (B=150),118.0,0.07671854019460085
+fresh,DEHB (B=150),119.0,0.07671854019460085
+fresh,DEHB (B=150),120.0,0.07671854019460085
+fresh,DEHB (B=150),121.0,0.07671854019460085
+fresh,DEHB (B=150),122.0,0.07671854019460085
+fresh,DEHB (B=150),123.0,0.07671854019460085
+fresh,DEHB (B=150),124.0,0.07671854019460085
+fresh,DEHB (B=150),125.0,0.07671854019460085
+fresh,DEHB (B=150),126.0,0.07671854019460085
+fresh,DEHB (B=150),127.0,0.07671854019460085
+fresh,DEHB (B=150),128.0,0.07671854019460085
+fresh,DEHB (B=150),129.0,0.07671854019460085
+fresh,DEHB (B=150),130.0,0.07671854019460085
+fresh,DEHB (B=150),131.0,0.07116577630620022
+fresh,DEHB (B=150),132.0,0.07116577630620022
+fresh,DEHB (B=150),133.0,0.07116577630620022
+fresh,DEHB (B=150),134.0,0.07116577630620022
+fresh,DEHB (B=150),135.0,0.06693029689227814
+fresh,DEHB (B=150),136.0,0.06693029689227814
+fresh,DEHB (B=150),137.0,0.06693029689227814
+fresh,DEHB (B=150),138.0,0.06693029689227814
+fresh,DEHB (B=150),139.0,0.06693029689227814
+fresh,DEHB (B=150),140.0,0.06693029689227814
+fresh,DEHB (B=150),141.0,0.06693029689227814
+fresh,DEHB (B=150),142.0,0.06693029689227814
+fresh,DEHB (B=150),143.0,0.06693029689227814
+fresh,DEHB (B=150),144.0,0.06693029689227814
+fresh,DEHB (B=150),145.0,0.06692923926513597
+fresh,DEHB (B=150),146.0,0.06692923926513597
+fresh,DEHB (B=150),147.0,0.0655031348274161
+fresh,DEHB (B=150),148.0,0.0655031348274161
+fresh,DEHB (B=150),149.0,0.0655031348274161
+fresh,DEHB (B=150),150.0,0.0655031348274161
+fresh,E4 swarm of small ES (B=150),1.0,1.0
+fresh,E4 swarm of small ES (B=150),2.0,1.0
+fresh,E4 swarm of small ES (B=150),3.0,1.0
+fresh,E4 swarm of small ES (B=150),4.0,1.0
+fresh,E4 swarm of small ES (B=150),5.0,0.6889879165195796
+fresh,E4 swarm of small ES (B=150),6.0,0.6889879165195796
+fresh,E4 swarm of small ES (B=150),7.0,0.6889879165195796
+fresh,E4 swarm of small ES (B=150),8.0,0.6889879165195796
+fresh,E4 swarm of small ES (B=150),9.0,0.48442016166680013
+fresh,E4 swarm of small ES (B=150),10.0,0.48442016166680013
+fresh,E4 swarm of small ES (B=150),11.0,0.48442016166680013
+fresh,E4 swarm of small ES (B=150),12.0,0.48442016166680013
+fresh,E4 swarm of small ES (B=150),13.0,0.4291898533790319
+fresh,E4 swarm of small ES (B=150),14.0,0.370691137702417
+fresh,E4 swarm of small ES (B=150),15.0,0.370691137702417
+fresh,E4 swarm of small ES (B=150),16.0,0.370691137702417
+fresh,E4 swarm of small ES (B=150),17.0,0.370691137702417
+fresh,E4 swarm of small ES (B=150),18.0,0.36688072419454815
+fresh,E4 swarm of small ES (B=150),19.0,0.36688072419454815
+fresh,E4 swarm of small ES (B=150),20.0,0.36688072419454815
+fresh,E4 swarm of small ES (B=150),21.0,0.36688072419454815
+fresh,E4 swarm of small ES (B=150),22.0,0.21330116910871433
+fresh,E4 swarm of small ES (B=150),23.0,0.21330116910871433
+fresh,E4 swarm of small ES (B=150),24.0,0.20721319903529722
+fresh,E4 swarm of small ES (B=150),25.0,0.20721319903529722
+fresh,E4 swarm of small ES (B=150),26.0,0.20721319903529722
+fresh,E4 swarm of small ES (B=150),27.0,0.18255132559527326
+fresh,E4 swarm of small ES (B=150),28.0,0.15962990136918015
+fresh,E4 swarm of small ES (B=150),29.0,0.15962990136918015
+fresh,E4 swarm of small ES (B=150),30.0,0.15962990136918015
+fresh,E4 swarm of small ES (B=150),31.0,0.13325372221295861
+fresh,E4 swarm of small ES (B=150),32.0,0.13325372221295861
+fresh,E4 swarm of small ES (B=150),33.0,0.13325372221295861
+fresh,E4 swarm of small ES (B=150),34.0,0.12799932481083187
+fresh,E4 swarm of small ES (B=150),35.0,0.1224796745215928
+fresh,E4 swarm of small ES (B=150),36.0,0.1224796745215928
+fresh,E4 swarm of small ES (B=150),37.0,0.1224796745215928
+fresh,E4 swarm of small ES (B=150),38.0,0.1224796745215928
+fresh,E4 swarm of small ES (B=150),39.0,0.11374582373067284
+fresh,E4 swarm of small ES (B=150),40.0,0.11374582373067284
+fresh,E4 swarm of small ES (B=150),41.0,0.11374582373067284
+fresh,E4 swarm of small ES (B=150),42.0,0.11374582373067284
+fresh,E4 swarm of small ES (B=150),43.0,0.11374582373067284
+fresh,E4 swarm of small ES (B=150),44.0,0.10848730158268938
+fresh,E4 swarm of small ES (B=150),45.0,0.10848730158268938
+fresh,E4 swarm of small ES (B=150),46.0,0.10848730158268938
+fresh,E4 swarm of small ES (B=150),47.0,0.10848730158268938
+fresh,E4 swarm of small ES (B=150),48.0,0.10718040247813806
+fresh,E4 swarm of small ES (B=150),49.0,0.10718040247813806
+fresh,E4 swarm of small ES (B=150),50.0,0.10718040247813806
+fresh,E4 swarm of small ES (B=150),51.0,0.10718040247813806
+fresh,E4 swarm of small ES (B=150),52.0,0.10386236971090815
+fresh,E4 swarm of small ES (B=150),53.0,0.10386236971090815
+fresh,E4 swarm of small ES (B=150),54.0,0.08784957749910596
+fresh,E4 swarm of small ES (B=150),55.0,0.08784957749910596
+fresh,E4 swarm of small ES (B=150),56.0,0.08784957749910596
+fresh,E4 swarm of small ES (B=150),57.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),58.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),59.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),60.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),61.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),62.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),63.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),64.0,0.06889139946069106
+fresh,E4 swarm of small ES (B=150),65.0,0.06872945047301399
+fresh,E4 swarm of small ES (B=150),66.0,0.06872945047301399
+fresh,E4 swarm of small ES (B=150),67.0,0.06872945047301399
+fresh,E4 swarm of small ES (B=150),68.0,0.06872945047301399
+fresh,E4 swarm of small ES (B=150),69.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),70.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),71.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),72.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),73.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),74.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),75.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),76.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),77.0,0.06070533911249108
+fresh,E4 swarm of small ES (B=150),78.0,0.060061492186503786
+fresh,E4 swarm of small ES (B=150),79.0,0.060061492186503786
+fresh,E4 swarm of small ES (B=150),80.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),81.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),82.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),83.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),84.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),85.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),86.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),87.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),88.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),89.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),90.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),91.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),92.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),93.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),94.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),95.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),96.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),97.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),98.0,0.053792539339749895
+fresh,E4 swarm of small ES (B=150),99.0,0.050237818039057566
+fresh,E4 swarm of small ES (B=150),100.0,0.050237818039057566
+fresh,E4 swarm of small ES (B=150),101.0,0.050237818039057566
+fresh,E4 swarm of small ES (B=150),102.0,0.050237818039057566
+fresh,E4 swarm of small ES (B=150),103.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),104.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),105.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),106.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),107.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),108.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),109.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),110.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),111.0,0.048493685119861046
+fresh,E4 swarm of small ES (B=150),112.0,0.04532672640708753
+fresh,E4 swarm of small ES (B=150),113.0,0.04532672640708753
+fresh,E4 swarm of small ES (B=150),114.0,0.04532672640708753
+fresh,E4 swarm of small ES (B=150),115.0,0.04532672640708753
+fresh,E4 swarm of small ES (B=150),116.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),117.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),118.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),119.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),120.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),121.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),122.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),123.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),124.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),125.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),126.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),127.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),128.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),129.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),130.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),131.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),132.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),133.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),134.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),135.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),136.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),137.0,0.04231250458691603
+fresh,E4 swarm of small ES (B=150),138.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),139.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),140.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),141.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),142.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),143.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),144.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),145.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),146.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),147.0,0.04186860294223077
+fresh,E4 swarm of small ES (B=150),148.0,0.03149243458153041
+fresh,E4 swarm of small ES (B=150),149.0,0.03149243458153041
+fresh,E4 swarm of small ES (B=150),150.0,0.03149243458153041
+fresh,HB (B=150),1.0,1.0
+fresh,HB (B=150),2.0,1.0
+fresh,HB (B=150),3.0,1.0
+fresh,HB (B=150),4.0,0.8950971240466428
+fresh,HB (B=150),5.0,0.6933990653867694
+fresh,HB (B=150),6.0,0.6933990653867694
+fresh,HB (B=150),7.0,0.6933990653867694
+fresh,HB (B=150),8.0,0.49601416154168887
+fresh,HB (B=150),9.0,0.49601416154168887
+fresh,HB (B=150),10.0,0.49601416154168887
+fresh,HB (B=150),11.0,0.33556154419970996
+fresh,HB (B=150),12.0,0.33556154419970996
+fresh,HB (B=150),13.0,0.32436134127427796
+fresh,HB (B=150),14.0,0.32436134127427796
+fresh,HB (B=150),15.0,0.31779062113172785
+fresh,HB (B=150),16.0,0.31779062113172785
+fresh,HB (B=150),17.0,0.31779062113172785
+fresh,HB (B=150),18.0,0.31779062113172785
+fresh,HB (B=150),19.0,0.31779062113172785
+fresh,HB (B=150),20.0,0.24766063452551818
+fresh,HB (B=150),21.0,0.24766063452551818
+fresh,HB (B=150),22.0,0.24766063452551818
+fresh,HB (B=150),23.0,0.24766063452551818
+fresh,HB (B=150),24.0,0.21200939849782854
+fresh,HB (B=150),25.0,0.21200939849782854
+fresh,HB (B=150),26.0,0.21200939849782854
+fresh,HB (B=150),27.0,0.19967873517946777
+fresh,HB (B=150),28.0,0.19967873517946777
+fresh,HB (B=150),29.0,0.19629316493652837
+fresh,HB (B=150),30.0,0.19629316493652837
+fresh,HB (B=150),31.0,0.19629316493652837
+fresh,HB (B=150),32.0,0.19629316493652837
+fresh,HB (B=150),33.0,0.19629316493652837
+fresh,HB (B=150),34.0,0.19629316493652837
+fresh,HB (B=150),35.0,0.19629316493652837
+fresh,HB (B=150),36.0,0.1806657282894354
+fresh,HB (B=150),37.0,0.1806657282894354
+fresh,HB (B=150),38.0,0.1806657282894354
+fresh,HB (B=150),39.0,0.1806657282894354
+fresh,HB (B=150),40.0,0.1806657282894354
+fresh,HB (B=150),41.0,0.1806657282894354
+fresh,HB (B=150),42.0,0.1806657282894354
+fresh,HB (B=150),43.0,0.1806657282894354
+fresh,HB (B=150),44.0,0.1806657282894354
+fresh,HB (B=150),45.0,0.1806657282894354
+fresh,HB (B=150),46.0,0.17119235045679337
+fresh,HB (B=150),47.0,0.17119235045679337
+fresh,HB (B=150),48.0,0.17119235045679337
+fresh,HB (B=150),49.0,0.17119235045679337
+fresh,HB (B=150),50.0,0.17119235045679337
+fresh,HB (B=150),51.0,0.15855306651918324
+fresh,HB (B=150),52.0,0.15855306651918324
+fresh,HB (B=150),53.0,0.15855306651918324
+fresh,HB (B=150),54.0,0.15855306651918324
+fresh,HB (B=150),55.0,0.1585212319422226
+fresh,HB (B=150),56.0,0.1585212319422226
+fresh,HB (B=150),57.0,0.1585212319422226
+fresh,HB (B=150),58.0,0.15142280464103464
+fresh,HB (B=150),59.0,0.15142280464103464
+fresh,HB (B=150),60.0,0.15142280464103464
+fresh,HB (B=150),61.0,0.15142280464103464
+fresh,HB (B=150),62.0,0.15142280464103464
+fresh,HB (B=150),63.0,0.15142280464103464
+fresh,HB (B=150),64.0,0.15142280464103464
+fresh,HB (B=150),65.0,0.15142280464103464
+fresh,HB (B=150),66.0,0.15142280464103464
+fresh,HB (B=150),67.0,0.15142280464103464
+fresh,HB (B=150),68.0,0.15142280464103464
+fresh,HB (B=150),69.0,0.15142280464103464
+fresh,HB (B=150),70.0,0.15142280464103464
+fresh,HB (B=150),71.0,0.12649622511720354
+fresh,HB (B=150),72.0,0.12649622511720354
+fresh,HB (B=150),73.0,0.12649622511720354
+fresh,HB (B=150),74.0,0.12528175187051488
+fresh,HB (B=150),75.0,0.12528175187051488
+fresh,HB (B=150),76.0,0.12528175187051488
+fresh,HB (B=150),77.0,0.12528175187051488
+fresh,HB (B=150),78.0,0.12528175187051488
+fresh,HB (B=150),79.0,0.12528175187051488
+fresh,HB (B=150),80.0,0.12528175187051488
+fresh,HB (B=150),81.0,0.12528175187051488
+fresh,HB (B=150),82.0,0.12528175187051488
+fresh,HB (B=150),83.0,0.12528175187051488
+fresh,HB (B=150),84.0,0.12528175187051488
+fresh,HB (B=150),85.0,0.12528175187051488
+fresh,HB (B=150),86.0,0.12528175187051488
+fresh,HB (B=150),87.0,0.12528175187051488
+fresh,HB (B=150),88.0,0.12528175187051488
+fresh,HB (B=150),89.0,0.12528175187051488
+fresh,HB (B=150),90.0,0.12528175187051488
+fresh,HB (B=150),91.0,0.12528175187051488
+fresh,HB (B=150),92.0,0.12528175187051488
+fresh,HB (B=150),93.0,0.12528175187051488
+fresh,HB (B=150),94.0,0.12528175187051488
+fresh,HB (B=150),95.0,0.12528175187051488
+fresh,HB (B=150),96.0,0.12528175187051488
+fresh,HB (B=150),97.0,0.12528175187051488
+fresh,HB (B=150),98.0,0.12528175187051488
+fresh,HB (B=150),99.0,0.12528175187051488
+fresh,HB (B=150),100.0,0.12528175187051488
+fresh,HB (B=150),101.0,0.12528175187051488
+fresh,HB (B=150),102.0,0.11310550211482753
+fresh,HB (B=150),103.0,0.11310550211482753
+fresh,HB (B=150),104.0,0.11310550211482753
+fresh,HB (B=150),105.0,0.11310550211482753
+fresh,HB (B=150),106.0,0.11310550211482753
+fresh,HB (B=150),107.0,0.10925965253986575
+fresh,HB (B=150),108.0,0.10925965253986575
+fresh,HB (B=150),109.0,0.10925965253986575
+fresh,HB (B=150),110.0,0.10543051347374244
+fresh,HB (B=150),111.0,0.10543051347374244
+fresh,HB (B=150),112.0,0.10543051347374244
+fresh,HB (B=150),113.0,0.10543051347374244
+fresh,HB (B=150),114.0,0.10543051347374244
+fresh,HB (B=150),115.0,0.10543051347374244
+fresh,HB (B=150),116.0,0.10543051347374244
+fresh,HB (B=150),117.0,0.10543051347374244
+fresh,HB (B=150),118.0,0.10543051347374244
+fresh,HB (B=150),119.0,0.10543051347374244
+fresh,HB (B=150),120.0,0.10543051347374244
+fresh,HB (B=150),121.0,0.10543051347374244
+fresh,HB (B=150),122.0,0.10543051347374244
+fresh,HB (B=150),123.0,0.10543051347374244
+fresh,HB (B=150),124.0,0.10543051347374244
+fresh,HB (B=150),125.0,0.10543051347374244
+fresh,HB (B=150),126.0,0.10543051347374244
+fresh,HB (B=150),127.0,0.10543051347374244
+fresh,HB (B=150),128.0,0.10543051347374244
+fresh,HB (B=150),129.0,0.10543051347374244
+fresh,HB (B=150),130.0,0.10543051347374244
+fresh,HB (B=150),131.0,0.10543051347374244
+fresh,HB (B=150),132.0,0.10543051347374244
+fresh,HB (B=150),133.0,0.10417934056524261
+fresh,HB (B=150),134.0,0.10417934056524261
+fresh,HB (B=150),135.0,0.10417934056524261
+fresh,HB (B=150),136.0,0.10417934056524261
+fresh,HB (B=150),137.0,0.10417934056524261
+fresh,HB (B=150),138.0,0.10417934056524261
+fresh,HB (B=150),139.0,0.10417934056524261
+fresh,HB (B=150),140.0,0.10417934056524261
+fresh,HB (B=150),141.0,0.10417934056524261
+fresh,HB (B=150),142.0,0.10417934056524261
+fresh,HB (B=150),143.0,0.10417934056524261
+fresh,HB (B=150),144.0,0.10417934056524261
+fresh,HB (B=150),145.0,0.10417934056524261
+fresh,HB (B=150),146.0,0.10417934056524261
+fresh,HB (B=150),147.0,0.10417934056524261
+fresh,HB (B=150),148.0,0.10417934056524261
+fresh,HB (B=150),149.0,0.10417934056524261
+fresh,HB (B=150),150.0,0.10417934056524261
+fresh,R2b core (B=150),1.0,1.0
+fresh,R2b core (B=150),2.0,1.0
+fresh,R2b core (B=150),3.0,1.0
+fresh,R2b core (B=150),4.0,1.0
+fresh,R2b core (B=150),5.0,0.6046923954916295
+fresh,R2b core (B=150),6.0,0.6046923954916295
+fresh,R2b core (B=150),7.0,0.6046923954916295
+fresh,R2b core (B=150),8.0,0.6046923954916295
+fresh,R2b core (B=150),9.0,0.43614687643489813
+fresh,R2b core (B=150),10.0,0.43614687643489813
+fresh,R2b core (B=150),11.0,0.43614687643489813
+fresh,R2b core (B=150),12.0,0.43614687643489813
+fresh,R2b core (B=150),13.0,0.3508850479915988
+fresh,R2b core (B=150),14.0,0.3329364250535045
+fresh,R2b core (B=150),15.0,0.3329364250535045
+fresh,R2b core (B=150),16.0,0.3329364250535045
+fresh,R2b core (B=150),17.0,0.297801996969263
+fresh,R2b core (B=150),18.0,0.297801996969263
+fresh,R2b core (B=150),19.0,0.297801996969263
+fresh,R2b core (B=150),20.0,0.297801996969263
+fresh,R2b core (B=150),21.0,0.23232119387885744
+fresh,R2b core (B=150),22.0,0.18065605194055884
+fresh,R2b core (B=150),23.0,0.18065605194055884
+fresh,R2b core (B=150),24.0,0.18065605194055884
+fresh,R2b core (B=150),25.0,0.18065605194055884
+fresh,R2b core (B=150),26.0,0.16960147489166866
+fresh,R2b core (B=150),27.0,0.16960147489166866
+fresh,R2b core (B=150),28.0,0.16960147489166866
+fresh,R2b core (B=150),29.0,0.14957633688105573
+fresh,R2b core (B=150),30.0,0.14826258792002167
+fresh,R2b core (B=150),31.0,0.14826258792002167
+fresh,R2b core (B=150),32.0,0.14826258792002167
+fresh,R2b core (B=150),33.0,0.14826258792002167
+fresh,R2b core (B=150),34.0,0.12085988197423991
+fresh,R2b core (B=150),35.0,0.12085988197423991
+fresh,R2b core (B=150),36.0,0.12085988197423991
+fresh,R2b core (B=150),37.0,0.12085988197423991
+fresh,R2b core (B=150),38.0,0.12085988197423991
+fresh,R2b core (B=150),39.0,0.12085988197423991
+fresh,R2b core (B=150),40.0,0.12085988197423991
+fresh,R2b core (B=150),41.0,0.12085988197423991
+fresh,R2b core (B=150),42.0,0.12085988197423991
+fresh,R2b core (B=150),43.0,0.10047595336625506
+fresh,R2b core (B=150),44.0,0.10047595336625506
+fresh,R2b core (B=150),45.0,0.10047595336625506
+fresh,R2b core (B=150),46.0,0.10047595336625506
+fresh,R2b core (B=150),47.0,0.08841868666399452
+fresh,R2b core (B=150),48.0,0.08841868666399452
+fresh,R2b core (B=150),49.0,0.08841868666399452
+fresh,R2b core (B=150),50.0,0.08087761867131085
+fresh,R2b core (B=150),51.0,0.07842729697889378
+fresh,R2b core (B=150),52.0,0.07842729697889378
+fresh,R2b core (B=150),53.0,0.07842729697889378
+fresh,R2b core (B=150),54.0,0.07842729697889378
+fresh,R2b core (B=150),55.0,0.07317656399962744
+fresh,R2b core (B=150),56.0,0.07317656399962744
+fresh,R2b core (B=150),57.0,0.07317656399962744
+fresh,R2b core (B=150),58.0,0.07317656399962744
+fresh,R2b core (B=150),59.0,0.07317656399962744
+fresh,R2b core (B=150),60.0,0.07317656399962744
+fresh,R2b core (B=150),61.0,0.07317656399962744
+fresh,R2b core (B=150),62.0,0.07050937226705328
+fresh,R2b core (B=150),63.0,0.07050937226705328
+fresh,R2b core (B=150),64.0,0.061342187724370986
+fresh,R2b core (B=150),65.0,0.061342187724370986
+fresh,R2b core (B=150),66.0,0.061342187724370986
+fresh,R2b core (B=150),67.0,0.05192505061803029
+fresh,R2b core (B=150),68.0,0.05192505061803029
+fresh,R2b core (B=150),69.0,0.05192505061803029
+fresh,R2b core (B=150),70.0,0.05192505061803029
+fresh,R2b core (B=150),71.0,0.05192505061803029
+fresh,R2b core (B=150),72.0,0.05064066588983447
+fresh,R2b core (B=150),73.0,0.05064066588983447
+fresh,R2b core (B=150),74.0,0.05064066588983447
+fresh,R2b core (B=150),75.0,0.05064066588983447
+fresh,R2b core (B=150),76.0,0.048502778385826256
+fresh,R2b core (B=150),77.0,0.048502778385826256
+fresh,R2b core (B=150),78.0,0.048502778385826256
+fresh,R2b core (B=150),79.0,0.048502778385826256
+fresh,R2b core (B=150),80.0,0.048502778385826256
+fresh,R2b core (B=150),81.0,0.048502778385826256
+fresh,R2b core (B=150),82.0,0.048502778385826256
+fresh,R2b core (B=150),83.0,0.048502778385826256
+fresh,R2b core (B=150),84.0,0.04739110649730284
+fresh,R2b core (B=150),85.0,0.04739110649730284
+fresh,R2b core (B=150),86.0,0.04739110649730284
+fresh,R2b core (B=150),87.0,0.044312144690159636
+fresh,R2b core (B=150),88.0,0.044312144690159636
+fresh,R2b core (B=150),89.0,0.04278588296213226
+fresh,R2b core (B=150),90.0,0.04278588296213226
+fresh,R2b core (B=150),91.0,0.04278588296213226
+fresh,R2b core (B=150),92.0,0.04141270713916605
+fresh,R2b core (B=150),93.0,0.04141270713916605
+fresh,R2b core (B=150),94.0,0.04141270713916605
+fresh,R2b core (B=150),95.0,0.04141270713916605
+fresh,R2b core (B=150),96.0,0.04141270713916605
+fresh,R2b core (B=150),97.0,0.04141270713916605
+fresh,R2b core (B=150),98.0,0.04141270713916605
+fresh,R2b core (B=150),99.0,0.04141270713916605
+fresh,R2b core (B=150),100.0,0.04141270713916605
+fresh,R2b core (B=150),101.0,0.03918688356201739
+fresh,R2b core (B=150),102.0,0.03918688356201739
+fresh,R2b core (B=150),103.0,0.03918688356201739
+fresh,R2b core (B=150),104.0,0.03918688356201739
+fresh,R2b core (B=150),105.0,0.03891998201996939
+fresh,R2b core (B=150),106.0,0.03891998201996939
+fresh,R2b core (B=150),107.0,0.03891998201996939
+fresh,R2b core (B=150),108.0,0.03891998201996939
+fresh,R2b core (B=150),109.0,0.03891998201996939
+fresh,R2b core (B=150),110.0,0.03891998201996939
+fresh,R2b core (B=150),111.0,0.03891998201996939
+fresh,R2b core (B=150),112.0,0.03891998201996939
+fresh,R2b core (B=150),113.0,0.03891998201996939
+fresh,R2b core (B=150),114.0,0.03891998201996939
+fresh,R2b core (B=150),115.0,0.03891998201996939
+fresh,R2b core (B=150),116.0,0.03891998201996939
+fresh,R2b core (B=150),117.0,0.03891998201996939
+fresh,R2b core (B=150),118.0,0.03891998201996939
+fresh,R2b core (B=150),119.0,0.03891998201996939
+fresh,R2b core (B=150),120.0,0.028924559430239173
+fresh,R2b core (B=150),121.0,0.028924559430239173
+fresh,R2b core (B=150),122.0,0.028924559430239173
+fresh,R2b core (B=150),123.0,0.028924559430239173
+fresh,R2b core (B=150),124.0,0.028924559430239173
+fresh,R2b core (B=150),125.0,0.023451837706424058
+fresh,R2b core (B=150),126.0,0.023451837706424058
+fresh,R2b core (B=150),127.0,0.023451837706424058
+fresh,R2b core (B=150),128.0,0.023451837706424058
+fresh,R2b core (B=150),129.0,0.023451837706424058
+fresh,R2b core (B=150),130.0,0.023451837706424058
+fresh,R2b core (B=150),131.0,0.023451837706424058
+fresh,R2b core (B=150),132.0,0.023451837706424058
+fresh,R2b core (B=150),133.0,0.022770395070271413
+fresh,R2b core (B=150),134.0,0.022770395070271413
+fresh,R2b core (B=150),135.0,0.022770395070271413
+fresh,R2b core (B=150),136.0,0.022770395070271413
+fresh,R2b core (B=150),137.0,0.022770395070271413
+fresh,R2b core (B=150),138.0,0.022770395070271413
+fresh,R2b core (B=150),139.0,0.022770395070271413
+fresh,R2b core (B=150),140.0,0.022770395070271413
+fresh,R2b core (B=150),141.0,0.022770395070271413
+fresh,R2b core (B=150),142.0,0.022770395070271413
+fresh,R2b core (B=150),143.0,0.022770395070271413
+fresh,R2b core (B=150),144.0,0.022770395070271413
+fresh,R2b core (B=150),145.0,0.022770395070271413
+fresh,R2b core (B=150),146.0,0.022770395070271413
+fresh,R2b core (B=150),147.0,0.022770395070271413
+fresh,R2b core (B=150),148.0,0.022770395070271413
+fresh,R2b core (B=150),149.0,0.022770395070271413
+fresh,R2b core (B=150),150.0,0.022770395070271413
+fresh,R2b core -ES (B=150),1.0,1.0
+fresh,R2b core -ES (B=150),2.0,1.0
+fresh,R2b core -ES (B=150),3.0,1.0
+fresh,R2b core -ES (B=150),4.0,1.0
+fresh,R2b core -ES (B=150),5.0,0.54464078694869
+fresh,R2b core -ES (B=150),6.0,0.54464078694869
+fresh,R2b core -ES (B=150),7.0,0.54464078694869
+fresh,R2b core -ES (B=150),8.0,0.54464078694869
+fresh,R2b core -ES (B=150),9.0,0.43163633429166515
+fresh,R2b core -ES (B=150),10.0,0.43163633429166515
+fresh,R2b core -ES (B=150),11.0,0.43163633429166515
+fresh,R2b core -ES (B=150),12.0,0.43163633429166515
+fresh,R2b core -ES (B=150),13.0,0.2727028194351343
+fresh,R2b core -ES (B=150),14.0,0.2727028194351343
+fresh,R2b core -ES (B=150),15.0,0.2727028194351343
+fresh,R2b core -ES (B=150),16.0,0.2727028194351343
+fresh,R2b core -ES (B=150),17.0,0.2727028194351343
+fresh,R2b core -ES (B=150),18.0,0.24532869325459883
+fresh,R2b core -ES (B=150),19.0,0.24532869325459883
+fresh,R2b core -ES (B=150),20.0,0.24532869325459883
+fresh,R2b core -ES (B=150),21.0,0.2272232040570931
+fresh,R2b core -ES (B=150),22.0,0.2136481917537218
+fresh,R2b core -ES (B=150),23.0,0.2136481917537218
+fresh,R2b core -ES (B=150),24.0,0.2136481917537218
+fresh,R2b core -ES (B=150),25.0,0.2136481917537218
+fresh,R2b core -ES (B=150),26.0,0.18785372867509553
+fresh,R2b core -ES (B=150),27.0,0.18785372867509553
+fresh,R2b core -ES (B=150),28.0,0.18785372867509553
+fresh,R2b core -ES (B=150),29.0,0.18785372867509553
+fresh,R2b core -ES (B=150),30.0,0.15131782859327836
+fresh,R2b core -ES (B=150),31.0,0.15131782859327836
+fresh,R2b core -ES (B=150),32.0,0.15131782859327836
+fresh,R2b core -ES (B=150),33.0,0.15131782859327836
+fresh,R2b core -ES (B=150),34.0,0.13862181453281092
+fresh,R2b core -ES (B=150),35.0,0.13862181453281092
+fresh,R2b core -ES (B=150),36.0,0.13862181453281092
+fresh,R2b core -ES (B=150),37.0,0.13862181453281092
+fresh,R2b core -ES (B=150),38.0,0.13862181453281092
+fresh,R2b core -ES (B=150),39.0,0.13862181453281092
+fresh,R2b core -ES (B=150),40.0,0.13862181453281092
+fresh,R2b core -ES (B=150),41.0,0.1310519540296008
+fresh,R2b core -ES (B=150),42.0,0.12206978718059008
+fresh,R2b core -ES (B=150),43.0,0.12206978718059008
+fresh,R2b core -ES (B=150),44.0,0.12206978718059008
+fresh,R2b core -ES (B=150),45.0,0.12206978718059008
+fresh,R2b core -ES (B=150),46.0,0.10477571671247125
+fresh,R2b core -ES (B=150),47.0,0.10477571671247125
+fresh,R2b core -ES (B=150),48.0,0.10477571671247125
+fresh,R2b core -ES (B=150),49.0,0.10477571671247125
+fresh,R2b core -ES (B=150),50.0,0.10280471008116698
+fresh,R2b core -ES (B=150),51.0,0.10280471008116698
+fresh,R2b core -ES (B=150),52.0,0.10280471008116698
+fresh,R2b core -ES (B=150),53.0,0.10280471008116698
+fresh,R2b core -ES (B=150),54.0,0.10280471008116698
+fresh,R2b core -ES (B=150),55.0,0.09411083594002975
+fresh,R2b core -ES (B=150),56.0,0.09411083594002975
+fresh,R2b core -ES (B=150),57.0,0.09411083594002975
+fresh,R2b core -ES (B=150),58.0,0.09411083594002975
+fresh,R2b core -ES (B=150),59.0,0.09411083594002975
+fresh,R2b core -ES (B=150),60.0,0.09213130125243552
+fresh,R2b core -ES (B=150),61.0,0.09213130125243552
+fresh,R2b core -ES (B=150),62.0,0.09213130125243552
+fresh,R2b core -ES (B=150),63.0,0.08565919661157384
+fresh,R2b core -ES (B=150),64.0,0.08472733352310828
+fresh,R2b core -ES (B=150),65.0,0.08472733352310828
+fresh,R2b core -ES (B=150),66.0,0.08472733352310828
+fresh,R2b core -ES (B=150),67.0,0.08472733352310828
+fresh,R2b core -ES (B=150),68.0,0.08237406898558305
+fresh,R2b core -ES (B=150),69.0,0.08237406898558305
+fresh,R2b core -ES (B=150),70.0,0.08237406898558305
+fresh,R2b core -ES (B=150),71.0,0.08237406898558305
+fresh,R2b core -ES (B=150),72.0,0.08237406898558305
+fresh,R2b core -ES (B=150),73.0,0.08237406898558305
+fresh,R2b core -ES (B=150),74.0,0.08128930467795359
+fresh,R2b core -ES (B=150),75.0,0.07789207957626895
+fresh,R2b core -ES (B=150),76.0,0.07507223409136363
+fresh,R2b core -ES (B=150),77.0,0.07507223409136363
+fresh,R2b core -ES (B=150),78.0,0.07507223409136363
+fresh,R2b core -ES (B=150),79.0,0.06153409497285857
+fresh,R2b core -ES (B=150),80.0,0.06153409497285857
+fresh,R2b core -ES (B=150),81.0,0.06153409497285857
+fresh,R2b core -ES (B=150),82.0,0.06153409497285857
+fresh,R2b core -ES (B=150),83.0,0.06153409497285857
+fresh,R2b core -ES (B=150),84.0,0.059058401359826374
+fresh,R2b core -ES (B=150),85.0,0.059058401359826374
+fresh,R2b core -ES (B=150),86.0,0.059058401359826374
+fresh,R2b core -ES (B=150),87.0,0.05803192027261923
+fresh,R2b core -ES (B=150),88.0,0.05543491613363197
+fresh,R2b core -ES (B=150),89.0,0.05268530373379557
+fresh,R2b core -ES (B=150),90.0,0.05268530373379557
+fresh,R2b core -ES (B=150),91.0,0.05268530373379557
+fresh,R2b core -ES (B=150),92.0,0.05268530373379557
+fresh,R2b core -ES (B=150),93.0,0.05268530373379557
+fresh,R2b core -ES (B=150),94.0,0.05268530373379557
+fresh,R2b core -ES (B=150),95.0,0.05268530373379557
+fresh,R2b core -ES (B=150),96.0,0.05268530373379557
+fresh,R2b core -ES (B=150),97.0,0.05268530373379557
+fresh,R2b core -ES (B=150),98.0,0.05268530373379557
+fresh,R2b core -ES (B=150),99.0,0.05268530373379557
+fresh,R2b core -ES (B=150),100.0,0.05268530373379557
+fresh,R2b core -ES (B=150),101.0,0.05065426833821822
+fresh,R2b core -ES (B=150),102.0,0.05065426833821822
+fresh,R2b core -ES (B=150),103.0,0.05065426833821822
+fresh,R2b core -ES (B=150),104.0,0.05065426833821822
+fresh,R2b core -ES (B=150),105.0,0.05065426833821822
+fresh,R2b core -ES (B=150),106.0,0.05065426833821822
+fresh,R2b core -ES (B=150),107.0,0.05065426833821822
+fresh,R2b core -ES (B=150),108.0,0.05065426833821822
+fresh,R2b core -ES (B=150),109.0,0.048974090441886234
+fresh,R2b core -ES (B=150),110.0,0.048974090441886234
+fresh,R2b core -ES (B=150),111.0,0.048974090441886234
+fresh,R2b core -ES (B=150),112.0,0.048974090441886234
+fresh,R2b core -ES (B=150),113.0,0.048974090441886234
+fresh,R2b core -ES (B=150),114.0,0.048974090441886234
+fresh,R2b core -ES (B=150),115.0,0.048974090441886234
+fresh,R2b core -ES (B=150),116.0,0.048974090441886234
+fresh,R2b core -ES (B=150),117.0,0.048974090441886234
+fresh,R2b core -ES (B=150),118.0,0.048974090441886234
+fresh,R2b core -ES (B=150),119.0,0.048974090441886234
+fresh,R2b core -ES (B=150),120.0,0.048974090441886234
+fresh,R2b core -ES (B=150),121.0,0.04835453132464079
+fresh,R2b core -ES (B=150),122.0,0.04835453132464079
+fresh,R2b core -ES (B=150),123.0,0.04835453132464079
+fresh,R2b core -ES (B=150),124.0,0.04835453132464079
+fresh,R2b core -ES (B=150),125.0,0.04835453132464079
+fresh,R2b core -ES (B=150),126.0,0.04720158204098192
+fresh,R2b core -ES (B=150),127.0,0.04720158204098192
+fresh,R2b core -ES (B=150),128.0,0.04720158204098192
+fresh,R2b core -ES (B=150),129.0,0.04720158204098192
+fresh,R2b core -ES (B=150),130.0,0.04720158204098192
+fresh,R2b core -ES (B=150),131.0,0.04720158204098192
+fresh,R2b core -ES (B=150),132.0,0.04720158204098192
+fresh,R2b core -ES (B=150),133.0,0.04720158204098192
+fresh,R2b core -ES (B=150),134.0,0.04720158204098192
+fresh,R2b core -ES (B=150),135.0,0.04720158204098192
+fresh,R2b core -ES (B=150),136.0,0.04720158204098192
+fresh,R2b core -ES (B=150),137.0,0.04550409047872869
+fresh,R2b core -ES (B=150),138.0,0.04550409047872869
+fresh,R2b core -ES (B=150),139.0,0.04550409047872869
+fresh,R2b core -ES (B=150),140.0,0.04550409047872869
+fresh,R2b core -ES (B=150),141.0,0.04550409047872869
+fresh,R2b core -ES (B=150),142.0,0.04550409047872869
+fresh,R2b core -ES (B=150),143.0,0.04145200361115996
+fresh,R2b core -ES (B=150),144.0,0.04145200361115996
+fresh,R2b core -ES (B=150),145.0,0.03977777984602583
+fresh,R2b core -ES (B=150),146.0,0.03977777984602583
+fresh,R2b core -ES (B=150),147.0,0.03977777984602583
+fresh,R2b core -ES (B=150),148.0,0.03977777984602583
+fresh,R2b core -ES (B=150),149.0,0.03977777984602583
+fresh,R2b core -ES (B=150),150.0,0.03977777984602583
+fresh,RS (B=150),1.0,0.9635450714425577
+fresh,RS (B=150),2.0,0.709254441512287
+fresh,RS (B=150),3.0,0.5628570612024708
+fresh,RS (B=150),4.0,0.5503474382323845
+fresh,RS (B=150),5.0,0.5232350196222901
+fresh,RS (B=150),6.0,0.4934404469874923
+fresh,RS (B=150),7.0,0.4617824138583941
+fresh,RS (B=150),8.0,0.4593823903328319
+fresh,RS (B=150),9.0,0.431376885768625
+fresh,RS (B=150),10.0,0.41125601950104795
+fresh,RS (B=150),11.0,0.41125601950104795
+fresh,RS (B=150),12.0,0.41125601950104795
+fresh,RS (B=150),13.0,0.37068877549027646
+fresh,RS (B=150),14.0,0.37068877549027646
+fresh,RS (B=150),15.0,0.37068877549027646
+fresh,RS (B=150),16.0,0.32732967701149196
+fresh,RS (B=150),17.0,0.32732967701149196
+fresh,RS (B=150),18.0,0.32732967701149196
+fresh,RS (B=150),19.0,0.32732967701149196
+fresh,RS (B=150),20.0,0.32732967701149196
+fresh,RS (B=150),21.0,0.3150583587478196
+fresh,RS (B=150),22.0,0.3150583587478196
+fresh,RS (B=150),23.0,0.3150583587478196
+fresh,RS (B=150),24.0,0.30120188841351225
+fresh,RS (B=150),25.0,0.30120188841351225
+fresh,RS (B=150),26.0,0.30120188841351225
+fresh,RS (B=150),27.0,0.30120188841351225
+fresh,RS (B=150),28.0,0.2946311682709622
+fresh,RS (B=150),29.0,0.2946311682709622
+fresh,RS (B=150),30.0,0.2946311682709622
+fresh,RS (B=150),31.0,0.2946311682709622
+fresh,RS (B=150),32.0,0.2946311682709622
+fresh,RS (B=150),33.0,0.2946311682709622
+fresh,RS (B=150),34.0,0.2946311682709622
+fresh,RS (B=150),35.0,0.28302957383497
+fresh,RS (B=150),36.0,0.28302957383497
+fresh,RS (B=150),37.0,0.2805445899935016
+fresh,RS (B=150),38.0,0.2752793080459912
+fresh,RS (B=150),39.0,0.2700272999498581
+fresh,RS (B=150),40.0,0.2700272999498581
+fresh,RS (B=150),41.0,0.2700272999498581
+fresh,RS (B=150),42.0,0.2700272999498581
+fresh,RS (B=150),43.0,0.2482317268359543
+fresh,RS (B=150),44.0,0.2482317268359543
+fresh,RS (B=150),45.0,0.21088619847346257
+fresh,RS (B=150),46.0,0.18538866805291848
+fresh,RS (B=150),47.0,0.18538866805291848
+fresh,RS (B=150),48.0,0.18538866805291848
+fresh,RS (B=150),49.0,0.18538866805291848
+fresh,RS (B=150),50.0,0.18538866805291848
+fresh,RS (B=150),51.0,0.18538866805291848
+fresh,RS (B=150),52.0,0.18538866805291848
+fresh,RS (B=150),53.0,0.18538866805291848
+fresh,RS (B=150),54.0,0.18538866805291848
+fresh,RS (B=150),55.0,0.17414142144793537
+fresh,RS (B=150),56.0,0.16868707051901416
+fresh,RS (B=150),57.0,0.16868707051901416
+fresh,RS (B=150),58.0,0.16868707051901416
+fresh,RS (B=150),59.0,0.16868707051901416
+fresh,RS (B=150),60.0,0.16868707051901416
+fresh,RS (B=150),61.0,0.16868707051901416
+fresh,RS (B=150),62.0,0.16868707051901416
+fresh,RS (B=150),63.0,0.16868707051901416
+fresh,RS (B=150),64.0,0.16868707051901416
+fresh,RS (B=150),65.0,0.16868707051901416
+fresh,RS (B=150),66.0,0.16868707051901416
+fresh,RS (B=150),67.0,0.16868707051901416
+fresh,RS (B=150),68.0,0.16868707051901416
+fresh,RS (B=150),69.0,0.16529823816239958
+fresh,RS (B=150),70.0,0.16529823816239958
+fresh,RS (B=150),71.0,0.14808268778623873
+fresh,RS (B=150),72.0,0.14808268778623873
+fresh,RS (B=150),73.0,0.14808268778623873
+fresh,RS (B=150),74.0,0.14808268778623873
+fresh,RS (B=150),75.0,0.14808268778623873
+fresh,RS (B=150),76.0,0.14808268778623873
+fresh,RS (B=150),77.0,0.14808268778623873
+fresh,RS (B=150),78.0,0.14808268778623873
+fresh,RS (B=150),79.0,0.14808268778623873
+fresh,RS (B=150),80.0,0.14808268778623873
+fresh,RS (B=150),81.0,0.13050249215060156
+fresh,RS (B=150),82.0,0.13050249215060156
+fresh,RS (B=150),83.0,0.13050249215060156
+fresh,RS (B=150),84.0,0.13050249215060156
+fresh,RS (B=150),85.0,0.13050249215060156
+fresh,RS (B=150),86.0,0.13050249215060156
+fresh,RS (B=150),87.0,0.13050249215060156
+fresh,RS (B=150),88.0,0.13050249215060156
+fresh,RS (B=150),89.0,0.13050249215060156
+fresh,RS (B=150),90.0,0.13050249215060156
+fresh,RS (B=150),91.0,0.13050249215060156
+fresh,RS (B=150),92.0,0.13050249215060156
+fresh,RS (B=150),93.0,0.13050249215060156
+fresh,RS (B=150),94.0,0.13050249215060156
+fresh,RS (B=150),95.0,0.13050249215060156
+fresh,RS (B=150),96.0,0.13050249215060156
+fresh,RS (B=150),97.0,0.13050249215060156
+fresh,RS (B=150),98.0,0.13050249215060156
+fresh,RS (B=150),99.0,0.13050249215060156
+fresh,RS (B=150),100.0,0.13050249215060156
+fresh,RS (B=150),101.0,0.13050249215060156
+fresh,RS (B=150),102.0,0.13050249215060156
+fresh,RS (B=150),103.0,0.13050249215060156
+fresh,RS (B=150),104.0,0.13050249215060156
+fresh,RS (B=150),105.0,0.13050249215060156
+fresh,RS (B=150),106.0,0.13050249215060156
+fresh,RS (B=150),107.0,0.13050249215060156
+fresh,RS (B=150),108.0,0.11733012006205368
+fresh,RS (B=150),109.0,0.11733012006205368
+fresh,RS (B=150),110.0,0.11733012006205368
+fresh,RS (B=150),111.0,0.11733012006205368
+fresh,RS (B=150),112.0,0.11733012006205368
+fresh,RS (B=150),113.0,0.11733012006205368
+fresh,RS (B=150),114.0,0.10808606037265028
+fresh,RS (B=150),115.0,0.10808606037265028
+fresh,RS (B=150),116.0,0.10808606037265028
+fresh,RS (B=150),117.0,0.10197815786725771
+fresh,RS (B=150),118.0,0.10197815786725771
+fresh,RS (B=150),119.0,0.10197815786725771
+fresh,RS (B=150),120.0,0.10197815786725771
+fresh,RS (B=150),121.0,0.10197815786725771
+fresh,RS (B=150),122.0,0.10197815786725771
+fresh,RS (B=150),123.0,0.10197815786725771
+fresh,RS (B=150),124.0,0.10197815786725771
+fresh,RS (B=150),125.0,0.10197815786725771
+fresh,RS (B=150),126.0,0.10197815786725771
+fresh,RS (B=150),127.0,0.10197815786725771
+fresh,RS (B=150),128.0,0.10197815786725771
+fresh,RS (B=150),129.0,0.10197815786725771
+fresh,RS (B=150),130.0,0.10197815786725771
+fresh,RS (B=150),131.0,0.10197815786725771
+fresh,RS (B=150),132.0,0.10197815786725771
+fresh,RS (B=150),133.0,0.10197815786725771
+fresh,RS (B=150),134.0,0.10197815786725771
+fresh,RS (B=150),135.0,0.10197815786725771
+fresh,RS (B=150),136.0,0.10197815786725771
+fresh,RS (B=150),137.0,0.10197815786725771
+fresh,RS (B=150),138.0,0.10197815786725771
+fresh,RS (B=150),139.0,0.10197815786725771
+fresh,RS (B=150),140.0,0.10197815786725771
+fresh,RS (B=150),141.0,0.10197815786725771
+fresh,RS (B=150),142.0,0.10197815786725771
+fresh,RS (B=150),143.0,0.10197815786725771
+fresh,RS (B=150),144.0,0.10197815786725771
+fresh,RS (B=150),145.0,0.10197815786725771
+fresh,RS (B=150),146.0,0.10197815786725771
+fresh,RS (B=150),147.0,0.10197815786725771
+fresh,RS (B=150),148.0,0.10197815786725771
+fresh,RS (B=150),149.0,0.10197815786725771
+fresh,RS (B=150),150.0,0.10197815786725771
+fresh,TPE (B=150),1.0,1.0
+fresh,TPE (B=150),2.0,1.0083519070062996
+fresh,TPE (B=150),3.0,0.9027389290318012
+fresh,TPE (B=150),4.0,0.862528331768795
+fresh,TPE (B=150),5.0,0.7656115897508806
+fresh,TPE (B=150),6.0,0.7296421038848373
+fresh,TPE (B=150),7.0,0.6982093011024524
+fresh,TPE (B=150),8.0,0.6548586990733436
+fresh,TPE (B=150),9.0,0.6548586990733436
+fresh,TPE (B=150),10.0,0.643347254564675
+fresh,TPE (B=150),11.0,0.643347254564675
+fresh,TPE (B=150),12.0,0.6422299772522986
+fresh,TPE (B=150),13.0,0.6265773527467783
+fresh,TPE (B=150),14.0,0.6192200752990271
+fresh,TPE (B=150),15.0,0.6100128040876986
+fresh,TPE (B=150),16.0,0.6100128040876986
+fresh,TPE (B=150),17.0,0.6090351335580133
+fresh,TPE (B=150),18.0,0.6090351335580133
+fresh,TPE (B=150),19.0,0.6090351335580133
+fresh,TPE (B=150),20.0,0.6090351335580133
+fresh,TPE (B=150),21.0,0.5974194472668752
+fresh,TPE (B=150),22.0,0.5974194472668752
+fresh,TPE (B=150),23.0,0.5974194472668752
+fresh,TPE (B=150),24.0,0.5974194472668752
+fresh,TPE (B=150),25.0,0.5974194472668752
+fresh,TPE (B=150),26.0,0.5974194472668752
+fresh,TPE (B=150),27.0,0.5974194472668752
+fresh,TPE (B=150),28.0,0.5974194472668752
+fresh,TPE (B=150),29.0,0.5974194472668752
+fresh,TPE (B=150),30.0,0.5974194472668752
+fresh,TPE (B=150),31.0,0.5974194472668752
+fresh,TPE (B=150),32.0,0.5974194472668752
+fresh,TPE (B=150),33.0,0.5974194472668752
+fresh,TPE (B=150),34.0,0.5974194472668752
+fresh,TPE (B=150),35.0,0.5974194472668752
+fresh,TPE (B=150),36.0,0.5974194472668752
+fresh,TPE (B=150),37.0,0.5974194472668752
+fresh,TPE (B=150),38.0,0.5974194472668752
+fresh,TPE (B=150),39.0,0.5974194472668752
+fresh,TPE (B=150),40.0,0.58453488935416
+fresh,TPE (B=150),41.0,0.58453488935416
+fresh,TPE (B=150),42.0,0.58453488935416
+fresh,TPE (B=150),43.0,0.58453488935416
+fresh,TPE (B=150),44.0,0.58453488935416
+fresh,TPE (B=150),45.0,0.58453488935416
+fresh,TPE (B=150),46.0,0.58453488935416
+fresh,TPE (B=150),47.0,0.58453488935416
+fresh,TPE (B=150),48.0,0.58453488935416
+fresh,TPE (B=150),49.0,0.58453488935416
+fresh,TPE (B=150),50.0,0.58453488935416
+fresh,TPE (B=150),51.0,0.5771384519130789
+fresh,TPE (B=150),52.0,0.5771384519130789
+fresh,TPE (B=150),53.0,0.5771384519130789
+fresh,TPE (B=150),54.0,0.5771384519130789
+fresh,TPE (B=150),55.0,0.5771384519130789
+fresh,TPE (B=150),56.0,0.5771384519130789
+fresh,TPE (B=150),57.0,0.5771384519130789
+fresh,TPE (B=150),58.0,0.5671039963080906
+fresh,TPE (B=150),59.0,0.5500137068477536
+fresh,TPE (B=150),60.0,0.5500137068477536
+fresh,TPE (B=150),61.0,0.5500137068477536
+fresh,TPE (B=150),62.0,0.5500137068477536
+fresh,TPE (B=150),63.0,0.5500137068477536
+fresh,TPE (B=150),64.0,0.5500137068477536
+fresh,TPE (B=150),65.0,0.5500137068477536
+fresh,TPE (B=150),66.0,0.5500137068477536
+fresh,TPE (B=150),67.0,0.5500137068477536
+fresh,TPE (B=150),68.0,0.5500137068477536
+fresh,TPE (B=150),69.0,0.5500137068477536
+fresh,TPE (B=150),70.0,0.5500137068477536
+fresh,TPE (B=150),71.0,0.5500137068477536
+fresh,TPE (B=150),72.0,0.5500137068477536
+fresh,TPE (B=150),73.0,0.5137233375780932
+fresh,TPE (B=150),74.0,0.5137233375780932
+fresh,TPE (B=150),75.0,0.5137233375780932
+fresh,TPE (B=150),76.0,0.5137233375780932
+fresh,TPE (B=150),77.0,0.5137233375780932
+fresh,TPE (B=150),78.0,0.5137233375780932
+fresh,TPE (B=150),79.0,0.5137233375780932
+fresh,TPE (B=150),80.0,0.5137233375780932
+fresh,TPE (B=150),81.0,0.5137233375780932
+fresh,TPE (B=150),82.0,0.5137233375780932
+fresh,TPE (B=150),83.0,0.5137233375780932
+fresh,TPE (B=150),84.0,0.5137233375780932
+fresh,TPE (B=150),85.0,0.5137233375780932
+fresh,TPE (B=150),86.0,0.5137233375780932
+fresh,TPE (B=150),87.0,0.5137233375780932
+fresh,TPE (B=150),88.0,0.5137233375780932
+fresh,TPE (B=150),89.0,0.5137233375780932
+fresh,TPE (B=150),90.0,0.5137233375780932
+fresh,TPE (B=150),91.0,0.5137233375780932
+fresh,TPE (B=150),92.0,0.5137233375780932
+fresh,TPE (B=150),93.0,0.5137233375780932
+fresh,TPE (B=150),94.0,0.5137233375780932
+fresh,TPE (B=150),95.0,0.5137233375780932
+fresh,TPE (B=150),96.0,0.5137233375780932
+fresh,TPE (B=150),97.0,0.5137233375780932
+fresh,TPE (B=150),98.0,0.5137233375780932
+fresh,TPE (B=150),99.0,0.5137233375780932
+fresh,TPE (B=150),100.0,0.5137233375780932
+fresh,TPE (B=150),101.0,0.5137233375780932
+fresh,TPE (B=150),102.0,0.5137233375780932
+fresh,TPE (B=150),103.0,0.5137233375780932
+fresh,TPE (B=150),104.0,0.5137233375780932
+fresh,TPE (B=150),105.0,0.5137233375780932
+fresh,TPE (B=150),106.0,0.5137233375780932
+fresh,TPE (B=150),107.0,0.5137233375780932
+fresh,TPE (B=150),108.0,0.5137233375780932
+fresh,TPE (B=150),109.0,0.5137233375780932
+fresh,TPE (B=150),110.0,0.5137233375780932
+fresh,TPE (B=150),111.0,0.5137233375780932
+fresh,TPE (B=150),112.0,0.5137233375780932
+fresh,TPE (B=150),113.0,0.5137233375780932
+fresh,TPE (B=150),114.0,0.5137233375780932
+fresh,TPE (B=150),115.0,0.5137233375780932
+fresh,TPE (B=150),116.0,0.5137233375780932
+fresh,TPE (B=150),117.0,0.5137233375780932
+fresh,TPE (B=150),118.0,0.5137233375780932
+fresh,TPE (B=150),119.0,0.5137233375780932
+fresh,TPE (B=150),120.0,0.5137233375780932
+fresh,TPE (B=150),121.0,0.5137233375780932
+fresh,TPE (B=150),122.0,0.5137233375780932
+fresh,TPE (B=150),123.0,0.5137233375780932
+fresh,TPE (B=150),124.0,0.5118608511610865
+fresh,TPE (B=150),125.0,0.5089482613002938
+fresh,TPE (B=150),126.0,0.5089482613002938
+fresh,TPE (B=150),127.0,0.46859943728983766
+fresh,TPE (B=150),128.0,0.46859943728983766
+fresh,TPE (B=150),129.0,0.46859943728983766
+fresh,TPE (B=150),130.0,0.46859943728983766
+fresh,TPE (B=150),131.0,0.46859943728983766
+fresh,TPE (B=150),132.0,0.46859943728983766
+fresh,TPE (B=150),133.0,0.46859943728983766
+fresh,TPE (B=150),134.0,0.46859943728983766
+fresh,TPE (B=150),135.0,0.466692100358827
+fresh,TPE (B=150),136.0,0.466692100358827
+fresh,TPE (B=150),137.0,0.466692100358827
+fresh,TPE (B=150),138.0,0.4533713535410073
+fresh,TPE (B=150),139.0,0.4533713535410073
+fresh,TPE (B=150),140.0,0.4533713535410073
+fresh,TPE (B=150),141.0,0.4533713535410073
+fresh,TPE (B=150),142.0,0.4533713535410073
+fresh,TPE (B=150),143.0,0.4533713535410073
+fresh,TPE (B=150),144.0,0.4533713535410073
+fresh,TPE (B=150),145.0,0.4533713535410073
+fresh,TPE (B=150),146.0,0.4533713535410073
+fresh,TPE (B=150),147.0,0.4533713535410073
+fresh,TPE (B=150),148.0,0.4533713535410073
+fresh,TPE (B=150),149.0,0.4533713535410073
+fresh,TPE (B=150),150.0,0.4324762183010684

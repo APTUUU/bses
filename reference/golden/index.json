@@ -1,0 +1,597 @@
+{
+ "python": "3.11.18",
+ "numpy": "1.26.4",
+ "scipy": "1.17.1",
+ "B": 50.0,
+ "reference_sha256": {
+  "bses_prototype.py": "ad8e20fa33afd34706880cd43428cb9eadc887d5e3d01df2be7e059a64e52fc9",
+  "bses_round2.py": "dfa08a0f627902d87328dc15001ffa2b2850811e38f248dfebf5a5fea764a3c0",
+  "bses_round3.py": "157e2dfa4a05fe377857a8b32d2c4aff100924c8a3a8cebdd21d6f448653eaca",
+  "bses_round4.py": "8c5686b8ffbb85f3c8c83f44a490daf1ee2a5ceec25c02d7444f6a86660cef23",
+  "toy_tasks.py": "bfd2ff2fb17e30dc15762ede36a20461e39043339332164dc4d5885c622c1535"
+ },
+ "settings": {
+  "default": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true
+  },
+  "no_swarm": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true,
+   "swarm": false
+  },
+  "no_es": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true,
+   "es": false
+  },
+  "no_b1": {
+   "cat": true,
+   "b1": null,
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true
+  },
+  "no_b3": {
+   "cat": true,
+   "b1": "new",
+   "b3": null,
+   "share": "adaptive",
+   "h2": true
+  },
+  "no_h2": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": false
+  },
+  "b1_old": {
+   "cat": true,
+   "b1": "old",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true
+  },
+  "b3_always": {
+   "cat": true,
+   "b1": "new",
+   "b3": "always",
+   "share": "adaptive",
+   "h2": true
+  },
+  "split_fixed": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "fixed",
+   "h2": true
+  },
+  "round1_design": {
+   "b1": "old",
+   "b3": "always"
+  },
+  "h2_at_0.60": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true,
+   "h2_at": 0.6
+  },
+  "h2_at_0.90": {
+   "cat": true,
+   "b1": "new",
+   "b3": "gated",
+   "share": "adaptive",
+   "h2": true,
+   "h2_at": 0.9
+  }
+ },
+ "traces": [
+  {
+   "file": "default__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": [
+    38.73
+   ]
+  },
+  {
+   "file": "default__mfh6_terrible__s0.json",
+   "n_evals_to_B": 213,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     25.04,
+     2
+    ]
+   ],
+   "h2_log": [
+    37.64
+   ]
+  },
+  {
+   "file": "default__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "no_swarm__mfh3_good__s0.json",
+   "n_evals_to_B": 287,
+   "start_log": [
+    [
+     4.39,
+     1
+    ]
+   ],
+   "h2_log": [
+    41.56
+   ]
+  },
+  {
+   "file": "no_swarm__mfh6_terrible__s0.json",
+   "n_evals_to_B": 255,
+   "start_log": [
+    [
+     13.17,
+     1
+    ],
+    [
+     25.56,
+     2
+    ]
+   ],
+   "h2_log": [
+    38.16
+   ]
+  },
+  {
+   "file": "no_swarm__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "no_es__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "no_es__mfh6_terrible__s0.json",
+   "n_evals_to_B": 189,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     16.78,
+     2
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "no_es__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": []
+  },
+  {
+   "file": "no_b1__mfh3_good__s0.json",
+   "n_evals_to_B": 509,
+   "start_log": [],
+   "h2_log": [
+    40.6
+   ]
+  },
+  {
+   "file": "no_b1__mfh6_terrible__s0.json",
+   "n_evals_to_B": 509,
+   "start_log": [],
+   "h2_log": [
+    40.6
+   ]
+  },
+  {
+   "file": "no_b1__mixed_toy__s0.json",
+   "n_evals_to_B": 509,
+   "start_log": [],
+   "h2_log": [
+    40.6
+   ]
+  },
+  {
+   "file": "no_b3__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": [
+    38.73
+   ]
+  },
+  {
+   "file": "no_b3__mfh6_terrible__s0.json",
+   "n_evals_to_B": 213,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     25.04,
+     2
+    ]
+   ],
+   "h2_log": [
+    37.64
+   ]
+  },
+  {
+   "file": "no_b3__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "no_h2__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "no_h2__mfh6_terrible__s0.json",
+   "n_evals_to_B": 213,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     25.04,
+     2
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "no_h2__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": []
+  },
+  {
+   "file": "b1_old__mfh3_good__s0.json",
+   "n_evals_to_B": 281,
+   "start_log": [
+    [
+     8.12,
+     1
+    ]
+   ],
+   "h2_log": [
+    40.88
+   ]
+  },
+  {
+   "file": "b1_old__mfh6_terrible__s0.json",
+   "n_evals_to_B": 211,
+   "start_log": [
+    [
+     4.06,
+     1
+    ],
+    [
+     33.18,
+     2
+    ]
+   ],
+   "h2_log": [
+    41.14
+   ]
+  },
+  {
+   "file": "b1_old__mixed_toy__s0.json",
+   "n_evals_to_B": 509,
+   "start_log": [],
+   "h2_log": [
+    40.6
+   ]
+  },
+  {
+   "file": "b3_always__mfh3_good__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "b3_always__mfh6_terrible__s0.json",
+   "n_evals_to_B": 189,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     16.78,
+     2
+    ]
+   ],
+   "h2_log": [
+    37.78
+   ]
+  },
+  {
+   "file": "b3_always__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "split_fixed__mfh3_good__s0.json",
+   "n_evals_to_B": 430,
+   "start_log": [
+    [
+     35.12,
+     1
+    ]
+   ],
+   "h2_log": [
+    39.25
+   ]
+  },
+  {
+   "file": "split_fixed__mfh6_terrible__s0.json",
+   "n_evals_to_B": 189,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     16.78,
+     2
+    ]
+   ],
+   "h2_log": [
+    37.78
+   ]
+  },
+  {
+   "file": "split_fixed__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "round1_design__mfh3_good__s0.json",
+   "n_evals_to_B": 342,
+   "start_log": [
+    [
+     20.3,
+     1
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "round1_design__mfh6_terrible__s0.json",
+   "n_evals_to_B": 163,
+   "start_log": [
+    [
+     4.06,
+     1
+    ],
+    [
+     14.98,
+     2
+    ]
+   ],
+   "h2_log": []
+  },
+  {
+   "file": "round1_design__mixed_toy__s0.json",
+   "n_evals_to_B": 509,
+   "start_log": [],
+   "h2_log": []
+  },
+  {
+   "file": "h2_at_0.60__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": [
+    30.47
+   ]
+  },
+  {
+   "file": "h2_at_0.60__mfh6_terrible__s0.json",
+   "n_evals_to_B": 213,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     25.04,
+     2
+    ]
+   ],
+   "h2_log": [
+    33.44
+   ]
+  },
+  {
+   "file": "h2_at_0.60__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    30.73
+   ]
+  },
+  {
+   "file": "h2_at_0.90__mfh3_good__s0.json",
+   "n_evals_to_B": 389,
+   "start_log": [
+    [
+     26.34,
+     1
+    ]
+   ],
+   "h2_log": [
+    46.99
+   ]
+  },
+  {
+   "file": "h2_at_0.90__mfh6_terrible__s0.json",
+   "n_evals_to_B": 213,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     25.04,
+     2
+    ]
+   ],
+   "h2_log": [
+    46.04
+   ]
+  },
+  {
+   "file": "h2_at_0.90__mixed_toy__s0.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    48.29
+   ]
+  },
+  {
+   "file": "default__mfh3_good__s1.json",
+   "n_evals_to_B": 450,
+   "start_log": [
+    [
+     39.51,
+     1
+    ]
+   ],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "default__mfh3_good__s2.json",
+   "n_evals_to_B": 369,
+   "start_log": [
+    [
+     21.95,
+     1
+    ]
+   ],
+   "h2_log": [
+    38.47
+   ]
+  },
+  {
+   "file": "default__mfh6_terrible__s1.json",
+   "n_evals_to_B": 255,
+   "start_log": [
+    [
+     13.17,
+     1
+    ],
+    [
+     25.56,
+     2
+    ]
+   ],
+   "h2_log": [
+    38.16
+   ]
+  },
+  {
+   "file": "default__mfh6_terrible__s2.json",
+   "n_evals_to_B": 201,
+   "start_log": [
+    [
+     4.39,
+     1
+    ],
+    [
+     20.91,
+     2
+    ]
+   ],
+   "h2_log": [
+    37.71
+   ]
+  },
+  {
+   "file": "default__mixed_toy__s1.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  },
+  {
+   "file": "default__mixed_toy__s2.json",
+   "n_evals_to_B": 506,
+   "start_log": [],
+   "h2_log": [
+    39.51
+   ]
+  }
+ ]
+}
