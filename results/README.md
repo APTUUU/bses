@@ -85,7 +85,7 @@ configuration of the grid with `search` (seeds 0 to 2) and `score` (seeds 6 to 9
 
 **HPO-RL-Bench.** The results on HPO-RL-Bench tasks contain values from that benchmark: the complete result grids in `inputs/scores/`, and single values
 in the run logs and in the short trainings. We found no license for this data, and our licenses do not cover these values. Ask the
-authors of HPO-RL-Bench before you publish them again.
+authors of HPO-RL-Bench for their permission before you publish them again.
 
 **Columns that occur in many of these tables.** `task_id`, `method` or `method_id`, `seed`, `status`; `budget`: cost in FFE;
 `median_regret_*`; `tasks_better`, `tasks_worse`, `tasks_equal`: tasks on which BSES has the lower, higher or same regret; `effect_size`;

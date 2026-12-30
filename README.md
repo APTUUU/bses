@@ -303,7 +303,7 @@ with the Git history of the study. Here they are skipped, and one line in the ou
 
 No benchmark data is part of this repository, with one exception. The results on HPO-RL-Bench tasks contain values from that benchmark: the complete result grids in `results/inputs/scores/`, and single values
 in the run logs and in the short trainings. We found no license for this data, and our licenses do not cover these values. Ask the
-authors of HPO-RL-Bench before you publish them again.
+authors of HPO-RL-Bench for their permission before you publish them again.
 
 The table is Table H.2 of the thesis.
 
@@ -338,7 +338,7 @@ files in every folder. Exceptions:
   the file.
 - The results on HPO-RL-Bench tasks contain values from that benchmark: the complete result grids in `results/inputs/scores/`, and
   single values in the run logs and in the short trainings. We found no license for this data, and our licenses do not cover these
-  values. Ask the authors of HPO-RL-Bench before you publish them again.
+  values. Ask the authors of HPO-RL-Bench for their permission before you publish them again.
 - Benchmarks and packages are not part of this repository and keep their own licenses.
 
 ## Citation
