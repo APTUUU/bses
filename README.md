@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Repository Notice:** The original repository for this project was lost and is not public. This repository is a clean recreation of the codebase, reflecting the final state of the BSES algorithm as used in the TDK thesis (**November 2025**), along with all experiments and results.
+
+
 # BSES: Bio-Swarm-Evolution Strategy Optimizer
 
 Code and results of the thesis "Bio-Swarm-Evolution Strategy Optimizer: A Hybrid Approach for Hyperparameter Optimization in
